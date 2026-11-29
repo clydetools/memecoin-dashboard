@@ -75566,5 +75566,21 @@
   "gradchan": {
     "mint": "9jeMVTXfRgrMupHyMwEV2Thm65SMpt1anYYtPjPepump",
     "first_seen": "2026-11-29T16:21:20.876030+00:00"
+  },
+  "nade": {
+    "mint": "AKyHPnFAfQNzuavi2XwrMuwkiPKgAPWin8W8BZGcpump",
+    "first_seen": "2026-11-29T22:47:20.409527+00:00"
+  },
+  "jingwa": {
+    "mint": "HMjNh6TFPB4eHkNzWRkZywVFmq14737FuU5ELyZWvxT",
+    "first_seen": "2026-11-29T22:47:44.874035+00:00"
+  },
+  "bizchan": {
+    "mint": "BTWUgBxini33nD8Bs7HBGTEu6iWG1kABAMe9dtoZXUmJ",
+    "first_seen": "2026-11-29T22:47:45.654624+00:00"
+  },
+  "solbro": {
+    "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+    "first_seen": "2026-11-29T22:47:46.702746+00:00"
   }
 }
