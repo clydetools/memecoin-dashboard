@@ -75558,5 +75558,13 @@
   "xrp1000": {
     "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
     "first_seen": "2026-11-29T07:13:38.984910+00:00"
+  },
+  "zere": {
+    "mint": "BoEPANGgixkgUVvJF3vHYnVx7cg7NuZZKV2tRnM7pump",
+    "first_seen": "2026-11-29T16:21:06.177917+00:00"
+  },
+  "gradchan": {
+    "mint": "9jeMVTXfRgrMupHyMwEV2Thm65SMpt1anYYtPjPepump",
+    "first_seen": "2026-11-29T16:21:20.876030+00:00"
   }
 }
