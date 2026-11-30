@@ -75594,5 +75594,21 @@
   "peepleware": {
     "mint": "9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump",
     "first_seen": "2026-11-30T03:46:59.256421+00:00"
+  },
+  "slabs": {
+    "mint": "4iFMsZ6Wj6YMLWMcZiDiRVhiobLYa5i59MycSMWdpump",
+    "first_seen": "2026-11-30T14:34:58.878034+00:00"
+  },
+  "notkimchi": {
+    "mint": "6TUjkjXqqzWbcFuRXNBbmaJnsCqyNRqna8LcKMx9pump",
+    "first_seen": "2026-11-30T14:34:59.368148+00:00"
+  },
+  "kingkoop": {
+    "mint": "EYwr67CYxcqYJuzQ6MCDiBt6SDRi2NSUCBq3VaZb5zJY",
+    "first_seen": "2026-11-30T14:35:04.473564+00:00"
+  },
+  "riku": {
+    "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+    "first_seen": "2026-11-30T14:35:07.006106+00:00"
   }
 }
