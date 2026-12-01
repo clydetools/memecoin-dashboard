@@ -75658,5 +75658,37 @@
   "lmsm": {
     "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
     "first_seen": "2026-12-01T05:01:08.904992+00:00"
+  },
+  "ripbuffett": {
+    "mint": "G1YrbCduhQFEzYhkptJnS2b2YFJBfQm1QRgrhnyGpump",
+    "first_seen": "2026-12-01T23:44:25.522666+00:00"
+  },
+  "wmcoin": {
+    "mint": "3cKnVRpJobxNpckWpzJJs91Ui5bEXL6Ceq9zVGS4pump",
+    "first_seen": "2026-12-01T23:44:32.072120+00:00"
+  },
+  "buffettco": {
+    "mint": "J3x7D8AT6qHVs5cwoGhb2BdMM5dw9Busbzwg98iwpump",
+    "first_seen": "2026-12-01T23:44:33.715827+00:00"
+  },
+  "brkbx": {
+    "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+    "first_seen": "2026-12-01T23:44:38.977581+00:00"
+  },
+  "buffettcoin": {
+    "mint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+    "first_seen": "2026-12-01T23:44:39.030199+00:00"
+  },
+  "astrid": {
+    "mint": "BbSvse8v2QD5L1FA4hwNjzUuzR35f88cn182q6H6pump",
+    "first_seen": "2026-12-01T23:44:39.087586+00:00"
+  },
+  "ripbuffet": {
+    "mint": "13wggeqG3pBU2zo89Fdt2J8YufATCYrKZxYXJwPpkVHw",
+    "first_seen": "2026-12-01T23:44:39.132655+00:00"
+  },
+  "delia": {
+    "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+    "first_seen": "2026-12-01T23:44:42.714955+00:00"
   }
 }
