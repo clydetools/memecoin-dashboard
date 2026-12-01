@@ -75610,5 +75610,53 @@
   "riku": {
     "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
     "first_seen": "2026-11-30T14:35:07.006106+00:00"
+  },
+  "fouseyfn": {
+    "mint": "2NQHprjWXZJHHAYSn768WNbjMRoYLQ1srGhECUfGpump",
+    "first_seen": "2026-12-01T05:00:57.926328+00:00"
+  },
+  "dec1": {
+    "mint": "8v7b8mHmgG3pymD21ibEsnJj42RxdK6L2xMr2tNDKnbT",
+    "first_seen": "2026-12-01T05:00:58.337267+00:00"
+  },
+  "larpgpt": {
+    "mint": "6G7s8VUGUp8CbXJfdpEnyhXbXpHAZdrHF1B888Xdpump",
+    "first_seen": "2026-12-01T05:00:58.731323+00:00"
+  },
+  "gym": {
+    "mint": "97wWqZ8CaXaDWzgmM3NA8zA6T5pESvKqP9DXWEfgpump",
+    "first_seen": "2026-12-01T05:00:59.100695+00:00"
+  },
+  "200": {
+    "mint": "3qckN3Z2F7EiYG22k9c5aquzdHFYweiv495BjsD8pump",
+    "first_seen": "2026-12-01T05:00:59.467305+00:00"
+  },
+  "covid19": {
+    "mint": "A44M17B9C9WpsURCnYFFm1VHgFZxW2HFb76epo4nyPmJ",
+    "first_seen": "2026-12-01T05:01:03.645696+00:00"
+  },
+  "tomb": {
+    "mint": "FcTxfrw6UvUZh1Z4cj7sCccqMgHgrY5zyms3ByEZwBvb",
+    "first_seen": "2026-12-01T05:01:03.777938+00:00"
+  },
+  "sicla": {
+    "mint": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+    "first_seen": "2026-12-01T05:01:03.855976+00:00"
+  },
+  "100a": {
+    "mint": "DymL2r3oq24Um9HxFUsAyNWCAz4XHb9FYeL9fuyM3UVh",
+    "first_seen": "2026-12-01T05:01:04.647875+00:00"
+  },
+  "mugfold": {
+    "mint": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+    "first_seen": "2026-12-01T05:01:07.483798+00:00"
+  },
+  "pege": {
+    "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+    "first_seen": "2026-12-01T05:01:07.999429+00:00"
+  },
+  "lmsm": {
+    "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+    "first_seen": "2026-12-01T05:01:08.904992+00:00"
   }
 }
