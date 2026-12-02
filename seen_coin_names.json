@@ -75690,5 +75690,25 @@
   "delia": {
     "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
     "first_seen": "2026-12-01T23:44:42.714955+00:00"
+  },
+  "raped": {
+    "mint": "9Gxp14mH3mecWbedopkRAfSkCNw4PtYJ7q91KRzBpump",
+    "first_seen": "2026-12-02T18:33:59.301698+00:00"
+  },
+  "grokami": {
+    "mint": "GWEhZEd4LSWiifVDkLqpqsnXeGQVBM5fVyCAYG7xpump",
+    "first_seen": "2026-12-02T18:34:04.289441+00:00"
+  },
+  "zenora": {
+    "mint": "5ASBEmkzZKTRPhLzvyr1ZBq8Rg8Z12Bxi8J2cBnbm8X5",
+    "first_seen": "2026-12-02T18:34:05.725190+00:00"
+  },
+  "jellykit": {
+    "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+    "first_seen": "2026-12-02T18:34:07.293351+00:00"
+  },
+  "weirdcore": {
+    "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+    "first_seen": "2026-12-02T18:34:10.300114+00:00"
   }
 }
