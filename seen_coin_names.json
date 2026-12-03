@@ -75710,5 +75710,33 @@
   "weirdcore": {
     "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
     "first_seen": "2026-12-02T18:34:10.300114+00:00"
+  },
+  "qfart": {
+    "mint": "BCLsGF43iPyAskNSH9Mst7wxbgggGp4azWctk6Mq4PuZ",
+    "first_seen": "2026-12-03T19:58:07.875351+00:00"
+  },
+  "crdriggw": {
+    "mint": "GF4nPhqKsgXR12TMWFZJFBYhna7SJNaptRKgr52svjzh",
+    "first_seen": "2026-12-03T19:58:08.877777+00:00"
+  },
+  "bb84": {
+    "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+    "first_seen": "2026-12-03T19:58:13.699828+00:00"
+  },
+  "quantumso": {
+    "mint": "9stDcHhMQDjahwmT1LZrMwdszyG25GbVSKUiTduTFEWS",
+    "first_seen": "2026-12-03T19:58:13.787468+00:00"
+  },
+  "coupe": {
+    "mint": "AjKnq2z8Sv8YPYLLCwPw91amQa3fbtZBQwFgpE6Mpump",
+    "first_seen": "2026-12-03T19:58:14.578828+00:00"
+  },
+  "sqi": {
+    "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+    "first_seen": "2026-12-03T19:58:15.639245+00:00"
+  },
+  "qai": {
+    "mint": "78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump",
+    "first_seen": "2026-12-03T19:58:15.972843+00:00"
   }
 }
