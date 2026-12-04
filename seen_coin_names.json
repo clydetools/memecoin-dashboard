@@ -75738,5 +75738,45 @@
   "qai": {
     "mint": "78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump",
     "first_seen": "2026-12-03T19:58:15.972843+00:00"
+  },
+  "litbo": {
+    "mint": "A2iRD4WSQTPLcdgUXbEMMbaju1GcruaUQUjewMhzZu62",
+    "first_seen": "2026-12-04T10:09:05.270982+00:00"
+  },
+  "snowfall": {
+    "mint": "22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump",
+    "first_seen": "2026-12-04T10:09:09.533946+00:00"
+  },
+  "pois": {
+    "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+    "first_seen": "2026-12-04T10:09:09.596449+00:00"
+  },
+  "afterhours": {
+    "mint": "AhxByGUuQgLvexqbZ5FfqbFbfYBq3mtnv4W2CJm8gqNU",
+    "first_seen": "2026-12-04T10:09:09.712694+00:00"
+  },
+  "qepe": {
+    "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+    "first_seen": "2026-12-04T10:09:09.827894+00:00"
+  },
+  "acr": {
+    "mint": "9fC4r4z8iE2ffU6dEf1G3xXCaC5jKLtcDNt33GwiGH3g",
+    "first_seen": "2026-12-04T10:09:10.731800+00:00"
+  },
+  "pkl": {
+    "mint": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+    "first_seen": "2026-12-04T10:09:12.624085+00:00"
+  },
+  "inxer": {
+    "mint": "inxCqkxFxJfy4TDcrUnjCEHwWLm9PnhfvFmBYe5fjbh",
+    "first_seen": "2026-12-04T10:09:13.186087+00:00"
+  },
+  "jordglob": {
+    "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+    "first_seen": "2026-12-04T10:09:13.407836+00:00"
+  },
+  "opcat": {
+    "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+    "first_seen": "2026-12-04T10:09:15.599794+00:00"
   }
 }
