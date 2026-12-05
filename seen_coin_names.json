@@ -75814,5 +75814,29 @@
   "furtive": {
     "mint": "CyKoddiEPYvB76a2qnwyvwLD8pnXN6cN1QUJ5FH1MLgJ",
     "first_seen": "2026-12-05T01:41:57.729456+00:00"
+  },
+  "elge": {
+    "mint": "9smSQ5q1B1Shp8wzpjtn99KSvbhduvbU75gGFgkzpump",
+    "first_seen": "2026-12-05T09:50:50.523314+00:00"
+  },
+  "jesusjak": {
+    "mint": "5KSk3tw9GNsndQ8YYMwtZ8SJCV9fc82M6uiANFKCpump",
+    "first_seen": "2026-12-05T09:50:51.092373+00:00"
+  },
+  "kindelia": {
+    "mint": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2",
+    "first_seen": "2026-12-05T09:50:55.551594+00:00"
+  },
+  "capestill": {
+    "mint": "Bd4jdAh8gwMCKnuZAmHZxV8BWkQSLKH3btsLab7Vpump",
+    "first_seen": "2026-12-05T09:50:55.689216+00:00"
+  },
+  "qaura": {
+    "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+    "first_seen": "2026-12-05T09:50:55.753925+00:00"
+  },
+  "qbtc": {
+    "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+    "first_seen": "2026-12-05T09:50:57.646396+00:00"
   }
 }
