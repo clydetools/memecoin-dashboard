@@ -75878,5 +75878,33 @@
   "chuchu": {
     "mint": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
     "first_seen": "2026-12-06T00:27:43.484349+00:00"
+  },
+  "wifmas": {
+    "mint": "7qXXGiVRt3egwA1n6t6S5A1Nwk7GDuBGrUAkwLWypump",
+    "first_seen": "2026-12-06T07:59:48.524127+00:00"
+  },
+  "bima": {
+    "mint": "GXCPt3b7jDhGHmtrgN9KxQetrzHfa4nbnkAPdwRSpump",
+    "first_seen": "2026-12-06T07:59:52.868489+00:00"
+  },
+  "fyro": {
+    "mint": "ELddyat9BXsBMaAKTnge7JNuTjyCttLbGJ9HEpZegVVw",
+    "first_seen": "2026-12-06T07:59:53.360125+00:00"
+  },
+  "hkr": {
+    "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+    "first_seen": "2026-12-06T07:59:54.276511+00:00"
+  },
+  "quantonk": {
+    "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+    "first_seen": "2026-12-06T07:59:54.660010+00:00"
+  },
+  "lpqc": {
+    "mint": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+    "first_seen": "2026-12-06T07:59:55.915943+00:00"
+  },
+  "qrbtc": {
+    "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+    "first_seen": "2026-12-06T07:59:57.242521+00:00"
   }
 }
