@@ -75858,5 +75858,25 @@
   "buffvault": {
     "mint": "26GMd6w6KG32mthxBHG8MWo83nBoPfQvBki7QMgApump",
     "first_seen": "2026-12-05T18:28:44.474600+00:00"
+  },
+  "bpoison": {
+    "mint": "41zouN8TnjSvzxXbonHB2YkwMGYJkXvxVeWaca3M4oKH",
+    "first_seen": "2026-12-06T00:27:36.385323+00:00"
+  },
+  "quantumai": {
+    "mint": "24zmmy9f7uTxgy2SKLtWXzNVSHjXSLGa9FBFqt2M6wch",
+    "first_seen": "2026-12-06T00:27:41.231971+00:00"
+  },
+  "eet": {
+    "mint": "122afypNGSwp7NBuEC5EjD5wbN9ydeJaWHUVVxGYukzm",
+    "first_seen": "2026-12-06T00:27:41.314461+00:00"
+  },
+  "fag": {
+    "mint": "CaVrz4HB1hRkiyzyFwLuvsh2hUSYQqgN7LcKtGU8bywg",
+    "first_seen": "2026-12-06T00:27:41.668424+00:00"
+  },
+  "chuchu": {
+    "mint": "AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump",
+    "first_seen": "2026-12-06T00:27:43.484349+00:00"
   }
 }
