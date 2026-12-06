@@ -75906,5 +75906,21 @@
   "qrbtc": {
     "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
     "first_seen": "2026-12-06T07:59:57.242521+00:00"
+  },
+  "sigil": {
+    "mint": "F1FeRLSL22gNaXzUEyr45vgvYXBD2f8mFBSLiSweeuLx",
+    "first_seen": "2026-12-06T16:57:53.048613+00:00"
+  },
+  "mrfh": {
+    "mint": "DQs7pN5dLkpiu1Skzxd63foKvsnySh1qf45RuCXQpump",
+    "first_seen": "2026-12-06T16:57:56.228279+00:00"
+  },
+  "dogesh": {
+    "mint": "9KxcaQFxwsm8whYsFET44oShprkuFMLZqSx8PVcnUnFS",
+    "first_seen": "2026-12-06T16:58:00.842632+00:00"
+  },
+  "blip": {
+    "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+    "first_seen": "2026-12-06T16:58:02.380116+00:00"
   }
 }
