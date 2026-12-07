@@ -75938,5 +75938,21 @@
   "dimbull": {
     "mint": "2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump",
     "first_seen": "2026-12-06T23:06:39.477941+00:00"
+  },
+  "dink": {
+    "mint": "E73bE7XUWZdgpy6N9D21Ho3997Rev2pedA9vtzGD1Usd",
+    "first_seen": "2026-12-07T04:12:54.324862+00:00"
+  },
+  "bitcoiner": {
+    "mint": "BvWYdGyeukF5B3hmiscENruTBfHXqrGfYKTYySJngzyc",
+    "first_seen": "2026-12-07T04:12:59.777111+00:00"
+  },
+  "pumpfrog": {
+    "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+    "first_seen": "2026-12-07T04:13:02.314324+00:00"
+  },
+  "asym": {
+    "mint": "GvhcCsqPtH3P199VCDj7iXxp7gMmnAtQdi66ieSCpump",
+    "first_seen": "2026-12-07T04:13:03.207637+00:00"
   }
 }
