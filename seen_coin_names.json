@@ -75962,5 +75962,33 @@
   "duh": {
     "mint": "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
     "first_seen": "2026-12-07T15:36:11.519301+00:00"
+  },
+  "gilla": {
+    "mint": "kbjPnaHPdExeBCHeiGBkXhFgvts4QWGoyquXAZS697S",
+    "first_seen": "2026-12-08T04:37:02.187177+00:00"
+  },
+  "deadfresh": {
+    "mint": "AnqvTNFcPKaVNDh4aCitZaBY13LSbmzXSj7t3Uhgpump",
+    "first_seen": "2026-12-08T04:37:03.245801+00:00"
+  },
+  "qmoth": {
+    "mint": "Ebqzyx1fahqhasEngLanaguDHAqP5nQJw7HxeMPT934C",
+    "first_seen": "2026-12-08T04:37:03.737470+00:00"
+  },
+  "grindoor": {
+    "mint": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+    "first_seen": "2026-12-08T04:37:09.484434+00:00"
+  },
+  "bitjesus": {
+    "mint": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+    "first_seen": "2026-12-08T04:37:10.347702+00:00"
+  },
+  "ballhog": {
+    "mint": "CxkCYaechZgja7y5v2tCXMQ5oVeYTFnwqgEFb9Q4zffD",
+    "first_seen": "2026-12-08T04:37:10.888419+00:00"
+  },
+  "holybear": {
+    "mint": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
+    "first_seen": "2026-12-08T04:37:11.104235+00:00"
   }
 }
