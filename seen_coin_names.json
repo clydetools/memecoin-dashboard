@@ -75990,5 +75990,25 @@
   "holybear": {
     "mint": "CGBUPhGtGXFimNd659PpxzxBujU3fWaDzmaaHyRRpump",
     "first_seen": "2026-12-08T04:37:11.104235+00:00"
+  },
+  "smallguy": {
+    "mint": "8qGR8kmrzZ7ndfUon7kicYEsZsjAg8DAPsaG4L8Upump",
+    "first_seen": "2026-12-08T15:54:20.361601+00:00"
+  },
+  "etchy": {
+    "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+    "first_seen": "2026-12-08T15:54:24.852009+00:00"
+  },
+  "neuralese": {
+    "mint": "GMfjoTsAi2XK66qkQU4ZSABq2t8yiiaEBHwUzKB2E8vV",
+    "first_seen": "2026-12-08T15:54:24.927969+00:00"
+  },
+  "pqm": {
+    "mint": "DZDRQPeUU3unKzKTsbg8MAZX8FNH5jVgqZ1DuoRyP4JH",
+    "first_seen": "2026-12-08T15:54:25.167387+00:00"
+  },
+  "liang": {
+    "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+    "first_seen": "2026-12-08T15:54:26.296012+00:00"
   }
 }
