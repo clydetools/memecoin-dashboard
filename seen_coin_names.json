@@ -76106,5 +76106,33 @@
   "qnts": {
     "mint": "BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump",
     "first_seen": "2026-12-10T04:34:11.723422+00:00"
+  },
+  "ccr": {
+    "mint": "8FWsAm5eEsMzPuMmJN2SLrEs7KB9zCep2nwkoKzRpump",
+    "first_seen": "2026-12-10T20:08:56.440126+00:00"
+  },
+  "cloakit": {
+    "mint": "3XqVJCjCg8raFF8E9PM5R2f8fL6jXyqbLbPzmBDvpump",
+    "first_seen": "2026-12-10T20:08:57.231779+00:00"
+  },
+  "lean": {
+    "mint": "7i1pHS5MXJ6ePPc5nctRLcLokaRr1hXgbnSUx4odpump",
+    "first_seen": "2026-12-10T20:08:57.633750+00:00"
+  },
+  "satpair": {
+    "mint": "CJC71c4QWY57jLSRrvP7os4L2faxtmRPAFJqBWCCpump",
+    "first_seen": "2026-12-10T20:09:01.898187+00:00"
+  },
+  "bitpe": {
+    "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "first_seen": "2026-12-10T20:09:01.970786+00:00"
+  },
+  "dac": {
+    "mint": "J8xRfnZpVVsLz5YQr7ViWzLgACsXWsq49YgL34PEcDUY",
+    "first_seen": "2026-12-10T20:09:02.165396+00:00"
+  },
+  "shrincs": {
+    "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+    "first_seen": "2026-12-10T20:09:08.421723+00:00"
   }
 }
