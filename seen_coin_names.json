@@ -76258,5 +76258,45 @@
   "zkoin": {
     "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
     "first_seen": "2026-12-13T07:46:16.375619+00:00"
+  },
+  "mour": {
+    "mint": "AUea27ebFXfcUJTQ4b3VPvsAm5oUtbgoS2m7L25Tpump",
+    "first_seen": "2026-12-13T23:12:55.349095+00:00"
+  },
+  "vibecode": {
+    "mint": "2j6nqVDwWCrjuUdUiwU9pNfMAXgc3yjH26pASkbppump",
+    "first_seen": "2026-12-13T23:12:57.102024+00:00"
+  },
+  "brume": {
+    "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+    "first_seen": "2026-12-13T23:13:01.454854+00:00"
+  },
+  "perplab": {
+    "mint": "GNXc8x3Q2RxqpY14oRmu7yU2ZoJ2ft8KosunE3wzvvEK",
+    "first_seen": "2026-12-13T23:13:01.518908+00:00"
+  },
+  "qsatoshi": {
+    "mint": "QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump",
+    "first_seen": "2026-12-13T23:13:01.629532+00:00"
+  },
+  "1coin": {
+    "mint": "GFG7DQx6sm9NXZRfEMV5ooBWMTRP1dU2zXhD8vp5uuHq",
+    "first_seen": "2026-12-13T23:13:02.482988+00:00"
+  },
+  "ordilink": {
+    "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+    "first_seen": "2026-12-13T23:13:03.076740+00:00"
+  },
+  "snowballv2": {
+    "mint": "FqrBuRNzAkx7s7NLMGqkgPY8sRvJPeYSCT46DLVfpump",
+    "first_seen": "2026-12-13T23:13:03.408394+00:00"
+  },
+  "hypha": {
+    "mint": "7fVpTd3cf4oKYZuhbnuuXmvHdMo4FYEWnPh1gYiopump",
+    "first_seen": "2026-12-13T23:13:03.759248+00:00"
+  },
+  "darekato": {
+    "mint": "HdjKadx8yGLxyoW6Nk7z5XZfdx9WYxDxzqQ3ViEApump",
+    "first_seen": "2026-12-13T23:13:04.426828+00:00"
   }
 }
