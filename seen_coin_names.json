@@ -76298,5 +76298,17 @@
   "darekato": {
     "mint": "HdjKadx8yGLxyoW6Nk7z5XZfdx9WYxDxzqQ3ViEApump",
     "first_seen": "2026-12-13T23:13:04.426828+00:00"
+  },
+  "galacoin": {
+    "mint": "FSD1jbSkXNEAEgnvsNgibkxHE5uwZW8axWTqxNGFFVc6",
+    "first_seen": "2026-12-14T10:50:31.048705+00:00"
+  },
+  "weights": {
+    "mint": "KYo1cYapJ2ihUzurnDuyPdKFNdzdpPYA4Pki3RRRbCm",
+    "first_seen": "2026-12-14T10:50:31.138707+00:00"
+  },
+  "si01": {
+    "mint": "BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump",
+    "first_seen": "2026-12-14T10:50:32.647532+00:00"
   }
 }
