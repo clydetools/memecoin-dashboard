@@ -77050,5 +77050,45 @@
   "polybear": {
     "mint": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
     "first_seen": "2026-12-15T23:09:41.193531+00:00"
+  },
+  "pictur": {
+    "mint": "5DxSbwwrVhdny5Ls5qXdRu3E2FsfrSMtnupDak2wpump",
+    "first_seen": "2026-12-15T23:19:31.302905+00:00"
+  },
+  "solucky": {
+    "mint": "DnQTm6nYyEVLEJAewYhwTBKcwtwxRzLaHjJmrEYUpump",
+    "first_seen": "2026-12-15T23:19:31.794903+00:00"
+  },
+  "sorex": {
+    "mint": "6PzqdynvhxBxcR1bdnQ5AWJJmfv4JZoQk5tVb2rTqNaX",
+    "first_seen": "2026-12-15T23:19:32.172111+00:00"
+  },
+  "omiguy": {
+    "mint": "ENajHtJvAiLZDj9o2A2cy3jmNeLCBEDGmmeEFhFRe7QG",
+    "first_seen": "2026-12-15T23:19:32.944398+00:00"
+  },
+  "tbkr": {
+    "mint": "ETtpqTeRtu64GqNg1YWifDkPfjiPaX7GwqfN97y6iZjy",
+    "first_seen": "2026-12-15T23:19:34.141870+00:00"
+  },
+  "galaxy": {
+    "mint": "2iZT3kyAsP48cXEZ8pjt9buvGjxkyCP6XuPQJkXXzqbx",
+    "first_seen": "2026-12-15T23:19:34.512343+00:00"
+  },
+  "chipto": {
+    "mint": "9HXRJsRZgzcWSPTQRJv61wbJkwj5npvWT5guoLovpump",
+    "first_seen": "2026-12-15T23:19:35.690536+00:00"
+  },
+  "burg": {
+    "mint": "7nQRvhfNT3B9vwXTiVFekqYXiRz8MxWJKT5sqtYxpump",
+    "first_seen": "2026-12-15T23:19:36.068566+00:00"
+  },
+  "naiwa": {
+    "mint": "CcSkyvvQeCYbLzwZKueKyvqFxRF84urHWqK8mgCWpump",
+    "first_seen": "2026-12-15T23:19:36.445901+00:00"
+  },
+  "skitzocat": {
+    "mint": "Fnot7AxYfVa6FD59mhgjGsqmrLnDnpZaUXza7yh9uWkj",
+    "first_seen": "2026-12-15T23:19:41.610113+00:00"
   }
 }
