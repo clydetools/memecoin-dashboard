@@ -77090,5 +77090,37 @@
   "skitzocat": {
     "mint": "Fnot7AxYfVa6FD59mhgjGsqmrLnDnpZaUXza7yh9uWkj",
     "first_seen": "2026-12-15T23:19:41.610113+00:00"
+  },
+  "bomber": {
+    "mint": "8hrnqSrCJLGzbHynaxbagVtK1rLNx4YLgkU5H5dsiJDz",
+    "first_seen": "2026-12-15T23:29:39.145525+00:00"
+  },
+  "jormo": {
+    "mint": "D2FuwXSXsqS6J3eJgHM3MTzzRkk8LPvgZa8gjueXezK",
+    "first_seen": "2026-12-15T23:29:39.508796+00:00"
+  },
+  "baconjesus": {
+    "mint": "GTuXNqi3TedAJZ24wuvY4cdjpGVpKgzdZfTi6fTqpump",
+    "first_seen": "2026-12-15T23:29:39.874920+00:00"
+  },
+  "golem": {
+    "mint": "5ejxArjyd9Y9t8LJaCYbMs6NhHuUSqDhfeRk7kM7pump",
+    "first_seen": "2026-12-15T23:29:40.262924+00:00"
+  },
+  "kfun": {
+    "mint": "2Gf1GmjBUNNuQui6Ldfs4u3vKcTXCXPgrthBE19mPDE8",
+    "first_seen": "2026-12-15T23:29:45.827769+00:00"
+  },
+  "jegaj": {
+    "mint": "FjyC1eCS9KpbenJct34fWJwiRLCyPxvGxvAX7AtLpump",
+    "first_seen": "2026-12-15T23:29:46.511712+00:00"
+  },
+  "galaxycoin": {
+    "mint": "PpRmEN8zrcRUEKYkWebCUXbAeGtLcGjysB8ZiRyysrp",
+    "first_seen": "2026-12-15T23:29:50.640873+00:00"
+  },
+  "fronks": {
+    "mint": "hfB1CTyoQRSnXKDi3CkNa5TNaWLKSUhRr3mgYHRpump",
+    "first_seen": "2026-12-15T23:29:50.699511+00:00"
   }
 }
