@@ -76758,5 +76758,53 @@
   "yokai": {
     "mint": "2jEJwaeJ7ZEbxg6twPQux3ibEtFkksRGumWxonCupump",
     "first_seen": "2026-12-15T21:39:54.414423+00:00"
+  },
+  "comet": {
+    "mint": "D6kQcP1s2QeejuY7yLUFdYHP2qYWK2p4vC16Qow7pump",
+    "first_seen": "2026-12-15T21:59:37.556065+00:00"
+  },
+  "gulag": {
+    "mint": "GotSbDdffjFQqa7HByq7fQ9Ky1pESyuBkftRXDMVpump",
+    "first_seen": "2026-12-15T21:59:38.110958+00:00"
+  },
+  "vxth": {
+    "mint": "7RPKw6p4nHGr8cpsaPKXFcYZn7Q3pfhxKgqdYgdC1Jed",
+    "first_seen": "2026-12-15T21:59:38.645130+00:00"
+  },
+  "cpy": {
+    "mint": "8tCZHafWXMTzqj1xLeecg68ohVveZgGyPtsLHbM98Dze",
+    "first_seen": "2026-12-15T21:59:39.193174+00:00"
+  },
+  "fade": {
+    "mint": "7wUY9Dg6jUBku4cgfqiWTYkXUY21kbk4fntoZA5npump",
+    "first_seen": "2026-12-15T21:59:39.759850+00:00"
+  },
+  "kbomb": {
+    "mint": "7kkLyXvPZ6Hq7W9Y2mpWCAfBZLvaF1yChfQGgvi6pump",
+    "first_seen": "2026-12-15T21:59:41.359148+00:00"
+  },
+  "swlly": {
+    "mint": "4jy8yM86jxzaHWByDqTAQT6JrktkwYbuMAXr2kvNQQw8",
+    "first_seen": "2026-12-15T21:59:41.904270+00:00"
+  },
+  "tana": {
+    "mint": "AGW5rM1GVeyNk2B6wyBVuBcAmMFNapA4PMt3grXjpump",
+    "first_seen": "2026-12-15T21:59:42.962026+00:00"
+  },
+  "duckling": {
+    "mint": "GU1V2gJzsqt8if2dm1kw38dfDDnV6AQXF5A79pyePrvJ",
+    "first_seen": "2026-12-15T21:59:43.519301+00:00"
+  },
+  "sknbk": {
+    "mint": "93UoTsKgUeLBfAXP7oQkPycKKg1NJQiPaQeSnAewpump",
+    "first_seen": "2026-12-15T21:59:44.052201+00:00"
+  },
+  "blnknt": {
+    "mint": "4ACfbRLV5eCYcxK9g34oAGTdvNhnn9MwZMFKT22Zf7x9",
+    "first_seen": "2026-12-15T21:59:45.066743+00:00"
+  },
+  "sqqq": {
+    "mint": "SQQQAa3gUxgnqcEsdjPA4RQNQBgB97TnG2hJhk2WaGE",
+    "first_seen": "2026-12-15T21:59:49.426864+00:00"
   }
 }
