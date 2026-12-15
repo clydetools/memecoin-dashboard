@@ -77010,5 +77010,45 @@
   "p7": {
     "mint": "8bJMN4umMfT5L47ASbbCwNc7WcCL6cwwTDNkmR1vZE1U",
     "first_seen": "2026-12-15T22:59:44.698837+00:00"
+  },
+  "trnchln": {
+    "mint": "5nA2SYSSwKaduV1rY42iY5j9HDrpSgN8vuXgR2VDig3N",
+    "first_seen": "2026-12-15T23:09:30.639274+00:00"
+  },
+  "female": {
+    "mint": "93MKm1oGKCsPRVB8JFmQ1fZBfqkitqxgLJ4MY1xPpump",
+    "first_seen": "2026-12-15T23:09:31.110276+00:00"
+  },
+  "spcx6900": {
+    "mint": "9ecU39274sxf8KZCZJgAMnWXyEg5bj6GHo3oaMQYpump",
+    "first_seen": "2026-12-15T23:09:32.215525+00:00"
+  },
+  "arman": {
+    "mint": "CfFMhSUG1YCXcFpoZxFyu8wHeSQiD5foX6wkgiZyFWhz",
+    "first_seen": "2026-12-15T23:09:32.626576+00:00"
+  },
+  "make99": {
+    "mint": "3eRiPd3eRHFknHv3ztkqDp3EpmwjEn1MqePNAWd2WDek",
+    "first_seen": "2026-12-15T23:09:33.003243+00:00"
+  },
+  "wobuswenx": {
+    "mint": "95hSpvUPK1LaneDz7s14iUi9gxqqMm7FBEahXrxaiRF8",
+    "first_seen": "2026-12-15T23:09:33.375281+00:00"
+  },
+  "cowita": {
+    "mint": "B46bamRc5euuRtAE99GvmBaYpU5mpf2GGcfTEkc3AUGZ",
+    "first_seen": "2026-12-15T23:09:34.130192+00:00"
+  },
+  "edec": {
+    "mint": "CSnbovaWhotV7bLdGDUdagGu81eraAvA2smfGCJSx2eF",
+    "first_seen": "2026-12-15T23:09:38.854332+00:00"
+  },
+  "looksmaxing": {
+    "mint": "2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump",
+    "first_seen": "2026-12-15T23:09:40.405306+00:00"
+  },
+  "polybear": {
+    "mint": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+    "first_seen": "2026-12-15T23:09:41.193531+00:00"
   }
 }
