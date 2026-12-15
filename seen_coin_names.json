@@ -76838,5 +76838,37 @@
   "deadmanrolin": {
     "mint": "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump",
     "first_seen": "2026-12-15T22:09:41.969865+00:00"
+  },
+  "penelope": {
+    "mint": "CyzcF93dx47Q8ihq9LdYvBDLta3RgS5Xde9CuxqhLdZB",
+    "first_seen": "2026-12-15T22:19:32.184914+00:00"
+  },
+  "aura82": {
+    "mint": "4ZKzmNWc8nhRkjTeWAPr9st1wK1tE99WdQ98QdTyy7r6",
+    "first_seen": "2026-12-15T22:19:33.276796+00:00"
+  },
+  "dmzz": {
+    "mint": "8ZKNpTT8v5o65vMHGgFMT5oHXkSeMtE9RLwZrybVq5CR",
+    "first_seen": "2026-12-15T22:19:35.514985+00:00"
+  },
+  "nvdhrrcn": {
+    "mint": "4bkJzDYx2qBRANHnATyuR3MvthLu45kGGDUX8nYxUoEy",
+    "first_seen": "2026-12-15T22:19:36.023562+00:00"
+  },
+  "donutsmp": {
+    "mint": "SWYxyUG3VS9tB1bRmeGxayTPtUMSFoXXsQnXWuipump",
+    "first_seen": "2026-12-15T22:19:36.520912+00:00"
+  },
+  "axmas": {
+    "mint": "CtP8W2CC4afYfCAHEo8hPwS49CqyrH6i3mfTN9T4pump",
+    "first_seen": "2026-12-15T22:19:37.021275+00:00"
+  },
+  "gitik": {
+    "mint": "HUihnS2yxxqk8bd2AAbXiZQNe4QQ7hvSWmQf6m2Zpump",
+    "first_seen": "2026-12-15T22:19:37.513497+00:00"
+  },
+  "evilfred": {
+    "mint": "EwNCgTdhtHfajqaP3SaJmW1tonv9kWFcQ7oQyV8DMQyb",
+    "first_seen": "2026-12-15T22:19:43.563034+00:00"
   }
 }
