@@ -76870,5 +76870,49 @@
   "evilfred": {
     "mint": "EwNCgTdhtHfajqaP3SaJmW1tonv9kWFcQ7oQyV8DMQyb",
     "first_seen": "2026-12-15T22:19:43.563034+00:00"
+  },
+  "grnct": {
+    "mint": "YUwEZPqB5jvQ1bUbV3XEUktb5si14kJh2s8oEf3qvkM",
+    "first_seen": "2026-12-15T22:29:34.598948+00:00"
+  },
+  "freq": {
+    "mint": "ELn8whebtEjq4hX6UwXBMqH6xUjw5Er8uELDgiM8pump",
+    "first_seen": "2026-12-15T22:29:35.321742+00:00"
+  },
+  "huxvy": {
+    "mint": "G8AaEWKFqm6YByKESGp4yZPU4VDWuP4BFjq2cau7Ueas",
+    "first_seen": "2026-12-15T22:29:35.709316+00:00"
+  },
+  "squar": {
+    "mint": "2kdMeXRRYeq5w8YZXPHoU32vAx9wsiWL2tcMekZApump",
+    "first_seen": "2026-12-15T22:29:36.105838+00:00"
+  },
+  "bu25": {
+    "mint": "2yz1BpqJ4cCa3RRxrVdJd9GR4CCy9AeYm99ZVjqW64Bs",
+    "first_seen": "2026-12-15T22:29:36.816919+00:00"
+  },
+  "effct": {
+    "mint": "777T59jGGpY42RUvdKqjZkwKy83MQmqWC84phprmCJPn",
+    "first_seen": "2026-12-15T22:29:37.186916+00:00"
+  },
+  "gambul": {
+    "mint": "5YPV19JRS7isug63s3D7kXhqnWd5hwqewr2LYj9zGnt9",
+    "first_seen": "2026-12-15T22:29:37.580482+00:00"
+  },
+  "shnj": {
+    "mint": "FcBoxZKepCuksHSLPaXgjTBPRyVrf1yvte53DZEjpump",
+    "first_seen": "2026-12-15T22:29:38.304375+00:00"
+  },
+  "mmcns": {
+    "mint": "AU7U6e5TA5mvx98DT3NLpQ56z8n8vxMyufggU9FZQVBb",
+    "first_seen": "2026-12-15T22:29:42.540880+00:00"
+  },
+  "bitballs": {
+    "mint": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
+    "first_seen": "2026-12-15T22:29:42.628983+00:00"
+  },
+  "launchoor": {
+    "mint": "2h5VDDExyDESnU2NZ1aLXfL4NDGbzfboVE6XDi9bd5gP",
+    "first_seen": "2026-12-15T22:29:42.736157+00:00"
   }
 }
