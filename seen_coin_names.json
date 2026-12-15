@@ -76946,5 +76946,29 @@
   "adeline": {
     "mint": "8LfgqNuHvLwmnbpobd6fmWwtPcbUp2TCUjHUPN9tzngK",
     "first_seen": "2026-12-15T22:39:45.296781+00:00"
+  },
+  "chipsen": {
+    "mint": "FnmnigphXLqGY1RbAXJtPqjbwkiyu6WeejWdXbhspump",
+    "first_seen": "2026-12-15T22:49:33.014817+00:00"
+  },
+  "flick": {
+    "mint": "9rw5XN1V2yWCPacJUKAAJm9mbBb154P2K7m3HnsjWi5j",
+    "first_seen": "2026-12-15T22:49:33.566898+00:00"
+  },
+  "supe": {
+    "mint": "8E13GUsx6Xhx8rLv71i4ZUL3zDCAdkP2ikG4ty2W9rH2",
+    "first_seen": "2026-12-15T22:49:35.068783+00:00"
+  },
+  "soln": {
+    "mint": "9Ld8wMgz9x9AwnyoPmpyTwbWY8Jjiz9JWT3YqrVepump",
+    "first_seen": "2026-12-15T22:49:36.121566+00:00"
+  },
+  "pxt": {
+    "mint": "87tG2rFZGxvvoKuggT6PtCWzRPWJmgAW72PKuoaVoxNd",
+    "first_seen": "2026-12-15T22:49:38.138017+00:00"
+  },
+  "fedhike": {
+    "mint": "7MapiDpwLJJ4cjPsCvYe2MDLFrKhp3Qj1C2LB4Eupump",
+    "first_seen": "2026-12-15T22:49:43.178762+00:00"
   }
 }
