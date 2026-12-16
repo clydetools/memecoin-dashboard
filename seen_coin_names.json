@@ -78090,5 +78090,9 @@
   "goji": {
     "mint": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
     "first_seen": "2026-12-16T06:50:04.841857+00:00"
+  },
+  "satpad": {
+    "mint": "DG98eDWK7eZoZ61eRMyKC7rcQqguxrxgJJqCMwrbvb5e",
+    "first_seen": "2026-12-16T06:59:56.698171+00:00"
   }
 }
