@@ -78094,5 +78094,13 @@
   "satpad": {
     "mint": "DG98eDWK7eZoZ61eRMyKC7rcQqguxrxgJJqCMwrbvb5e",
     "first_seen": "2026-12-16T06:59:56.698171+00:00"
+  },
+  "turboqua": {
+    "mint": "Ei4RDF1pHaxEYoa89PcasghGph91ZqoN5iLtkaTYeQDe",
+    "first_seen": "2026-12-16T07:10:01.835471+00:00"
+  },
+  "miipvchi": {
+    "mint": "7F6gkXYycCtG6pJfpedMZrmDmKNk24PYhQat61cDpK9W",
+    "first_seen": "2026-12-16T07:10:07.468115+00:00"
   }
 }
