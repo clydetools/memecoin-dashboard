@@ -78814,5 +78814,41 @@
   "spacechip": {
     "mint": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
     "first_seen": "2026-12-16T21:00:11.477872+00:00"
+  },
+  "ori": {
+    "mint": "Huat7dH6Q8Y1nNpXaKfikcPvVeVhcuU7sihigFz3pump",
+    "first_seen": "2026-12-16T21:09:54.750160+00:00"
+  },
+  "ledchi": {
+    "mint": "8JHxjyXcRjCEFd8uJ9r9dk1qYd5Frn9idTsHRKpVpump",
+    "first_seen": "2026-12-16T21:09:55.750868+00:00"
+  },
+  "sunnybul": {
+    "mint": "F77cNWJuiSPXnxiGNPSJFwVGg2inp2pXSruTMPpvBB5x",
+    "first_seen": "2026-12-16T21:09:56.278485+00:00"
+  },
+  "ocesur": {
+    "mint": "AhYuFV6roXpSP1QpWTwokp91ZeNWncD2coKTdJ3rpump",
+    "first_seen": "2026-12-16T21:09:56.801223+00:00"
+  },
+  "tmtg": {
+    "mint": "4zFar3FNN3yvF9AVmXjeiafuygrc8Uh65vhcLfMjWQBu",
+    "first_seen": "2026-12-16T21:09:57.311996+00:00"
+  },
+  "nf42": {
+    "mint": "3NxvCLSRoiuvXYa8FBuopYjjrdWUM4BMZgHKEbuEJmim",
+    "first_seen": "2026-12-16T21:09:57.774031+00:00"
+  },
+  "trenchmas": {
+    "mint": "FYAKWJ4c5xDemVWQmNvXRoqLfMQ6mrDxD2MyCrCupump",
+    "first_seen": "2026-12-16T21:09:58.285150+00:00"
+  },
+  "youart": {
+    "mint": "75PV3iS5X5ynUnJnGP9UZKmVupskse5MLUbDeKyDxK3y",
+    "first_seen": "2026-12-16T21:10:02.809470+00:00"
+  },
+  "anna": {
+    "mint": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+    "first_seen": "2026-12-16T21:10:03.612848+00:00"
   }
 }
