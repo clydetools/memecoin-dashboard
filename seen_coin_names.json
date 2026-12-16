@@ -78870,5 +78870,25 @@
   "tobby": {
     "mint": "tobbUPT1c7o5QrSi63sieMZXHDRurKSzqgJwtfy4y3R",
     "first_seen": "2026-12-16T21:30:01.213909+00:00"
+  },
+  "royalai": {
+    "mint": "FsFKqdk8vTvnF7NmLMMQw4fhEka3PkfHQX18mC6pi8xX",
+    "first_seen": "2026-12-16T21:39:55.455866+00:00"
+  },
+  "memeland": {
+    "mint": "25bDRo3BQUfNdEoZEiJp93R9o4MtBNAXe1BM2CZVRPfs",
+    "first_seen": "2026-12-16T21:40:00.559441+00:00"
+  },
+  "zackd": {
+    "mint": "4t2WygSigjis2drjPya4qVvTjrD1dZPmfHNNdVAUzZhq",
+    "first_seen": "2026-12-16T21:40:00.698234+00:00"
+  },
+  "brokagenc": {
+    "mint": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+    "first_seen": "2026-12-16T21:40:00.790730+00:00"
+  },
+  "berentstei": {
+    "mint": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
+    "first_seen": "2026-12-16T21:40:01.577856+00:00"
   }
 }
