@@ -78298,5 +78298,29 @@
   "agenfork": {
     "mint": "6o3yt9HWhNv2FmHekqgtUbi9jF7SnpjA7BstQJhSF2KZ",
     "first_seen": "2026-12-16T18:30:07.810686+00:00"
+  },
+  "sophia": {
+    "mint": "EQSaMfYv6zZZ6HZCS1Z52EhY2NqknjcXNnYzoV7gpump",
+    "first_seen": "2026-12-16T18:39:53.691839+00:00"
+  },
+  "goop": {
+    "mint": "Exo7XXwuHSE5SvwFJNtJzkjrXPW5upwe88K4jE9m14gY",
+    "first_seen": "2026-12-16T18:39:56.187247+00:00"
+  },
+  "loved": {
+    "mint": "89v8aKohcB2gwX6EWAoZ9WL8gytkweV4PEJVjL2VeovX",
+    "first_seen": "2026-12-16T18:39:58.112797+00:00"
+  },
+  "mancy": {
+    "mint": "CCdG611gCt7qJzDeTFh6nhceMCaCqMqyULV69Qt4q4jD",
+    "first_seen": "2026-12-16T18:40:02.686430+00:00"
+  },
+  "santachat": {
+    "mint": "GhYqp835ZerB13qBRpXHXmDK9YCkjauUwwaJx3BDpump",
+    "first_seen": "2026-12-16T18:40:02.795658+00:00"
+  },
+  "winna": {
+    "mint": "83juXVPxxLajHbrr84E5jqkDAVD72k4pxGRwnvhUERZE",
+    "first_seen": "2026-12-16T18:40:03.229064+00:00"
   }
 }
