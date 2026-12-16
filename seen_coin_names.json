@@ -78394,5 +78394,53 @@
   "spread": {
     "mint": "Ea2fKcPFQMB2iQocARQEWqKTiaKTSzxnK4QSsyp8pump",
     "first_seen": "2026-12-16T19:29:55.024886+00:00"
+  },
+  "spread147": {
+    "mint": "HA9QQ7BRW7RPNHGUvofiVTcnGF6XwUBKqW15nZESFfjR",
+    "first_seen": "2026-12-16T19:39:53.861679+00:00"
+  },
+  "bloxodds": {
+    "mint": "C42ZzX3JK1yJ7vQ79vKTYni2L48gjdW1aiNh68Q7pump",
+    "first_seen": "2026-12-16T19:39:54.409715+00:00"
+  },
+  "santapad": {
+    "mint": "Coe2qwd6zVCBmUMwfovAciJUbE42G5XHUUDjp91pump",
+    "first_seen": "2026-12-16T19:39:54.896942+00:00"
+  },
+  "spread148": {
+    "mint": "HuQrib8juqrEdwavfLkoB3mEBqnm7Je3nCN9jJ9H9fCr",
+    "first_seen": "2026-12-16T19:39:55.933600+00:00"
+  },
+  "ironfronti": {
+    "mint": "9m9zMkAdF1AJ5wL2zBf6Kvro7UE2Qyt1a7qbsKYmpump",
+    "first_seen": "2026-12-16T19:39:56.477831+00:00"
+  },
+  "clavtoshi": {
+    "mint": "HzGnby5yXKtVXi61WXPjuC5DmQqh4ym7fSke9vsrpump",
+    "first_seen": "2026-12-16T19:39:57.333223+00:00"
+  },
+  "yotpo": {
+    "mint": "HFYu1DvUhPo9t5bKWyhaee7Nbgcz3LjfGPasRyDApump",
+    "first_seen": "2026-12-16T19:39:57.809020+00:00"
+  },
+  "spread149": {
+    "mint": "3AnG5bLhc7TPoP1dE3L1hxSJAeuZbkgXLZZJNqq2ixsV",
+    "first_seen": "2026-12-16T19:39:58.265831+00:00"
+  },
+  "spread150": {
+    "mint": "HXb15eZSvTWdUb2aZZ4mRZS1uLJnkzafq5VjEqbkTERq",
+    "first_seen": "2026-12-16T19:39:59.174058+00:00"
+  },
+  "25chan": {
+    "mint": "Fk4y3b3Qi4tJVeHi44cKMKhVV4KKxhAjrKfYPUfUwYAC",
+    "first_seen": "2026-12-16T19:40:04.166388+00:00"
+  },
+  "notart": {
+    "mint": "GSsohdPWqxAgCb1vbdAsKfpia3oYgGYYh3nmHb9apump",
+    "first_seen": "2026-12-16T19:40:04.813449+00:00"
+  },
+  "keel": {
+    "mint": "5gHATHqy5Zyiw2wKBCUWpCaLoZCuYGC7kyFbUWn3khoT",
+    "first_seen": "2026-12-16T19:40:05.031328+00:00"
   }
 }
