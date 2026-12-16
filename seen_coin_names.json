@@ -79058,5 +79058,21 @@
   "vasya": {
     "mint": "FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump",
     "first_seen": "2026-12-16T23:39:59.539293+00:00"
+  },
+  "kurz": {
+    "mint": "6rzc68VRrGFaBj3Aj3XZ66wYuUXa3qbPtm2C49oapump",
+    "first_seen": "2026-12-16T23:49:54.799912+00:00"
+  },
+  "bravecat": {
+    "mint": "4omQoUT78aQUd6rmJSKkFQQuMJZdU8hj4cGMrPJnCb4g",
+    "first_seen": "2026-12-16T23:49:55.886920+00:00"
+  },
+  "staticcat": {
+    "mint": "G5Rer6LX4MhN7KLhuqbwcqGFDMuc5uk4X4ZvA3qWpump",
+    "first_seen": "2026-12-16T23:49:56.403071+00:00"
+  },
+  "bonsai": {
+    "mint": "2NNKAzfPQ36Fu5pHemSFJRgox2JuWZsW5T7w6MLS5jzu",
+    "first_seen": "2026-12-16T23:49:57.344019+00:00"
   }
 }
