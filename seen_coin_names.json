@@ -78042,5 +78042,33 @@
   "waink": {
     "mint": "4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1",
     "first_seen": "2026-12-16T06:10:04.499728+00:00"
+  },
+  "neoncact": {
+    "mint": "4aAurAbU5LuhEteav3t5YP7VvsrAo4Hr84tQ3XdKZpTf",
+    "first_seen": "2026-12-16T06:19:54.582689+00:00"
+  },
+  "yonyx": {
+    "mint": "9Gob7whx1cbBMsvY3zmqf33gaDbQotrwcaCgyKeWsDcp",
+    "first_seen": "2026-12-16T06:19:55.695024+00:00"
+  },
+  "poporo": {
+    "mint": "6ZkrQuBKkKut72w8uHgyFwqGHNTKa8NwdnskbPsBpump",
+    "first_seen": "2026-12-16T06:19:56.722776+00:00"
+  },
+  "hyban": {
+    "mint": "9MqZPD961TvUss3Dk7qN2Y6qnAQRkRDC4vmAcN1ABpcZ",
+    "first_seen": "2026-12-16T06:19:57.726721+00:00"
+  },
+  "megaotte": {
+    "mint": "GRgUNX5BVFbdKUebENvp5ySukFc9FWKDRs2UQrJoCAFc",
+    "first_seen": "2026-12-16T06:19:58.291475+00:00"
+  },
+  "compound": {
+    "mint": "4Un35kV7AC63WaBRrLCKht6sAe6ghEpkM1GnUKvctkB8",
+    "first_seen": "2026-12-16T06:20:02.807375+00:00"
+  },
+  "friends": {
+    "mint": "2MYMpdbNSmsRVFNJ7zmQNGj4WonVcv5u3XvxEhr98bzb",
+    "first_seen": "2026-12-16T06:20:04.099921+00:00"
   }
 }
