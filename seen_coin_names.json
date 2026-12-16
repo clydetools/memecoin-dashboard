@@ -78766,5 +78766,29 @@
   "rudolph": {
     "mint": "HJH9WYRQnPz7mBkobBP1jaWDo7i8VjsxJTSquptpaxKT",
     "first_seen": "2026-12-16T20:40:14.778033+00:00"
+  },
+  "bithub": {
+    "mint": "Z7bM66eVm1wKzxHZkpD5RDB7m6o52zhoDzVozbvpump",
+    "first_seen": "2026-12-16T20:49:55.166448+00:00"
+  },
+  "goldenow": {
+    "mint": "J9tZhTJk1MzGkvM2MzYg7oHcoiNdzgAs1aV38RHJuVbK",
+    "first_seen": "2026-12-16T20:49:55.708345+00:00"
+  },
+  "babadzaki": {
+    "mint": "HfEW4ypFXsHicRTqqcgAKdZkoVFPxEJhmcLCCQJtpump",
+    "first_seen": "2026-12-16T20:49:56.464472+00:00"
+  },
+  "agoria": {
+    "mint": "Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump",
+    "first_seen": "2026-12-16T20:49:56.909174+00:00"
+  },
+  "smb": {
+    "mint": "9h8rXq8PZvjjDsHeH9JRTWLjK9pEqJjT4CoXPvV2TK6R",
+    "first_seen": "2026-12-16T20:49:57.312968+00:00"
+  },
+  "openneon": {
+    "mint": "GgTBT3XDmSodtVeNHyQv2F7y6BmHaTth1mkqc3cGMqYK",
+    "first_seen": "2026-12-16T20:50:03.027878+00:00"
   }
 }
