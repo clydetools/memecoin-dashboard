@@ -78790,5 +78790,29 @@
   "openneon": {
     "mint": "GgTBT3XDmSodtVeNHyQv2F7y6BmHaTth1mkqc3cGMqYK",
     "first_seen": "2026-12-16T20:50:03.027878+00:00"
+  },
+  "megafrog": {
+    "mint": "2VHRJ1bUq6NfrmidrhbeJbs6ZoMHqi638x7B9HUGzdzp",
+    "first_seen": "2026-12-16T21:00:01.595533+00:00"
+  },
+  "qua68": {
+    "mint": "2d3tqnhRf4CLcJL8VKjnGP4E7ZmYupiL1SaPX4iXowW5",
+    "first_seen": "2026-12-16T21:00:02.163831+00:00"
+  },
+  "neurex": {
+    "mint": "44qGyCoqaG9AXWCAGaSSWKd7L6YXJogYgAexVRfKpump",
+    "first_seen": "2026-12-16T21:00:03.213475+00:00"
+  },
+  "oak": {
+    "mint": "51jAi7UcVtgHBjxtWGUjcsz6YSfDGcpkL42WdYSALaok",
+    "first_seen": "2026-12-16T21:00:05.838941+00:00"
+  },
+  "pa64": {
+    "mint": "6VU2WzDL4h1F9qXUx7BT3PBHJDMEsjykU4zYGDR2qNxB",
+    "first_seen": "2026-12-16T21:00:06.921253+00:00"
+  },
+  "spacechip": {
+    "mint": "7VjMcBrHx5ZzCLYupB8Z4TcQHPwyZp6L3iVpc4Tgpump",
+    "first_seen": "2026-12-16T21:00:11.477872+00:00"
   }
 }
