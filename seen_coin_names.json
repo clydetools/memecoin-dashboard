@@ -78214,5 +78214,25 @@
   "ageninu": {
     "mint": "6tusMP9KVNuov2fhKDs9tE66kzaFEbenrvW3R3ZLdzsS",
     "first_seen": "2026-12-16T17:40:02.206589+00:00"
+  },
+  "sminem": {
+    "mint": "2gZ6p7wpxNaw6HWW6ie8xweFJ9c2nmjtXBSotoPh2vxX",
+    "first_seen": "2026-12-16T17:49:54.329709+00:00"
+  },
+  "fluenc": {
+    "mint": "ETBVmseScBUf942uTgTYyghi1iEkfsjnuiXfrkmepump",
+    "first_seen": "2026-12-16T17:49:54.777165+00:00"
+  },
+  "kaiium": {
+    "mint": "4Hz1kKEiAy15JN6hpGDaBEZ3p83xVBnggFM3E22An7vC",
+    "first_seen": "2026-12-16T17:49:55.199526+00:00"
+  },
+  "biggift": {
+    "mint": "7shproS29AN2yCtqgCM1HRxZZfrsXqguf1PNVczPuY26",
+    "first_seen": "2026-12-16T17:49:55.604813+00:00"
+  },
+  "solmon": {
+    "mint": "GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump",
+    "first_seen": "2026-12-16T17:50:00.989002+00:00"
   }
 }
