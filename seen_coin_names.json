@@ -77934,5 +77934,17 @@
   "upcopy": {
     "mint": "GRAsDcVo7xzd1Husk4bENGUkNNHrFmsn4Aqkefz9tufH",
     "first_seen": "2026-12-16T04:39:35.886172+00:00"
+  },
+  "cedoan": {
+    "mint": "9QinNX5Q8f3b8K8XdPWD2MEmTC4vNNwWSCPK2oshtDPz",
+    "first_seen": "2026-12-16T04:49:33.930123+00:00"
+  },
+  "cedu": {
+    "mint": "7SVuKeiRiU92Ru5ufxiBve6dhxtMbctpLinYTcoJeFdx",
+    "first_seen": "2026-12-16T04:49:35.141883+00:00"
+  },
+  "chibuby": {
+    "mint": "8UU3d8yPgU4bveNfv2toKzZSMeEH4LG55NVHPqyfpump",
+    "first_seen": "2026-12-16T04:49:39.655522+00:00"
   }
 }
