@@ -77682,5 +77682,17 @@
   "matrioshka": {
     "mint": "59u1grC4D6rsZMPtpbSXvBVpGmoY4G5fUj1NvWDYqwkV",
     "first_seen": "2026-12-16T03:09:48.939908+00:00"
+  },
+  "oriental": {
+    "mint": "F771dPiBpyPEYKotP8HhrssnQLSTbq1CaUb2vFr4HxR9",
+    "first_seen": "2026-12-16T03:19:39.558586+00:00"
+  },
+  "asstra": {
+    "mint": "34ha7E5UaQbHH9JkGGVn7CMWutSd93HUxtP4DaTVCe9Q",
+    "first_seen": "2026-12-16T03:19:40.152830+00:00"
+  },
+  "jax": {
+    "mint": "9kqAAZi4bu1FC7mQA38pjWrP5ndJJ9c6H5m2qHDn6NeT",
+    "first_seen": "2026-12-16T03:19:41.299017+00:00"
   }
 }
