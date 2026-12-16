@@ -78914,5 +78914,21 @@
   "brokbtc": {
     "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
     "first_seen": "2026-12-16T21:50:01.245738+00:00"
+  },
+  "basedbea": {
+    "mint": "EfrpF7p6K6fkN482b38wdxH4mMJGaAG1FdMza8UMN6wU",
+    "first_seen": "2026-12-16T22:00:18.510829+00:00"
+  },
+  "pilotcat": {
+    "mint": "GLAhJUsu4TrrgS8KgU9nwaL2kx66uGRzF3VzpRBm4U5C",
+    "first_seen": "2026-12-16T22:00:19.814438+00:00"
+  },
+  "exciti": {
+    "mint": "B5hqChZig5Q3W6RwpRSmurGETQA48H8fDxJdWkexa5Yp",
+    "first_seen": "2026-12-16T22:00:21.023362+00:00"
+  },
+  "girl69": {
+    "mint": "Hb2UXpS8w2oQ6EX8ATFhTdHfaLDfxwd8EcBdByEaFyKp",
+    "first_seen": "2026-12-16T22:00:21.628995+00:00"
   }
 }
