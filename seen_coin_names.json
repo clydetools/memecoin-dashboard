@@ -77426,5 +77426,25 @@
   "callmas": {
     "mint": "28R6eB5m7LPEcvQeg1LYRDyKvVgHYQxpunfbUJMbaLTs",
     "first_seen": "2026-12-16T01:19:42.349517+00:00"
+  },
+  "care": {
+    "mint": "CpsBPRhiebRfp5zUYZAmTMGjBKJDuBdf5bMM31eJpump",
+    "first_seen": "2026-12-16T01:29:44.338542+00:00"
+  },
+  "quokko": {
+    "mint": "4QDxpRYhiGsvmry3fbF5TfFQSALvgUgcas7rJwtmpump",
+    "first_seen": "2026-12-16T01:29:45.501865+00:00"
+  },
+  "potter": {
+    "mint": "EMm8XBuNpuXsaqYFc6QKB9YZiTNahHX5C9KDF1zMjvjo",
+    "first_seen": "2026-12-16T01:29:46.715583+00:00"
+  },
+  "doofai": {
+    "mint": "EiBgSP1Lg7cciSGHL6fHTEN5AHcjKTpXQWB7NPupump",
+    "first_seen": "2026-12-16T01:29:47.326158+00:00"
+  },
+  "uncommon": {
+    "mint": "2gsP14Cgh8wC9iuYh4LchcSeEYnW1nxKp69omjGdFwpu",
+    "first_seen": "2026-12-16T01:29:51.741035+00:00"
   }
 }
