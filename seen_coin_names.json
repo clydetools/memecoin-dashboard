@@ -78890,5 +78890,29 @@
   "berentstei": {
     "mint": "9MxbKDD2EdbpARjqD62KUTiHUyeU3468eTJXVrW1pump",
     "first_seen": "2026-12-16T21:40:01.577856+00:00"
+  },
+  "goldende": {
+    "mint": "D4CNUU8VqApykJd192W4VbAoEzT2nnKZo28pDSGW9adX",
+    "first_seen": "2026-12-16T21:49:53.732094+00:00"
+  },
+  "fiuidas": {
+    "mint": "4MFN2q3Yi49BY633NBkz7E6QGKQQrk7rB3CeYb2fpump",
+    "first_seen": "2026-12-16T21:49:54.733981+00:00"
+  },
+  "hair": {
+    "mint": "HHeDfvXAXrviPb1TuVixJUzxUpv6iFpzm5FHhHVdy1Bf",
+    "first_seen": "2026-12-16T21:49:55.269091+00:00"
+  },
+  "launchpro": {
+    "mint": "8U5xggf5JcA6sjAmkSFjkURdVB9PMasTHX7g3XYdpump",
+    "first_seen": "2026-12-16T21:49:56.235483+00:00"
+  },
+  "achia": {
+    "mint": "3131fJbC75qB913d25QdUgBAd81DrUmhzZihN4RmK5ks",
+    "first_seen": "2026-12-16T21:49:56.746906+00:00"
+  },
+  "brokbtc": {
+    "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+    "first_seen": "2026-12-16T21:50:01.245738+00:00"
   }
 }
