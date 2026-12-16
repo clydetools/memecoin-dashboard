@@ -77766,5 +77766,25 @@
   "popferret": {
     "mint": "eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump",
     "first_seen": "2026-12-16T03:49:43.450118+00:00"
+  },
+  "lord": {
+    "mint": "BvLjX69HyCnrLheh23rP9W5DdPYD8GX6gAUGetqcWxkV",
+    "first_seen": "2026-12-16T03:59:31.562332+00:00"
+  },
+  "kraok": {
+    "mint": "26CoZ5waKaBbn4193GJGnd5LUUq8bshRjpjCTUGkgpBV",
+    "first_seen": "2026-12-16T03:59:32.604699+00:00"
+  },
+  "grokvoice": {
+    "mint": "3ipUNa84xXGAocB73F71BFXXgwtao2Gz2eFgNM6spump",
+    "first_seen": "2026-12-16T03:59:33.132813+00:00"
+  },
+  "lump": {
+    "mint": "kRFEioEemyZyVykv7jgbD4ZyChckWhJjqjKiGaTpump",
+    "first_seen": "2026-12-16T03:59:34.097028+00:00"
+  },
+  "depcat": {
+    "mint": "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk",
+    "first_seen": "2026-12-16T03:59:42.020785+00:00"
   }
 }
