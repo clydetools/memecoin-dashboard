@@ -78030,5 +78030,17 @@
   "mibglemgo": {
     "mint": "6g7CXZiy3tB8L2aWn9RKi7sq3F9eFoMh5gQeQhRWPFnv",
     "first_seen": "2026-12-16T05:29:55.321461+00:00"
+  },
+  "oatmeal": {
+    "mint": "Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump",
+    "first_seen": "2026-12-16T06:10:03.695363+00:00"
+  },
+  "lilboo": {
+    "mint": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+    "first_seen": "2026-12-16T06:10:04.267354+00:00"
+  },
+  "waink": {
+    "mint": "4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1",
+    "first_seen": "2026-12-16T06:10:04.499728+00:00"
   }
 }
