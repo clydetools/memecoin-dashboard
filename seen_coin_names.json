@@ -78350,5 +78350,25 @@
   "fomore45": {
     "mint": "AWTHdirXmV9ZfV4WBZFAfW1eNWXrYhtquW3A8h6WtrWd",
     "first_seen": "2026-12-16T18:59:56.444433+00:00"
+  },
+  "twb": {
+    "mint": "FL54YMZuQuixq1MM3T6UGJ1ehxsxcV2K2b7iRcWMpump",
+    "first_seen": "2026-12-16T19:09:56.640215+00:00"
+  },
+  "ramforge": {
+    "mint": "7n9QZz8UB9qquNBYFEy1NAV1kuHW3PoPs5huWeLforge",
+    "first_seen": "2026-12-16T19:09:58.549280+00:00"
+  },
+  "lothcat": {
+    "mint": "FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump",
+    "first_seen": "2026-12-16T19:10:03.376589+00:00"
+  },
+  "grabe": {
+    "mint": "AgZoyeqiSkpMyk8FKW7KxHASRTJHuaT5inTfuaoXpump",
+    "first_seen": "2026-12-16T19:10:04.583538+00:00"
+  },
+  "ragnar": {
+    "mint": "FaUT4Lev3nMkgVqXkVsQjpxiJzMMXnCUgREF2mQfEjrd",
+    "first_seen": "2026-12-16T19:10:04.805606+00:00"
   }
 }
