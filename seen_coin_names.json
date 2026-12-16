@@ -78370,5 +78370,25 @@
   "ragnar": {
     "mint": "FaUT4Lev3nMkgVqXkVsQjpxiJzMMXnCUgREF2mQfEjrd",
     "first_seen": "2026-12-16T19:10:04.805606+00:00"
+  },
+  "duel": {
+    "mint": "5P1Cj8dCi6yjk3H6yVeq48Cc2wsmuN8u9xFmdZVDesk",
+    "first_seen": "2026-12-16T19:19:53.018249+00:00"
+  },
+  "goaty": {
+    "mint": "6TteF4xHbRtX7Zdd8NLicMCd9mX24ZqoGgC7duKypump",
+    "first_seen": "2026-12-16T19:19:53.440494+00:00"
+  },
+  "mo10": {
+    "mint": "9bDC59ZB9dBgLuw5KsVtbBU2yzrSbtQ8jjgTHPgkMCXw",
+    "first_seen": "2026-12-16T19:19:53.866650+00:00"
+  },
+  "crank": {
+    "mint": "EvexHhaSXPQzWHjGxfbftvqfkP7EUVv5NXS8fZmZbx5y",
+    "first_seen": "2026-12-16T19:19:58.264161+00:00"
+  },
+  "soulja": {
+    "mint": "BSdj5Bh5QgZut5zmKEbLwATLpiwUpix9U6dNL6pzpump",
+    "first_seen": "2026-12-16T19:19:58.674400+00:00"
   }
 }
