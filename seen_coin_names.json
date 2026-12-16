@@ -77810,5 +77810,49 @@
   "stardust": {
     "mint": "6VUqHfZfeFt1aTf1neNcstCFktr1XrJG2Scv2AdJpump",
     "first_seen": "2026-12-16T04:09:40.424211+00:00"
+  },
+  "copycatmax": {
+    "mint": "FX8NMgp6fq3PBBC7xzxmWA1zdw3iALrnXqdhiVKGfUow",
+    "first_seen": "2026-12-16T04:19:34.112225+00:00"
+  },
+  "wildcopyca": {
+    "mint": "F1CHhGxSHeMCHxJWWJSxAAeeJ5DTEfRYJBWNkqPKRzFr",
+    "first_seen": "2026-12-16T04:19:34.677057+00:00"
+  },
+  "mrcpyctzer": {
+    "mint": "JnZU4M6beQVhuCKE2tNUGvo2e4v37xqDF1DVCcMgRQN",
+    "first_seen": "2026-12-16T04:19:35.243041+00:00"
+  },
+  "flux": {
+    "mint": "CeMwvP7H2hq1zkzqB2bHwSQjDM7TPGJpfRq49byyb3E1",
+    "first_seen": "2026-12-16T04:19:36.301469+00:00"
+  },
+  "kilfox": {
+    "mint": "CPaCoPbbXSwRKU7tmwWT3kpZsFEc7FRfAb8oXBg77TLy",
+    "first_seen": "2026-12-16T04:19:36.866669+00:00"
+  },
+  "kilcoi": {
+    "mint": "sw6ekuTdpSW8G4VwnRKqv9sn2TCjyN9rY9vX19vYNzA",
+    "first_seen": "2026-12-16T04:19:37.441803+00:00"
+  },
+  "bascoi": {
+    "mint": "GhNruRgKpvm9uo7bpcTBXbUZResZKcGejEwRydmMUNEC",
+    "first_seen": "2026-12-16T04:19:38.011108+00:00"
+  },
+  "peomin": {
+    "mint": "DpFJVJUtpBBWV97LbnmHuU7JF81vKHBdL5Yrz2TC7GsM",
+    "first_seen": "2026-12-16T04:19:38.601526+00:00"
+  },
+  "realcopyc2": {
+    "mint": "8GaESoUaut6qJLQGPYCaMTNH7jXWfyeLMqJeDYyyZvp4",
+    "first_seen": "2026-12-16T04:19:39.654104+00:00"
+  },
+  "tinycopypu": {
+    "mint": "EyrQGkaVLT6dXjnW89cGNqusDgCccjazPaX3RyLD6Yuo",
+    "first_seen": "2026-12-16T04:19:40.247348+00:00"
+  },
+  "goldencop2": {
+    "mint": "4oyu39V7GBm4EMN5qofNzgNEHkxsFodnCRE21Y4Ko4JX",
+    "first_seen": "2026-12-16T04:19:40.792681+00:00"
   }
 }
