@@ -79030,5 +79030,13 @@
   "shelf": {
     "mint": "2g3NFpebwCV6Abz7AhmVC4xmsaczQXbqxHV4Khy4pump",
     "first_seen": "2026-12-16T23:10:06.792634+00:00"
+  },
+  "drillcat": {
+    "mint": "2rSMvi8wpcbWzNAL61D3GYy33rnQvCf8HvbwkLRHpump",
+    "first_seen": "2026-12-16T23:19:54.241351+00:00"
+  },
+  "pyre": {
+    "mint": "2vjAF8NjqbhPpmKAgf3oxuwRGf5Ho6dmDBLefJY8pump",
+    "first_seen": "2026-12-16T23:19:55.434457+00:00"
   }
 }
