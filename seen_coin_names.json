@@ -77946,5 +77946,25 @@
   "chibuby": {
     "mint": "8UU3d8yPgU4bveNfv2toKzZSMeEH4LG55NVHPqyfpump",
     "first_seen": "2026-12-16T04:49:39.655522+00:00"
+  },
+  "nujak": {
+    "mint": "2gWDCLhxUz8FvWUL77WhEsfSh1kre2iSdBH8qfX7pump",
+    "first_seen": "2026-12-16T04:59:33.284984+00:00"
+  },
+  "spott24": {
+    "mint": "4ZQwiffoNxvJyu43fX1ZjCEB9eAXHyCFafmtaZG2k3BJ",
+    "first_seen": "2026-12-16T04:59:33.893480+00:00"
+  },
+  "frostyst": {
+    "mint": "8feRqpdmDxhYTi5KtdPS14UXCZqa6NVwXiZTwYkJTNiH",
+    "first_seen": "2026-12-16T04:59:35.411741+00:00"
+  },
+  "syr": {
+    "mint": "F8G7jZhMYzaP9NX16fF1q1dyzzkS4zMiTEoL5BmiGcKi",
+    "first_seen": "2026-12-16T04:59:35.951326+00:00"
+  },
+  "yapp": {
+    "mint": "AffEjRBqbFM8Bq8LEqqcbMewpc5V6AN9V1uSRxUU8tuo",
+    "first_seen": "2026-12-16T04:59:41.000324+00:00"
   }
 }
