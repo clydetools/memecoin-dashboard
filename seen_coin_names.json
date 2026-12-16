@@ -77222,5 +77222,49 @@
   "hi001": {
     "mint": "H7SVaenB7qoA6gC2ipRJmX5nKfppa7uQxzMYNnfemWES",
     "first_seen": "2026-12-15T23:59:41.016331+00:00"
+  },
+  "nikumaru": {
+    "mint": "Ejmo3hu9VtRS864xiTFJ1X4hBcNEdfwXrHiyaNvrpump",
+    "first_seen": "2026-12-16T00:09:38.686897+00:00"
+  },
+  "slopios": {
+    "mint": "EhsB6QsxDmHS1AZYkjPSmx77K87zjBAUq1yQ1YSzpump",
+    "first_seen": "2026-12-16T00:09:39.299204+00:00"
+  },
+  "start": {
+    "mint": "5mXjcXEeUYMotdaWfNGdXmCF6Q6juVpNVAGRxNtaWxso",
+    "first_seen": "2026-12-16T00:09:41.921597+00:00"
+  },
+  "doom86": {
+    "mint": "HoyNAUgvBU7HGVgB1gJhNyQreDfemrFekWpUBLMAsUdc",
+    "first_seen": "2026-12-16T00:09:42.573043+00:00"
+  },
+  "givemas": {
+    "mint": "EuTvf78hWx23ek6uzg53RLQsxv3DAgCB5T4y4Yn8pump",
+    "first_seen": "2026-12-16T00:09:43.865998+00:00"
+  },
+  "mgnvrs": {
+    "mint": "6q5EWaMfJN735n5cKZ3c1SAzdixPgspE2Bx7HUTScvHq",
+    "first_seen": "2026-12-16T00:09:47.097586+00:00"
+  },
+  "vexuxhill": {
+    "mint": "7vNw4vh3m3pobgTndsryFiSkQBEimQSwu9Z3Q4EXgigL",
+    "first_seen": "2026-12-16T00:09:50.025732+00:00"
+  },
+  "wrkd": {
+    "mint": "AzQ4i9Rx8eMA9niRBbnc5qxgYaS7DmJfvDhv1gvGpump",
+    "first_seen": "2026-12-16T00:09:51.781686+00:00"
+  },
+  "darkx": {
+    "mint": "3z3XQQJ6KDa7CF6Uz9Mopbb1jJcLuWFRopiSWwzE2SQd",
+    "first_seen": "2026-12-16T00:09:53.616898+00:00"
+  },
+  "urzin": {
+    "mint": "5GHR7JnWRPFLgtVuGVnuoqPjdJ8KUdrQqJ72a7fzpump",
+    "first_seen": "2026-12-16T00:09:54.230963+00:00"
+  },
+  "swarmed": {
+    "mint": "EWRP8HXZqPbdZTz3vffARpan767cjY7ZwgFk9UZL7Mww",
+    "first_seen": "2026-12-16T00:09:59.539683+00:00"
   }
 }
