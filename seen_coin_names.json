@@ -77694,5 +77694,17 @@
   "jax": {
     "mint": "9kqAAZi4bu1FC7mQA38pjWrP5ndJJ9c6H5m2qHDn6NeT",
     "first_seen": "2026-12-16T03:19:41.299017+00:00"
+  },
+  "zorth": {
+    "mint": "EGCWjtYtaer2fdiKKTeWZRG7FW1YZ1AWWVPGth8MYPdH",
+    "first_seen": "2026-12-16T03:29:33.065210+00:00"
+  },
+  "noble": {
+    "mint": "86XKG3uBndoBstE2VUS8cX5utu85k8YdkMUJy56BkGnQ",
+    "first_seen": "2026-12-16T03:29:39.395480+00:00"
+  },
+  "stuckmun": {
+    "mint": "7u1m1RzX59DLcRbzHR5mDAZR2ujBT2wULihubVoXf5tX",
+    "first_seen": "2026-12-16T03:29:39.498208+00:00"
   }
 }
