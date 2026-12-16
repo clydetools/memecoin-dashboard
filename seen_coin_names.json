@@ -77322,5 +77322,21 @@
   "sleepyll": {
     "mint": "7xutPbVLKrAiAPXikyk5r4wYfRggVbKkRZ3iQBrD2Fg",
     "first_seen": "2026-12-16T00:39:34.757531+00:00"
+  },
+  "mercury": {
+    "mint": "By2AdpmBsMnzi4E91Q4w5VN815gGc1pBxCSy7bfAUEtR",
+    "first_seen": "2026-12-16T00:49:55.291056+00:00"
+  },
+  "t3st": {
+    "mint": "WayKZJghtQY2ru9Q16APgHxHtXfRWCrJguac2X7pump",
+    "first_seen": "2026-12-16T00:49:56.677358+00:00"
+  },
+  "qutoa": {
+    "mint": "2aUZYxEUUStNFQ8aUfNTmxswgVemW13hm42rpHpTvryM",
+    "first_seen": "2026-12-16T00:49:58.057155+00:00"
+  },
+  "solu": {
+    "mint": "B5swatAiZNbYxYHon8DkXBsAN4oVBDbwhE6TQF7wAaPo",
+    "first_seen": "2026-12-16T00:49:58.757996+00:00"
   }
 }
