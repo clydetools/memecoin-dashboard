@@ -77282,5 +77282,29 @@
   "entity": {
     "mint": "8amwoEJgUyCWxi2ZhkiJ6RJTeYdF7RVc9xPg9dtHNUHz",
     "first_seen": "2026-12-16T00:19:45.569369+00:00"
+  },
+  "bears": {
+    "mint": "DgTViZQTM8vvynthBdBAdBbdHVr58KLxeFX88AnUfEsp",
+    "first_seen": "2026-12-16T00:29:43.510723+00:00"
+  },
+  "bassinet": {
+    "mint": "GJSiGsWJpdBCL5AsRCv5dtYr89nkqxUnAXoxAjkKpump",
+    "first_seen": "2026-12-16T00:29:43.930167+00:00"
+  },
+  "gofu32": {
+    "mint": "2kTsHxkKpauu4qDuBbX42dYcuj38XjFUCerUWNUmJTXk",
+    "first_seen": "2026-12-16T00:29:44.904322+00:00"
+  },
+  "rltzx": {
+    "mint": "FoAx2t1pVDAoqEiCE94GqQCbwcJrGGDeXB8qzA5Lpump",
+    "first_seen": "2026-12-16T00:29:45.893364+00:00"
+  },
+  "freefall": {
+    "mint": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
+    "first_seen": "2026-12-16T00:29:50.405079+00:00"
+  },
+  "memevirus": {
+    "mint": "BhZuNt2AtZXJmMhqEVFfWWbTUPKHPu9WzAZ5xyAfPKcx",
+    "first_seen": "2026-12-16T00:29:51.180828+00:00"
   }
 }
