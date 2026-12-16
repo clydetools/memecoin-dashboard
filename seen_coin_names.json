@@ -78234,5 +78234,17 @@
   "solmon": {
     "mint": "GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump",
     "first_seen": "2026-12-16T17:50:00.989002+00:00"
+  },
+  "ca30": {
+    "mint": "8b6J3G2h4xYF5GWdgKfmwzXsAWWNWLNquxj2V2ZEH59Q",
+    "first_seen": "2026-12-16T17:59:54.138047+00:00"
+  },
+  "galleon": {
+    "mint": "B8nXahiVjXcF1FGMLtdosXror2oU79cheV8fywNWpump",
+    "first_seen": "2026-12-16T17:59:55.755011+00:00"
+  },
+  "royalsa": {
+    "mint": "F7oNNqk55tQEd1QwzvPQzChppC7yEJsGdkALDmqypump",
+    "first_seen": "2026-12-16T17:59:56.266553+00:00"
   }
 }
