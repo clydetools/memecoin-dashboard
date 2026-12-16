@@ -77734,5 +77734,37 @@
   "snout": {
     "mint": "6Psyzk7nsuFX8jWaRXaC4JsJ18sA2bYzBFxTyR6r22ZV",
     "first_seen": "2026-12-16T03:41:22.690239+00:00"
+  },
+  "faircare": {
+    "mint": "4bk3jFiKpWQn7ttk9rMkiWf39UicoiiCYfRkyCBccwcH",
+    "first_seen": "2026-12-16T03:49:32.879664+00:00"
+  },
+  "wobo": {
+    "mint": "2pAYgNWd1TJzukd6aX2JPA4mYcUxZZk3c7RW9gMirMpf",
+    "first_seen": "2026-12-16T03:49:33.414542+00:00"
+  },
+  "gigafl": {
+    "mint": "9yapFE2RxZYn8sFSbeqcmWPceDhYGgR57TQgbqnZpump",
+    "first_seen": "2026-12-16T03:49:33.904682+00:00"
+  },
+  "lucat": {
+    "mint": "DrK2SQPWdSha13ovdkrHSA1Gb5oF4NTL1yVtxBk2kt98",
+    "first_seen": "2026-12-16T03:49:34.874696+00:00"
+  },
+  "grov": {
+    "mint": "5rfEfCC8QbUk8KUFX6owTtvXmhRDqB5PKvfhUDBLpump",
+    "first_seen": "2026-12-16T03:49:36.683345+00:00"
+  },
+  "pinocchio": {
+    "mint": "HJ1FyZjaYLonk8ctFuGNGJM4GGsT2Z5VmhQQtifKpump",
+    "first_seen": "2026-12-16T03:49:37.195498+00:00"
+  },
+  "zoragle": {
+    "mint": "6pShMqLbZzPEQgyeHCD2AcFTuXYeAYKPoh7BpYdW6cNJ",
+    "first_seen": "2026-12-16T03:49:37.673205+00:00"
+  },
+  "popferret": {
+    "mint": "eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump",
+    "first_seen": "2026-12-16T03:49:43.450118+00:00"
   }
 }
