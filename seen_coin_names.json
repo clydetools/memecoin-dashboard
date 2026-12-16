@@ -78278,5 +78278,25 @@
   "budduck": {
     "mint": "DtBxEEgw93yoxo9NRX8YXLJzL2tV5Zgn7qZ2jJt5pump",
     "first_seen": "2026-12-16T18:19:56.630197+00:00"
+  },
+  "uw": {
+    "mint": "65BfWmsenSHVELr6KJGYb99UHimcc4Dhf35XfLMREATf",
+    "first_seen": "2026-12-16T18:29:58.050206+00:00"
+  },
+  "kennedy": {
+    "mint": "CFnMHJ5wrr5a6foRVZGGCSxBwesMNHMyDT4VruZPn6LA",
+    "first_seen": "2026-12-16T18:29:59.769888+00:00"
+  },
+  "moo18": {
+    "mint": "DGsr14MnKhobiF2TE11JqCejU1cBFCByqwaGSL3UKNiF",
+    "first_seen": "2026-12-16T18:30:00.339564+00:00"
+  },
+  "naps": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "first_seen": "2026-12-16T18:30:00.915391+00:00"
+  },
+  "agenfork": {
+    "mint": "6o3yt9HWhNv2FmHekqgtUbi9jF7SnpjA7BstQJhSF2KZ",
+    "first_seen": "2026-12-16T18:30:07.810686+00:00"
   }
 }
