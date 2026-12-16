@@ -78730,5 +78730,41 @@
   "agenta": {
     "mint": "4Wx9N3Zu9miGzHQHRiBK3frm88cixmGFECdC6ya1Fef4",
     "first_seen": "2026-12-16T20:30:35.474842+00:00"
+  },
+  "frostydo": {
+    "mint": "BeADaP8PiAvaeE7KfV9bLQnBAV1HMr1bYJZhdHk8nqm5",
+    "first_seen": "2026-12-16T20:40:05.065451+00:00"
+  },
+  "whyex": {
+    "mint": "9g29TPThj8LbsdqLRNya6LEj8XcMmgx6MgMPMiibgTgg",
+    "first_seen": "2026-12-16T20:40:05.815010+00:00"
+  },
+  "sama": {
+    "mint": "9fp9yiKAxm4gmsRAC1tkTNdrnKfvvwFmm8oDQ2WD31wD",
+    "first_seen": "2026-12-16T20:40:06.451297+00:00"
+  },
+  "staff": {
+    "mint": "ESjkGb847XMFyu6DZt3p6E3VjuBJkQrY3MKgxEL9pump",
+    "first_seen": "2026-12-16T20:40:07.097267+00:00"
+  },
+  "simora": {
+    "mint": "F2RLoejvFFWX3RgomSsHDkbojALPBz38hcGj3VmKpump",
+    "first_seen": "2026-12-16T20:40:07.723898+00:00"
+  },
+  "grokmas": {
+    "mint": "2ZvPtgpTzLbPLZo1fMugsi35dJcYKScXyU6vEe13pump",
+    "first_seen": "2026-12-16T20:40:08.947194+00:00"
+  },
+  "anthropad": {
+    "mint": "AbhGFVqWq1fyWoDZHhPwCxZcNqCUwG3BwxrpAynGFyCZ",
+    "first_seen": "2026-12-16T20:40:09.553846+00:00"
+  },
+  "blanda": {
+    "mint": "8bZizCMz8th9ZQSyvNELtJBq7ZnHtBLdtWCX9WRh7pGX",
+    "first_seen": "2026-12-16T20:40:14.077622+00:00"
+  },
+  "rudolph": {
+    "mint": "HJH9WYRQnPz7mBkobBP1jaWDo7i8VjsxJTSquptpaxKT",
+    "first_seen": "2026-12-16T20:40:14.778033+00:00"
   }
 }
