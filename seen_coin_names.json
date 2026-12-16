@@ -78262,5 +78262,21 @@
   "drkt": {
     "mint": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
     "first_seen": "2026-12-16T18:10:10.268887+00:00"
+  },
+  "tinystra": {
+    "mint": "CHAqFqn7PiVnDJTbr2Rt32RJz4qALc7TyHzF1VnxhMNx",
+    "first_seen": "2026-12-16T18:19:54.058056+00:00"
+  },
+  "runefi": {
+    "mint": "FUDXwDVcHELJmJqKaaPKqChe4iVbLUJB6bVnSPq5pump",
+    "first_seen": "2026-12-16T18:19:55.365369+00:00"
+  },
+  "electrician": {
+    "mint": "Dk9eLRZJsZstx2tmigfQpV4SAn4TTpHVg11tb3j3pump",
+    "first_seen": "2026-12-16T18:19:55.822866+00:00"
+  },
+  "budduck": {
+    "mint": "DtBxEEgw93yoxo9NRX8YXLJzL2tV5Zgn7qZ2jJt5pump",
+    "first_seen": "2026-12-16T18:19:56.630197+00:00"
   }
 }
