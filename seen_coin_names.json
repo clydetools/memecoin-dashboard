@@ -78146,5 +78146,25 @@
   "library": {
     "mint": "2yc5K3qHzBrEq7Q853UAMu7HATkrtfpHDZmJFwLLpump",
     "first_seen": "2026-12-16T07:50:03.032882+00:00"
+  },
+  "chaispy": {
+    "mint": "C54oSaEfetHzMjwHQypLuDYtvDVjv6PKPohbftCFpump",
+    "first_seen": "2026-12-16T14:56:14.668405+00:00"
+  },
+  "troika": {
+    "mint": "DEPsEfe2SpLDdxBUpmvGQvXR1Y8XycJA51qniN1rcX4h",
+    "first_seen": "2026-12-16T14:56:19.667569+00:00"
+  },
+  "electriian": {
+    "mint": "4xn4CBu1ZELBMMKFEZpzztPPEHcMBTRQxTKsyQAz9hQ5",
+    "first_seen": "2026-12-16T14:56:20.702266+00:00"
+  },
+  "nbc": {
+    "mint": "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump",
+    "first_seen": "2026-12-16T14:56:22.813384+00:00"
+  },
+  "calla": {
+    "mint": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump",
+    "first_seen": "2026-12-16T14:56:22.987411+00:00"
   }
 }
