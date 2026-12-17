@@ -79730,5 +79730,41 @@
   "si02": {
     "mint": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump",
     "first_seen": "2026-12-17T19:00:07.002731+00:00"
+  },
+  "rukdor": {
+    "mint": "kzxR4YGxcR1HE9NPhxkEBUuw6cp6UuPoqERbNRJU9dE",
+    "first_seen": "2026-12-17T19:10:18.067159+00:00"
+  },
+  "megallam": {
+    "mint": "Egdd6y5wgpXPCkLDgJoCCgM5hsqEJhm96LyGs2d2qDCi",
+    "first_seen": "2026-12-17T19:10:18.817852+00:00"
+  },
+  "pumpfree": {
+    "mint": "64qKHAvmby1L1QsNwCgLCnZMY5yhEeDvQbp18uXBpump",
+    "first_seen": "2026-12-17T19:10:20.132966+00:00"
+  },
+  "penguink": {
+    "mint": "3ujUwBhAsEcQ3cefUsAmq8j5kQXssq1u1cvsAafSpump",
+    "first_seen": "2026-12-17T19:10:20.890477+00:00"
+  },
+  "meowfia": {
+    "mint": "7KHLEYP2SVfychKHkXNezR4t1k7oqgjUAjowWftRpump",
+    "first_seen": "2026-12-17T19:10:21.581082+00:00"
+  },
+  "smrckova": {
+    "mint": "61tCAW5CZw7VoBGU7UpmvyEn2Ac1j4GQmjcbw9xypump",
+    "first_seen": "2026-12-17T19:10:22.256684+00:00"
+  },
+  "whskd": {
+    "mint": "HM2wHixtqc2q18HgEjioLkULS9ZN1imvZSw9APA8SyX3",
+    "first_seen": "2026-12-17T19:10:23.602064+00:00"
+  },
+  "hackfree": {
+    "mint": "3Y5sjA3yoCNk8QJjxmpVHrhbzifsbvypicBXaazK4s7V",
+    "first_seen": "2026-12-17T19:10:24.277801+00:00"
+  },
+  "botify": {
+    "mint": "7C94RweVKZtBhA291WpXW7pkYEnbqhGvCFTU8nPoBTFY",
+    "first_seen": "2026-12-17T19:10:30.333156+00:00"
   }
 }
