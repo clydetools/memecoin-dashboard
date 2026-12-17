@@ -79074,5 +79074,17 @@
   "bonsai": {
     "mint": "2NNKAzfPQ36Fu5pHemSFJRgox2JuWZsW5T7w6MLS5jzu",
     "first_seen": "2026-12-16T23:49:57.344019+00:00"
+  },
+  "suka": {
+    "mint": "DEmVgz7vw8T2eUHjkShpnyGhm6hZ5oi6Bw9cb2ozij6c",
+    "first_seen": "2026-12-16T23:59:54.216165+00:00"
+  },
+  "fron27": {
+    "mint": "BtC2Y6PaofzWSdeszgEgK6tcQjXw2YbQaigBsexT4vqG",
+    "first_seen": "2026-12-16T23:59:55.295543+00:00"
+  },
+  "neuron": {
+    "mint": "9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump",
+    "first_seen": "2026-12-16T23:59:59.844309+00:00"
   }
 }
