@@ -79162,5 +79162,41 @@
   "brox": {
     "mint": "D5a7e8r9Kwo8A6pjPF12fn2z4rc62iwp1RKTJ6mrpump",
     "first_seen": "2026-12-17T00:50:02.952952+00:00"
+  },
+  "quantillon": {
+    "mint": "59RqFgEo2iVgbPWkS892Zi3nzBiNUs2yUxqH6PMXpump",
+    "first_seen": "2026-12-17T00:59:53.104515+00:00"
+  },
+  "happydra": {
+    "mint": "2q5qtnUGTgjaxg7C7RjTbp7CUjeAde4iVnRtW6nHNi3w",
+    "first_seen": "2026-12-17T00:59:53.629433+00:00"
+  },
+  "memetoken": {
+    "mint": "6MJXRaTHHtMXQfPamYaVHKjvYT6WMq5qfuZiMPw2pump",
+    "first_seen": "2026-12-17T00:59:54.641235+00:00"
+  },
+  "hooke": {
+    "mint": "7trB88U4s28CA9NCFsUqoLB6tLsqDWQweurJqzpKpump",
+    "first_seen": "2026-12-17T00:59:55.119212+00:00"
+  },
+  "ppp1v1": {
+    "mint": "BEjJsEf8kiuMA46SNdneARsscXjZSWY5DiWuQ9Zbpump",
+    "first_seen": "2026-12-17T00:59:56.519380+00:00"
+  },
+  "pillow": {
+    "mint": "5VbzssfWLGiQd7QUfMJegekW9eDk6nwmJbe11Goepump",
+    "first_seen": "2026-12-17T00:59:57.033016+00:00"
+  },
+  "lemonino": {
+    "mint": "7iPzLgbHqXEETkPkxtcQWMLq42ja38e9LGkWs2nnpump",
+    "first_seen": "2026-12-17T00:59:57.501082+00:00"
+  },
+  "usqr": {
+    "mint": "4DTazmrcRx91mwbXmpAyCEJVpLuPs6Ez9Y7iCW7Bpump",
+    "first_seen": "2026-12-17T01:00:02.790658+00:00"
+  },
+  "anthropug": {
+    "mint": "q4w4AktZGwf6anTC3iPcRRbgtied5JSQxN95Xi6pump",
+    "first_seen": "2026-12-17T01:00:02.877686+00:00"
   }
 }
