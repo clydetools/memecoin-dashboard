@@ -80538,5 +80538,37 @@
   "hoho": {
     "mint": "DfXZQWGDy2x3rfv31juzEfoQzPXsTPgGch7iC6hupump",
     "first_seen": "2026-12-17T23:40:20.465260+00:00"
+  },
+  "pe45": {
+    "mint": "9aNppXh3Lnhik9v8BEbenu2TqLXSuzQhVQ5MycaGWZra",
+    "first_seen": "2026-12-17T23:49:56.693431+00:00"
+  },
+  "gorillac": {
+    "mint": "J5CpsThJYqiNfRjtDoeWcEVFcZ7Jr3vFxib4na9isBsT",
+    "first_seen": "2026-12-17T23:49:57.118285+00:00"
+  },
+  "cptl": {
+    "mint": "FVMs61jXpDaPkKW5W5YrgviwG13dWNTygZZfTiVr2WaD",
+    "first_seen": "2026-12-17T23:49:59.088018+00:00"
+  },
+  "fcourt": {
+    "mint": "2CSS5cy11yiF9uvoHey77oJieBucKzxXzVk5aiFnpump",
+    "first_seen": "2026-12-17T23:49:59.876649+00:00"
+  },
+  "gtgrnc": {
+    "mint": "PCGzPiU4QrAX4vtgCd5Tu5BmADCjBeFNazYoFhpmVP5",
+    "first_seen": "2026-12-17T23:50:01.228976+00:00"
+  },
+  "xbull67": {
+    "mint": "thmpcprQxqa51do1YcszUyuLcGdHn3SATDuZdCsL751",
+    "first_seen": "2026-12-17T23:50:01.620285+00:00"
+  },
+  "groksia": {
+    "mint": "3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump",
+    "first_seen": "2026-12-17T23:50:05.864671+00:00"
+  },
+  "webb": {
+    "mint": "DKaaiPLYia7JN6HGD17jNxktfzV8FWorEUdx1hvD5azi",
+    "first_seen": "2026-12-17T23:50:05.937426+00:00"
   }
 }
