@@ -79934,5 +79934,41 @@
   "spacexshares": {
     "mint": "8NX4aWwLQZ2NowVRsKNEnqmgnkXB5MuSxXSafYhcpump",
     "first_seen": "2026-12-17T20:00:33.188109+00:00"
+  },
+  "hxrb": {
+    "mint": "9fjjwkCLLfg8vTx6a7hBN3PQpbbHQvcMYVyqGbRLw8HJ",
+    "first_seen": "2026-12-17T20:09:53.445593+00:00"
+  },
+  "lu94": {
+    "mint": "75pC2bYgaqKacsAWWVHw4m41cc21EYBMFWYpTpMHHmpv",
+    "first_seen": "2026-12-17T20:09:53.887906+00:00"
+  },
+  "fnrs": {
+    "mint": "9zWi3iNJ4JvwMqJLddiyXxYXjv2G76QGtsm1ZqQyiJjo",
+    "first_seen": "2026-12-17T20:09:54.624476+00:00"
+  },
+  "scientists": {
+    "mint": "3TgUTTouNoQN4AgcRTG4jZWdySXcH2KXKn67qix7pump",
+    "first_seen": "2026-12-17T20:09:55.375273+00:00"
+  },
+  "lig": {
+    "mint": "3NcMPNrTQ5UvmwBX4t7Y6Rw6x5atdAwv4kW1KeWexcHG",
+    "first_seen": "2026-12-17T20:09:55.793653+00:00"
+  },
+  "2026": {
+    "mint": "E46CkQ1yD6vv8yFcjfibW4dfuC2L2RaLj6WfhxnL1yRL",
+    "first_seen": "2026-12-17T20:09:56.175563+00:00"
+  },
+  "goldenwa": {
+    "mint": "3emLXienEWmt1ngFoojYCh7aukRmJ9MXBujAtVLkL74F",
+    "first_seen": "2026-12-17T20:09:56.573730+00:00"
+  },
+  "cca": {
+    "mint": "GiRN3PUR17udBGRYKCyFBN46eKS8tjoiAjeS2skapump",
+    "first_seen": "2026-12-17T20:09:57.673876+00:00"
+  },
+  "babycoin": {
+    "mint": "ACEBtxGpRoJfiwJpDSwqU6RXQq2Deuw1iuHbxAviXGiR",
+    "first_seen": "2026-12-17T20:10:03.214378+00:00"
   }
 }
