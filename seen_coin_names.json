@@ -80354,5 +80354,41 @@
   "blokx": {
     "mint": "4TVAWSzexpaSHnp1MxF5Wn5cyYhTeZfZ4MQ5ib3tpump",
     "first_seen": "2026-12-17T22:50:01.900309+00:00"
+  },
+  "edgenut": {
+    "mint": "7V5MRJyt4jXPDnjyrt6a1Ln9KADmnVaofUZW3ztypump",
+    "first_seen": "2026-12-17T22:59:52.966217+00:00"
+  },
+  "usff": {
+    "mint": "3UBEhAhKnXMp8qxFXbGZ5GZRUuxNVwH3bdiUTfaUpump",
+    "first_seen": "2026-12-17T22:59:53.348734+00:00"
+  },
+  "langua": {
+    "mint": "n5ys3NNqm2CEtyNQtJoey61k23z6HAXRN3Ab7fYoB6n",
+    "first_seen": "2026-12-17T22:59:53.700094+00:00"
+  },
+  "morph": {
+    "mint": "4d73z5FfQCoDTcPEE1oCBC8q49chDtTvvtLckkSS61xK",
+    "first_seen": "2026-12-17T22:59:54.082414+00:00"
+  },
+  "odogwu": {
+    "mint": "31SVUqNW1Bw7zBJeyQ6fGTuMsaQrFrEfxXp1jAF9pump",
+    "first_seen": "2026-12-17T22:59:54.467214+00:00"
+  },
+  "cwtl": {
+    "mint": "6bG5bNFmyzqvi4GMfN6RF75D1fb2g5h8mTTLntZysUq9",
+    "first_seen": "2026-12-17T22:59:55.572352+00:00"
+  },
+  "fbcs": {
+    "mint": "AVeYeq9f9EFPJJxgNCp6TDuWPdAB9acKxrDzDkrCd1fN",
+    "first_seen": "2026-12-17T22:59:57.217035+00:00"
+  },
+  "rave819": {
+    "mint": "3MTfhoA7t7nm1js59B6sSvxaJJ4yT8QkYN3UDsiZesFW",
+    "first_seen": "2026-12-17T22:59:58.421996+00:00"
+  },
+  "wrapped": {
+    "mint": "7fiSRzJT8gpP5BoZyGeXRZwDTMZ5FY712F7VGQpz2fNs",
+    "first_seen": "2026-12-17T23:00:03.249009+00:00"
   }
 }
