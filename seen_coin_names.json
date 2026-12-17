@@ -79826,5 +79826,29 @@
   "vik": {
     "mint": "73FDK7eX6RKqAXVnsf9c16B3ak8TaFTzoajnjfDaro72",
     "first_seen": "2026-12-17T19:30:02.920085+00:00"
+  },
+  "us71": {
+    "mint": "Diuuu9EiePTZcjnM8d4iR8yvaA9C7f8MNTCuUnVxUrSD",
+    "first_seen": "2026-12-17T19:39:55.686994+00:00"
+  },
+  "shares": {
+    "mint": "6FjRrrdCjGBdxZoouf4ChfRLAvAg6kRKABEEca3yyfSx",
+    "first_seen": "2026-12-17T19:39:56.557158+00:00"
+  },
+  "woboel": {
+    "mint": "GT8XBbbAT34eZAkLyGiDpcDraUwq8yErMBfoY9sFoFfW",
+    "first_seen": "2026-12-17T19:39:57.503781+00:00"
+  },
+  "ibt": {
+    "mint": "HAMAryTA4CFMfAyNwmZto4d5ijbh1qoKwo9SD6Dgpump",
+    "first_seen": "2026-12-17T19:39:58.842114+00:00"
+  },
+  "solvedb": {
+    "mint": "3ZN6fNVqJMRsfEiBZh9WucZjrXRrKBEaPpWpRkBapump",
+    "first_seen": "2026-12-17T19:40:00.182174+00:00"
+  },
+  "nyaa": {
+    "mint": "2pspqEk8M6MpP3w3JPaYeQ6UfYfoWCGz5AkKyK4tpump",
+    "first_seen": "2026-12-17T19:40:05.431949+00:00"
   }
 }
