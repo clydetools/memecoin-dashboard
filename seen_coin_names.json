@@ -79642,5 +79642,41 @@
   "raul": {
     "mint": "AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg",
     "first_seen": "2026-12-17T15:37:58.729865+00:00"
+  },
+  "ch60": {
+    "mint": "GwpbHJ8pAXFmSVPUzQQMatHppwdodr3Xgosa6fjybjAL",
+    "first_seen": "2026-12-17T18:39:59.317175+00:00"
+  },
+  "smolswarm": {
+    "mint": "Cma3JVuXeKUtwKGyAN9bJEntpg6yeY8Rhc52GVPBpump",
+    "first_seen": "2026-12-17T18:39:59.841238+00:00"
+  },
+  "your": {
+    "mint": "9iDNBSDnLGkCibRHJh13BLy85b78ggvv827HLYwDonuj",
+    "first_seen": "2026-12-17T18:40:00.354399+00:00"
+  },
+  "peca": {
+    "mint": "8HQJEY4Tmk2a13Gz1d7J8nD44gAkkRaL9QcofSQNpump",
+    "first_seen": "2026-12-17T18:40:00.889626+00:00"
+  },
+  "mibiliel": {
+    "mint": "Rq8kpQMoxo8ttfvpuXNQszCnbepMpWe89pGnmhok5Le",
+    "first_seen": "2026-12-17T18:40:01.428082+00:00"
+  },
+  "worldia": {
+    "mint": "6yod73CoCXRArQQEN4yMEQ12MiaaVfFtzPr93xaimxCc",
+    "first_seen": "2026-12-17T18:40:03.790981+00:00"
+  },
+  "torpid": {
+    "mint": "EuhXzy1D4DD5YeVTbtUbXxxnEHo4gcgrXGwqw15apump",
+    "first_seen": "2026-12-17T18:40:04.317146+00:00"
+  },
+  "sleepcat": {
+    "mint": "F6sekqMpv9jJZnz6fck3mPZC9j7nrKNnv1qTtQf8pump",
+    "first_seen": "2026-12-17T18:40:08.597856+00:00"
+  },
+  "dmm": {
+    "mint": "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump",
+    "first_seen": "2026-12-17T18:40:10.037364+00:00"
   }
 }
