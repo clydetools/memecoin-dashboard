@@ -79330,5 +79330,13 @@
   "aiworld": {
     "mint": "F96iANV7mSuP22TR9HGEjW8C2oyq51kASZx4mPcy7xhi",
     "first_seen": "2026-12-17T02:20:08.733091+00:00"
+  },
+  "alexstore": {
+    "mint": "6vrV4V75UzN81FmZ5rKDegg3a1tz6jruCwoaFqsJpump",
+    "first_seen": "2026-12-17T02:29:56.398291+00:00"
+  },
+  "thordead": {
+    "mint": "G91CbreXvRfVv9RdU5pVKE3ohfmkrg63FheuKrExpump",
+    "first_seen": "2026-12-17T02:29:57.155515+00:00"
   }
 }
