@@ -79806,5 +79806,25 @@
   "pina": {
     "mint": "GLK7wXgV9kDKEPd1uYEAstQnuLEF8aDnLDseHz6Zpump",
     "first_seen": "2026-12-17T19:20:06.611429+00:00"
+  },
+  "sdg": {
+    "mint": "5XnDeLuNeAptoFKGp1kwAVAfzhCZsckabo87bAcU6QFG",
+    "first_seen": "2026-12-17T19:29:55.150471+00:00"
+  },
+  "lbt": {
+    "mint": "2fEXWumqdW5aaBsJceq15XqL9eoz9xAk7uttmJS1pump",
+    "first_seen": "2026-12-17T19:29:55.821824+00:00"
+  },
+  "crazywha": {
+    "mint": "7kiyZbe3W3C2a22KTQ5pZFnTpjDo7fhBho1p5nWtYWaL",
+    "first_seen": "2026-12-17T19:29:56.273578+00:00"
+  },
+  "404duck": {
+    "mint": "GTRFUiLbgtMJvz7RhK7xntgxwtebrKML4Lo5wGpHpump",
+    "first_seen": "2026-12-17T19:29:57.435273+00:00"
+  },
+  "vik": {
+    "mint": "73FDK7eX6RKqAXVnsf9c16B3ak8TaFTzoajnjfDaro72",
+    "first_seen": "2026-12-17T19:30:02.920085+00:00"
   }
 }
