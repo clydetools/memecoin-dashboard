@@ -79562,5 +79562,13 @@
   "wotspad": {
     "mint": "FnbRAu8J1dbe7DCMmQs4HTwNmbuB9DwjAG5RMnrNVQYa",
     "first_seen": "2026-12-17T04:50:02.900974+00:00"
+  },
+  "popus": {
+    "mint": "DhAUgfZTUM6viFMxAMN35UpYYW2U7wFjB1xQnqDHpump",
+    "first_seen": "2026-12-17T05:00:00.119745+00:00"
+  },
+  "debut": {
+    "mint": "2P5wthyzCtFWSuNpecJMoPQfc1yTmw19dsbEtcuFNHJ2",
+    "first_seen": "2026-12-17T05:00:00.570397+00:00"
   }
 }
