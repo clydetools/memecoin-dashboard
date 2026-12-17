@@ -80134,5 +80134,33 @@
   "snoodle": {
     "mint": "7LyDkNyrLHQ9tAteicyVDkeaWmY7zN3Xj2ScPfdjZ8SG",
     "first_seen": "2026-12-17T21:20:05.995000+00:00"
+  },
+  "inte20": {
+    "mint": "2EgrXiGDCiwoW9npaMNtHLMt447WNgwNDy1UpjVBBSQp",
+    "first_seen": "2026-12-17T21:30:20.086760+00:00"
+  },
+  "xchange": {
+    "mint": "H873PXgNSf846tFBp1KagH4WPXKJMLuK24KMYFzoqV69",
+    "first_seen": "2026-12-17T21:30:20.760500+00:00"
+  },
+  "antrkvy": {
+    "mint": "HiKUDezqAuQVSeYFtA4Xxwpkb6E2bP4tLu4MQjJ6Tm3V",
+    "first_seen": "2026-12-17T21:30:21.367418+00:00"
+  },
+  "soapveg": {
+    "mint": "3NRx9BNjx5ggAqR5eCq4QMwd3Xh7d8yQMUQjcA1dVZZg",
+    "first_seen": "2026-12-17T21:30:21.984501+00:00"
+  },
+  "kokono": {
+    "mint": "Gu9YXBrmoeRmWp2o6szGn6gVsQpqDXAAh1Cm3hUfJVPb",
+    "first_seen": "2026-12-17T21:30:23.724342+00:00"
+  },
+  "muhard": {
+    "mint": "9cnaEbH4jsx3hpvVUo3y4FfYpo9y58yi22DcXcrQV4wE",
+    "first_seen": "2026-12-17T21:30:28.526523+00:00"
+  },
+  "foundr": {
+    "mint": "jGprcVZMpomvvm61EK8Z7Mk21nPadr3fSHm67W3pump",
+    "first_seen": "2026-12-17T21:30:28.580473+00:00"
   }
 }
