@@ -79378,5 +79378,21 @@
   "0772": {
     "mint": "7iWpS8SutVRdQhF9KZawemzwPJHVsHDj2ASpv5MD4SeN",
     "first_seen": "2026-12-17T03:00:03.696409+00:00"
+  },
+  "bwi": {
+    "mint": "HHVC1QfSSvJwBc8NB8LpTvw8z9f4kjrbX2kW2xwP5A28",
+    "first_seen": "2026-12-17T03:09:55.498787+00:00"
+  },
+  "crazyfox": {
+    "mint": "79xrx45o2nhBpTQPNjy4QvkdU4xAF4x5VmefsX8esiEW",
+    "first_seen": "2026-12-17T03:09:56.066479+00:00"
+  },
+  "poichonk": {
+    "mint": "ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump",
+    "first_seen": "2026-12-17T03:10:00.695597+00:00"
+  },
+  "jshred": {
+    "mint": "FFvxCKvFv4myG19BUFZECpGYKnkALnr7AGkuQJyRc2rv",
+    "first_seen": "2026-12-17T03:10:00.870408+00:00"
   }
 }
