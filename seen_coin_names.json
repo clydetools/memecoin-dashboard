@@ -80210,5 +80210,29 @@
   "sarroot": {
     "mint": "Dz5scCEQzETQuWwYDz7F26V4P7586BFMn9B6BXbYpump",
     "first_seen": "2026-12-17T21:50:04.743669+00:00"
+  },
+  "dtai": {
+    "mint": "Cp2URVF4dVfZwQrkRskZMdtvxtj24nU2SxW9nCpxpump",
+    "first_seen": "2026-12-17T22:00:03.469970+00:00"
+  },
+  "mas": {
+    "mint": "vUoLx8e5WXHWzVb8VHUZ9hy8KzFvBtRQ6Apa5JEpump",
+    "first_seen": "2026-12-17T22:00:05.282864+00:00"
+  },
+  "fenu": {
+    "mint": "8jEgzGKd2qk8BmBdS9Hq1uosLdUZAMoDY4u1mgm4fk7U",
+    "first_seen": "2026-12-17T22:00:05.894433+00:00"
+  },
+  "mmtknh": {
+    "mint": "D2as9SUJWkNZmAWT662jSD1QKj1HETdP6ffvwgGKLCmQ",
+    "first_seen": "2026-12-17T22:00:06.484691+00:00"
+  },
+  "jinjoonlee": {
+    "mint": "6B6NTocFLJVWWGZDCV4XVbFp9eApzAEqCT6AaW2afdxD",
+    "first_seen": "2026-12-17T22:00:10.876787+00:00"
+  },
+  "superbowl": {
+    "mint": "BvDyiSX91ivD18xdpXYYXiEoDGbmDjUtu51QL6rTYgM7",
+    "first_seen": "2026-12-17T22:00:11.636331+00:00"
   }
 }
