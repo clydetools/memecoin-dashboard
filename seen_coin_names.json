@@ -79514,5 +79514,25 @@
   "25ch": {
     "mint": "BC84yFwiUhgy7ag3s2LQRRJXVp5qjs19EfyFTXdg4ibP",
     "first_seen": "2026-12-17T04:30:02.277739+00:00"
+  },
+  "wa19": {
+    "mint": "88hc6gujNF45y2gAF2cf2HnZjALVqq2EBsjyaomRZ36z",
+    "first_seen": "2026-12-17T04:39:52.437547+00:00"
+  },
+  "kold": {
+    "mint": "Cg1s4m2Bnya4J8jfBhoutYGxnwEYhryMR5xhZGdTpump",
+    "first_seen": "2026-12-17T04:39:52.813411+00:00"
+  },
+  "jmail": {
+    "mint": "emwUTFwmVu1AipfqYLBeJ6dPxtsjShopF1tyeP3Ek2L",
+    "first_seen": "2026-12-17T04:39:57.318495+00:00"
+  },
+  "inscriboor": {
+    "mint": "3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH",
+    "first_seen": "2026-12-17T04:39:57.373999+00:00"
+  },
+  "weighed": {
+    "mint": "yUzZj8NXbU1QEmAiNmptwD5QnxqomB5Eq23BZajpump",
+    "first_seen": "2026-12-17T04:39:57.921095+00:00"
   }
 }
