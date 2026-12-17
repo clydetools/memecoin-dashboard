@@ -79970,5 +79970,37 @@
   "babycoin": {
     "mint": "ACEBtxGpRoJfiwJpDSwqU6RXQq2Deuw1iuHbxAviXGiR",
     "first_seen": "2026-12-17T20:10:03.214378+00:00"
+  },
+  "spout": {
+    "mint": "DPD6QSUz5y8nG5awoyX4cgHsUu3njPA4MHqjEzpmpump",
+    "first_seen": "2026-12-17T20:20:00.729714+00:00"
+  },
+  "rckg": {
+    "mint": "BEkQUBbUcPHV5GUbDPL6ErgTLCHCEjtZoaX2NqHFpR4W",
+    "first_seen": "2026-12-17T20:20:01.887035+00:00"
+  },
+  "darkon": {
+    "mint": "5cWL6zzHcCf3pas9ZTsqv2m5FweoCjnHYm9v1n161snY",
+    "first_seen": "2026-12-17T20:20:02.549575+00:00"
+  },
+  "sirthalus": {
+    "mint": "6urpL9f4hCWUiiE8U1P75ne3sd6uJ3ztjm6sS5Sbz7zR",
+    "first_seen": "2026-12-17T20:20:03.130021+00:00"
+  },
+  "nobank": {
+    "mint": "8A624aTTAu32HmimvDr3YWZtfssj7MDnDNLBMZqYpump",
+    "first_seen": "2026-12-17T20:20:03.741647+00:00"
+  },
+  "ypm": {
+    "mint": "4MVKDtmWshUjz8eyMNPG7FWjZ97evwqxLaNP3QAZpump",
+    "first_seen": "2026-12-17T20:20:04.347871+00:00"
+  },
+  "cashhome": {
+    "mint": "8L3uD7PSPw3oU7erRuNTe9985MehFXVsHd5FsJDVNvJp",
+    "first_seen": "2026-12-17T20:20:04.920633+00:00"
+  },
+  "lmnkmr": {
+    "mint": "6CrhZsSzqL2ErY9GsroVL324iyae585bQaBfMpsDbzTv",
+    "first_seen": "2026-12-17T20:20:06.967776+00:00"
   }
 }
