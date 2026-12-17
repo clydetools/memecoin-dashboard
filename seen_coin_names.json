@@ -79606,5 +79606,41 @@
   "xmasdragon": {
     "mint": "6G12HuubxzKsYnFEZa1eqZUbyJw7YpVeZgXrcjQcnX1A",
     "first_seen": "2026-12-17T08:56:29.642709+00:00"
+  },
+  "wrongstay2": {
+    "mint": "7aRqJ93NUE6qi3zkqjxPiLUMWBCtXTQhiEuwm5aZpump",
+    "first_seen": "2026-12-17T15:37:48.258003+00:00"
+  },
+  "ble": {
+    "mint": "GqM4ZfEFeaSDXv3SQsbiHRFjZV8Fyhokc1v43r18JCVa",
+    "first_seen": "2026-12-17T15:37:49.152121+00:00"
+  },
+  "crazyhed": {
+    "mint": "G96fLfRuMuAtRxgd9eFoL1hc4h42PMZKGQrm1ueitBJm",
+    "first_seen": "2026-12-17T15:37:50.031745+00:00"
+  },
+  "gusic": {
+    "mint": "9Dh33iFgyBykqs9S2Pebi4XU9Bp6ddokrwZUcT5mpump",
+    "first_seen": "2026-12-17T15:37:50.938918+00:00"
+  },
+  "hasex": {
+    "mint": "6vJKGikbWxPBgyViJi7P3Stn17Tv6c8oA6uofFG5WtQX",
+    "first_seen": "2026-12-17T15:37:51.383922+00:00"
+  },
+  "intrntn": {
+    "mint": "2RbATYzQWn3c1bBeyU2prciYAVtPcNmnB4xkY8HTyeab",
+    "first_seen": "2026-12-17T15:37:51.864833+00:00"
+  },
+  "embedit": {
+    "mint": "HJWLjGTiPoN3YomhGVaRd2UHHBjG44ChSzkGDFHDU11C",
+    "first_seen": "2026-12-17T15:37:56.431771+00:00"
+  },
+  "fake": {
+    "mint": "F8jc7rDhhuAgaDEedapU1KH8RsGjLdH3jpWT5zU7NFEs",
+    "first_seen": "2026-12-17T15:37:57.969669+00:00"
+  },
+  "raul": {
+    "mint": "AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg",
+    "first_seen": "2026-12-17T15:37:58.729865+00:00"
   }
 }
