@@ -79474,5 +79474,21 @@
   "achimas": {
     "mint": "95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump",
     "first_seen": "2026-12-17T04:10:00.960892+00:00"
+  },
+  "schoen": {
+    "mint": "DmJkd6NZXQV3qLPRR6dcytEqjGFFpTaUwq1DozXVpump",
+    "first_seen": "2026-12-17T04:20:03.871920+00:00"
+  },
+  "x402742": {
+    "mint": "3uvuGfmUYppu3FuX1G8GgGQDB3x9SX64xYnMdYVTm9dK",
+    "first_seen": "2026-12-17T04:20:04.561444+00:00"
+  },
+  "swarmfinance": {
+    "mint": "n8sHc6qzHGjqKLoiC7NLgQrSHFLpYdCffhkVMAkpump",
+    "first_seen": "2026-12-17T04:20:09.774402+00:00"
+  },
+  "fntg": {
+    "mint": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump",
+    "first_seen": "2026-12-17T04:20:10.249440+00:00"
   }
 }
