@@ -79262,5 +79262,17 @@
   "cracktheegg": {
     "mint": "4ZxjoBVQCBQet2T7MEBxDYixZbTFGMpbs95AcHTrpump",
     "first_seen": "2026-12-17T01:30:08.189379+00:00"
+  },
+  "txm": {
+    "mint": "GMKgmqtFiAcyqgNvaqgt7kLXZYxLvwDLGaxLVamipump",
+    "first_seen": "2026-12-17T01:39:56.610566+00:00"
+  },
+  "offspring": {
+    "mint": "HzQiMG81KxU1p8pvQCB7PEypMBQh3gGXdAVQyJUdc1B6",
+    "first_seen": "2026-12-17T01:40:04.766394+00:00"
+  },
+  "spacexgift": {
+    "mint": "8w7y4v2yAuYMBYvKJ3Rt6zy18VyS4qjw1pi37uNpump",
+    "first_seen": "2026-12-17T01:40:04.961832+00:00"
   }
 }
