@@ -80442,5 +80442,41 @@
   "artex": {
     "mint": "H8HZixV9y3JbHVuw7kezHknziWitQ3gtn3BZGiZRCLM2",
     "first_seen": "2026-12-17T23:10:29.045028+00:00"
+  },
+  "sa92": {
+    "mint": "8bqdX51wvcAAqqJwY1GwFTX4GEHbqNL5sKe6FWcaqMF4",
+    "first_seen": "2026-12-17T23:20:00.246465+00:00"
+  },
+  "lmvygn": {
+    "mint": "2mUHr8iosdkKq3ZQJHMXR6gavW5JRAMtsn9qnBC2j25k",
+    "first_seen": "2026-12-17T23:20:00.662193+00:00"
+  },
+  "smthng": {
+    "mint": "HoiJLwuJYdFZbUiUpX1o3tRYEwPi6jnj8VawuVsjeXE6",
+    "first_seen": "2026-12-17T23:20:03.559208+00:00"
+  },
+  "grn": {
+    "mint": "5AgVeFnuDeQwTSyM5nFua7h3MMbXMMcZzaMjo5ctdJm",
+    "first_seen": "2026-12-17T23:20:05.336258+00:00"
+  },
+  "anonymoos": {
+    "mint": "76QZpohCsTQ1CnaBbqU8sa9jT7YXqQ6fWxFTUjD7pump",
+    "first_seen": "2026-12-17T23:20:06.112244+00:00"
+  },
+  "uscsc": {
+    "mint": "DjEnJs5pKpTizEt6UahkUM3UjXrMis3ntYUsV3QNpump",
+    "first_seen": "2026-12-17T23:20:07.263532+00:00"
+  },
+  "sponsora": {
+    "mint": "5jV11N9aW37EPGEo24DDpfJUtpHdVHBNtqMK5yMHpump",
+    "first_seen": "2026-12-17T23:20:09.210650+00:00"
+  },
+  "notclaiming": {
+    "mint": "548spqoK9eGkNYtJ4o4TeLgvFCKnYb3pm1m9xvtEpump",
+    "first_seen": "2026-12-17T23:20:09.567130+00:00"
+  },
+  "leant": {
+    "mint": "9J1beekkqVjSKPFHKJskudHjpLhd6fqESteDYqYPUYPX",
+    "first_seen": "2026-12-17T23:20:14.875100+00:00"
   }
 }
