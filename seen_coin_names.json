@@ -79422,5 +79422,21 @@
   "donley": {
     "mint": "DnT9uXNZGS4J2NreBCcBEDHLEHq1mzgz72oynpSRaT5i",
     "first_seen": "2026-12-17T03:30:04.055425+00:00"
+  },
+  "memebrok": {
+    "mint": "DFy4P4QiK6nnZjFpRESnjFLsFdBmkYc7WYBbFwSdpump",
+    "first_seen": "2026-12-17T03:39:54.068913+00:00"
+  },
+  "sandussy": {
+    "mint": "nbWraePAmLXNWbtqmguJVBEr4knFNxDdEosjUaHzccd",
+    "first_seen": "2026-12-17T03:39:54.503958+00:00"
+  },
+  "saltx": {
+    "mint": "CSoBCZo4jvkxFeXkJ8ZngJEgGn4PKNw3Ew8PnKBGiM1P",
+    "first_seen": "2026-12-17T03:39:55.236567+00:00"
+  },
+  "swarmcontrol": {
+    "mint": "2LMydnM9NRpE4wpvdZ4LzkdTDgjyUYvJpAtuVBnopump",
+    "first_seen": "2026-12-17T03:39:59.891375+00:00"
   }
 }
