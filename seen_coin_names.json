@@ -79766,5 +79766,45 @@
   "botify": {
     "mint": "7C94RweVKZtBhA291WpXW7pkYEnbqhGvCFTU8nPoBTFY",
     "first_seen": "2026-12-17T19:10:30.333156+00:00"
+  },
+  "mndfnn": {
+    "mint": "7VijUMUTxhwnyF5Y9UJcLs4NW8pSbhU3dmVP7Tkpvgrp",
+    "first_seen": "2026-12-17T19:19:54.920758+00:00"
+  },
+  "satellit": {
+    "mint": "GyLez5BukqR1jjd4RMDcHuGMLiKmLDNjQ1VSjrgV49RK",
+    "first_seen": "2026-12-17T19:19:56.241011+00:00"
+  },
+  "spacemoon": {
+    "mint": "CcswiUQGiukzei4TZXCshe11WpC4qTcxPgVJbET2pump",
+    "first_seen": "2026-12-17T19:19:56.884305+00:00"
+  },
+  "egynbgxugf": {
+    "mint": "csHXYFCYaHCmaMcMs2R6f4HpcSMRnC34dNsZhX7pump",
+    "first_seen": "2026-12-17T19:19:57.571875+00:00"
+  },
+  "rosta": {
+    "mint": "HdoekpKJUxixywsM9HJhUS3nvQzFJcCehUR3bDyBpump",
+    "first_seen": "2026-12-17T19:19:58.795067+00:00"
+  },
+  "shspeare": {
+    "mint": "7nXFvQohKUg11ejd2JJoCNnP9kxHxeBGRRP79i3gpump",
+    "first_seen": "2026-12-17T19:19:59.470646+00:00"
+  },
+  "pumpgpt": {
+    "mint": "EYTfFVM3KQJ8bevVCscv73dkPN3XbpP4eGgE89dnpump",
+    "first_seen": "2026-12-17T19:20:00.146515+00:00"
+  },
+  "rest11": {
+    "mint": "CLUiGn8JzzTtfSX9z63MJRxCt6MDRLckFK9KDUeTX712",
+    "first_seen": "2026-12-17T19:20:00.807641+00:00"
+  },
+  "bennub": {
+    "mint": "4FuGE8gS6JNk4hSQKWe54SquvyuCQYSh6nSpM7Bepump",
+    "first_seen": "2026-12-17T19:20:02.082814+00:00"
+  },
+  "pina": {
+    "mint": "GLK7wXgV9kDKEPd1uYEAstQnuLEF8aDnLDseHz6Zpump",
+    "first_seen": "2026-12-17T19:20:06.611429+00:00"
   }
 }
