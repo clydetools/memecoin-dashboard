@@ -79582,5 +79582,13 @@
   "remachines": {
     "mint": "2kNc7bc34meh4D3rSujebt3xU23jzSqZhR59gULppump",
     "first_seen": "2026-12-17T05:10:10.534472+00:00"
+  },
+  "jackedlu": {
+    "mint": "A9VfkgJM9k8mDpM8aJnSs5e6bL5STUmSe8icz3copump",
+    "first_seen": "2026-12-17T05:19:56.419051+00:00"
+  },
+  "nemochonk": {
+    "mint": "6fPgJkFtfrAaA6YPdyGAgxfppxyjbSCmoY4Pi7cMpump",
+    "first_seen": "2026-12-17T05:20:01.820657+00:00"
   }
 }
