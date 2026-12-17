@@ -79122,5 +79122,21 @@
   "agentwo": {
     "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
     "first_seen": "2026-12-17T00:20:12.410564+00:00"
+  },
+  "rmf": {
+    "mint": "3ntUVugukiAeBnpL3xAxg2TDwJFQShjEDRV7YuFoqh54",
+    "first_seen": "2026-12-17T00:29:57.522613+00:00"
+  },
+  "yakuchilli": {
+    "mint": "3GwewdN3SNJBn2qhHbr1fhRbPaQ2LoB4BJT7VMtHpump",
+    "first_seen": "2026-12-17T00:29:59.627593+00:00"
+  },
+  "shibugan": {
+    "mint": "C9FiRGVe9bcTC8V2f8pzgQNrDtrwYc9NRWM6jrPNxgf1",
+    "first_seen": "2026-12-17T00:30:00.219446+00:00"
+  },
+  "gin": {
+    "mint": "GR6EUWCbyLnM6XD66UcqgXavqTbKZNzXCyWzw5ACpump",
+    "first_seen": "2026-12-17T00:30:04.796369+00:00"
   }
 }
