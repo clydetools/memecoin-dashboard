@@ -80086,5 +80086,45 @@
   "peni": {
     "mint": "9tnndtaXc8VdziQ4nYPHnd8hWrC4vn1ZZoUpTtN5pump",
     "first_seen": "2026-12-17T21:00:18.540497+00:00"
+  },
+  "tclaus": {
+    "mint": "284K61NQ1PTGqS32Vt1kTbbHB5WB5uxY2f7bwPcFpump",
+    "first_seen": "2026-12-17T21:09:54.970384+00:00"
+  },
+  "aiwhaleex": {
+    "mint": "5rbTVJadcU33xPjieRZsJutqzRaWBE2uKDcNjDpm9znF",
+    "first_seen": "2026-12-17T21:09:56.692997+00:00"
+  },
+  "ofs": {
+    "mint": "GkZFJNZ4himx8V1hPf8NVX68VfxfL59k7EuukTWN9wW7",
+    "first_seen": "2026-12-17T21:09:57.059863+00:00"
+  },
+  "crimeless": {
+    "mint": "AnwNoMr168XCYP7xVaEeVDC8Y48eDMZ6oWHxvL94pump",
+    "first_seen": "2026-12-17T21:09:59.107078+00:00"
+  },
+  "worgl": {
+    "mint": "6jt6kSPq7YsiHtou44gh5LHsZMFYjW5bozwQkzqNpump",
+    "first_seen": "2026-12-17T21:10:01.775499+00:00"
+  },
+  "doomedia": {
+    "mint": "9QZEugnYdtAEFyWHqDhpvd2pygHMW3r7UoXReyr12kzy",
+    "first_seen": "2026-12-17T21:10:05.434219+00:00"
+  },
+  "megaston": {
+    "mint": "C8F1P8BJKG2Fe2K8W5TvyDfE7RRcH6tofXhKxXuQ8Z4o",
+    "first_seen": "2026-12-17T21:10:06.276297+00:00"
+  },
+  "instit": {
+    "mint": "CRLqmwbWfh7FFkoqgQfvGu4rizaRud8PjJ4PUwdspump",
+    "first_seen": "2026-12-17T21:10:07.829520+00:00"
+  },
+  "b24": {
+    "mint": "6yFqoVVbkAceKU493YLdfHC32fZZh1C8KRbHSR9gpump",
+    "first_seen": "2026-12-17T21:10:12.040343+00:00"
+  },
+  "pj21": {
+    "mint": "EvnbdZT65P2zU1dWLrWSxiZ615y8bnkSp7YWrnVQpump",
+    "first_seen": "2026-12-17T21:10:14.442890+00:00"
   }
 }
