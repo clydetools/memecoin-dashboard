@@ -81766,5 +81766,21 @@
   "keypaste": {
     "mint": "9KbiB2nc7xAuRYyZsF27sGkDMgkTkEZ5sJvvxVwJgU4f",
     "first_seen": "2026-12-18T08:10:19.891305+00:00"
+  },
+  "gigadoge": {
+    "mint": "45vg8iKZ9NjPxKQg4WXmdJyoSJxjMt2D2n4JqmNSpump",
+    "first_seen": "2026-12-18T08:20:01.586965+00:00"
+  },
+  "dogito": {
+    "mint": "4rpFCTg7bUzefPruxNDEGoGJg6aJmbJRZp7JbUS8uNTh",
+    "first_seen": "2026-12-18T08:20:03.157237+00:00"
+  },
+  "queluvy": {
+    "mint": "2TKTvApfw4yQGmf16LZzUeTn7JepkJxwzyKfLbse3jqd",
+    "first_seen": "2026-12-18T08:20:04.253294+00:00"
+  },
+  "elfers": {
+    "mint": "GZG4F5pcMne54pSV11Dy8q2ZWBEp3qjsjeT4DuajhQ5Y",
+    "first_seen": "2026-12-18T08:20:08.234606+00:00"
   }
 }
