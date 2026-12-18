@@ -82454,5 +82454,29 @@
   "keksa": {
     "mint": "C81VwVYiP9EZyxjVVWqHdz99eyirmFTZqbVZ5Tutpump",
     "first_seen": "2026-12-18T14:10:15.331096+00:00"
+  },
+  "carrotish": {
+    "mint": "6ZAubvZ9MCbPpwKg3mZMvghASu4M8Zf5MeXPBhvXiUQH",
+    "first_seen": "2026-12-18T14:20:16.606105+00:00"
+  },
+  "sh36": {
+    "mint": "G6VFjVFpQtWmZXqespSrjpntnd4iGH6LTWV4GGQ5fRKX",
+    "first_seen": "2026-12-18T14:20:17.261072+00:00"
+  },
+  "draoth": {
+    "mint": "ESjHx4aJESvLVHZ2Wm7SG2992i7sNWrfqhnrE9vQJvvR",
+    "first_seen": "2026-12-18T14:20:17.921188+00:00"
+  },
+  "reveal": {
+    "mint": "6NHEke3g9XMW9ambLNcm7dd7U8ucgwCAq8s2sMWpump",
+    "first_seen": "2026-12-18T14:20:18.523129+00:00"
+  },
+  "qure": {
+    "mint": "JCgBjzEjUH6ebTbfdWLs8oev75GZTPwL8MiScyoRDsX",
+    "first_seen": "2026-12-18T14:20:20.267947+00:00"
+  },
+  "turbin23": {
+    "mint": "2PwPU9wBBtw9xAvbfJ5Yi1KU5VB8ufPL321d12uq2FMV",
+    "first_seen": "2026-12-18T14:20:20.867778+00:00"
   }
 }
