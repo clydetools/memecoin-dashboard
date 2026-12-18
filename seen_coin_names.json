@@ -80570,5 +80570,41 @@
   "webb": {
     "mint": "DKaaiPLYia7JN6HGD17jNxktfzV8FWorEUdx1hvD5azi",
     "first_seen": "2026-12-17T23:50:05.937426+00:00"
+  },
+  "fundcoge": {
+    "mint": "FpuaHCSxUAWreEdCBX5Bc9YG69hanLED8f3QC1EwJv7h",
+    "first_seen": "2026-12-18T00:00:00.624463+00:00"
+  },
+  "fetishguy": {
+    "mint": "6Lk86oSFZXLTuDTzuHoxXCHXxxHcbZLBs2EtrWjkpump",
+    "first_seen": "2026-12-18T00:00:01.201212+00:00"
+  },
+  "stop": {
+    "mint": "2sTgi38U87k743LNahAcdVzugfVp71dFJQLKaDSdpump",
+    "first_seen": "2026-12-18T00:00:03.817867+00:00"
+  },
+  "terminat": {
+    "mint": "8db3uU8bs9gSG3hXJhCXYaw4J6SGBhCwv8Aoks97kjuR",
+    "first_seen": "2026-12-18T00:00:05.660187+00:00"
+  },
+  "frm": {
+    "mint": "4okvqvDENF19zxYXP7PWvor8gwQ8wT8Z6ZWctPnQi8zi",
+    "first_seen": "2026-12-18T00:00:06.668129+00:00"
+  },
+  "htttr": {
+    "mint": "DC6WwZpU9Va3mQWkQyg2a6rVHy1iRjx1pGHoeX3bYTHp",
+    "first_seen": "2026-12-18T00:00:08.746317+00:00"
+  },
+  "li14": {
+    "mint": "CxVqbRj1PvnxRLJChrujR2JF1GH28qYUKjGxDRzbbxaX",
+    "first_seen": "2026-12-18T00:00:10.792087+00:00"
+  },
+  "brenda": {
+    "mint": "9YSyzSFmi5XeMTsV1eSsQoJ5AEqryVy2P7w4P8ezpump",
+    "first_seen": "2026-12-18T00:00:11.325703+00:00"
+  },
+  "saylormoon": {
+    "mint": "DZhA55WXpwAnkWgA8PaY9L3zuedoK5MDU5TKFvuXX4eC",
+    "first_seen": "2026-12-18T00:00:17.494514+00:00"
   }
 }
