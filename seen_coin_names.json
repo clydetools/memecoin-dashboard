@@ -82742,5 +82742,29 @@
   "radishish": {
     "mint": "7V7zZLZLZ93dXkMf3H2H8KVvkwZ5ciNWzPDvKrqNBQfy",
     "first_seen": "2026-12-18T16:00:02.281137+00:00"
+  },
+  "blackswan": {
+    "mint": "3Fd3VMrWb5FQ1AppvHMqyg3gJRpY6TsRAzR1iZhVuFzw",
+    "first_seen": "2026-12-18T16:09:58.343235+00:00"
+  },
+  "tr46": {
+    "mint": "CyZjkvaCueqKgbWG3co5yFbKAz2GmwvHwhPdxrmhsnjq",
+    "first_seen": "2026-12-18T16:09:59.694587+00:00"
+  },
+  "bitface": {
+    "mint": "D9GS9b6jnE5nydHxZRT9WfWrsWKHshATcJkVhiNnpump",
+    "first_seen": "2026-12-18T16:10:00.798562+00:00"
+  },
+  "regulated": {
+    "mint": "59sX7NdSQ5dPxLbBqAKtThbXGxKhrrhc9YnJBReS5u1x",
+    "first_seen": "2026-12-18T16:10:01.556185+00:00"
+  },
+  "otig": {
+    "mint": "7ufsz649hcmWQ9FyxTtiqyJ4rjFC6a2mxCvbN1U6pump",
+    "first_seen": "2026-12-18T16:10:01.952024+00:00"
+  },
+  "royalgho": {
+    "mint": "45LHmSKUNtB6KjJAzjFY9WSmHcmZcxzYQ3AnoayxCoPy",
+    "first_seen": "2026-12-18T16:10:02.400246+00:00"
   }
 }
