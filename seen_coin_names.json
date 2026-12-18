@@ -82350,5 +82350,17 @@
   "z401": {
     "mint": "4x9on33wnNdGn8exchZZm1iEHMosGpfTKSN5QQaZpump",
     "first_seen": "2026-12-18T13:10:05.224230+00:00"
+  },
+  "phishb": {
+    "mint": "5rQCSMszPEtBtM3i6Mepfu5dEJSpn556zeZoYr8pump",
+    "first_seen": "2026-12-18T13:19:58.161613+00:00"
+  },
+  "etherfather": {
+    "mint": "FbPMy462WC1ZXa5oSCgEBwsxNpstMnANgsggArxHpump",
+    "first_seen": "2026-12-18T13:19:58.550048+00:00"
+  },
+  "devilcat": {
+    "mint": "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump",
+    "first_seen": "2026-12-18T13:20:04.079608+00:00"
   }
 }
