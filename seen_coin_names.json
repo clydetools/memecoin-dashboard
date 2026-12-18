@@ -81534,5 +81534,41 @@
   "cedux": {
     "mint": "87v2FqvJTpnDBo4z7jJc4TjscauovfsZc2Jf2t7qcBsp",
     "first_seen": "2026-12-18T06:09:59.403224+00:00"
+  },
+  "insidera": {
+    "mint": "GZudJjLaWQFapYgBHiLvN2QcqBDLWYA13eXciNw8pump",
+    "first_seen": "2026-12-18T06:20:04.826398+00:00"
+  },
+  "thedecider": {
+    "mint": "FAvttLr6BpUxt4zgt17Qmjbyun1E9BxxrKUbzghpump",
+    "first_seen": "2026-12-18T06:20:07.496601+00:00"
+  },
+  "doveok": {
+    "mint": "87uporLfmqtSSqCqFfyPezzthuti4DwbSnG4jrK8PTK8",
+    "first_seen": "2026-12-18T06:20:10.534427+00:00"
+  },
+  "airrat": {
+    "mint": "BzTPcqAr7wPTuoL7rnvTc9PsWnQQFFedkRzZt6RHpump",
+    "first_seen": "2026-12-18T06:20:11.215352+00:00"
+  },
+  "lilpumpcoin": {
+    "mint": "5pfRNP9dowDDgjsU2cwKUgkSLEMB4cijpBnvmcEApump",
+    "first_seen": "2026-12-18T06:20:12.124313+00:00"
+  },
+  "wildsnow": {
+    "mint": "4vVW7RSqvBPz13AbLUwTWdMLpih7pNeLAZHteRqadHpM",
+    "first_seen": "2026-12-18T06:20:14.428043+00:00"
+  },
+  "prtc": {
+    "mint": "8QPzKBU9Rm3czkUoduK5g39uoFwjTfnKkLYviAZE34n7",
+    "first_seen": "2026-12-18T06:20:14.943252+00:00"
+  },
+  "trustc": {
+    "mint": "6ni6sU4PjYYLNGARs3cK8hLpEMrj8gBetT52R4KUpump",
+    "first_seen": "2026-12-18T06:20:15.890874+00:00"
+  },
+  "lens": {
+    "mint": "7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK",
+    "first_seen": "2026-12-18T06:20:21.125836+00:00"
   }
 }
