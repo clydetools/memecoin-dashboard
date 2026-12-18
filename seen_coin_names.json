@@ -83662,5 +83662,21 @@
   "onnlnd": {
     "mint": "HyTZk9BBbRVcubpG2frKr59ZYA67FBQxJypv2uCsMfzA",
     "first_seen": "2026-12-18T22:30:01.670633+00:00"
+  },
+  "floo": {
+    "mint": "2QfTtKvzypiGyg4qh1EYduMKGpkCg1VYwWxKeUUgW1He",
+    "first_seen": "2026-12-18T22:39:57.810076+00:00"
+  },
+  "ba62": {
+    "mint": "GHh6GDtTZ4w3akkFR6nfJNuoc4YugmiTpJSazeYz1cFg",
+    "first_seen": "2026-12-18T22:39:58.315613+00:00"
+  },
+  "genie": {
+    "mint": "8kN2KznicqiefYpnhoS3J4t7XXU4SSwrx2Qa7xPSyPeA",
+    "first_seen": "2026-12-18T22:39:58.843264+00:00"
+  },
+  "mcheck": {
+    "mint": "2Wid8MY1YTiZMZsEZnkSFrcTCDEQHPjGVqdF7uwrpump",
+    "first_seen": "2026-12-18T22:39:59.755591+00:00"
   }
 }
