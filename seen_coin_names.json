@@ -83678,5 +83678,33 @@
   "mcheck": {
     "mint": "2Wid8MY1YTiZMZsEZnkSFrcTCDEQHPjGVqdF7uwrpump",
     "first_seen": "2026-12-18T22:39:59.755591+00:00"
+  },
+  "crandi": {
+    "mint": "Gueo27HfQWTYjeqQKtp2ALAemp8CYag63QxqZ1yESVxe",
+    "first_seen": "2026-12-18T22:49:55.922798+00:00"
+  },
+  "slopocracy": {
+    "mint": "J1buoQfYNpu6ThhGM6gVKC45FgiH6tVn46EUZPcppump",
+    "first_seen": "2026-12-18T22:49:56.412760+00:00"
+  },
+  "tycoonti": {
+    "mint": "GKq6WNMijvsmDcTpsmY2ueV6L5kA8FT3RZFwpcJDq5aC",
+    "first_seen": "2026-12-18T22:49:57.381981+00:00"
+  },
+  "ppcrnrs": {
+    "mint": "2hee2Y4VZnJHzBhU4yhjxzX21RjwGTWR6PqcMP3VSibQ",
+    "first_seen": "2026-12-18T22:49:58.305225+00:00"
+  },
+  "vcl": {
+    "mint": "2MMEW8V1MFDcdeAFQ7D8AAdTC7kb6P3QWE5no1appump",
+    "first_seen": "2026-12-18T22:49:58.766246+00:00"
+  },
+  "drnk": {
+    "mint": "EhzrrpewSks25u56vq5qEER2VFKHJ9J8wwmfcxV9NaQ8",
+    "first_seen": "2026-12-18T22:49:59.290382+00:00"
+  },
+  "anim": {
+    "mint": "BiW43bxi86uVs6nLkhtN7hjPMBqsiVYXc3Q7cUxZaBmo",
+    "first_seen": "2026-12-18T22:50:00.218104+00:00"
   }
 }
