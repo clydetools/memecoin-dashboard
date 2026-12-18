@@ -83138,5 +83138,21 @@
   "mqm": {
     "mint": "HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump",
     "first_seen": "2026-12-18T18:50:07.116485+00:00"
+  },
+  "figia": {
+    "mint": "AoEP9vcSHhZBFwWs2AMabpin5BdES4aiuWMgiidXs1Ud",
+    "first_seen": "2026-12-18T18:59:59.835442+00:00"
+  },
+  "laseron": {
+    "mint": "Eqi7uryE6e9sXzySk5qUcY3Af3cdLq8wyqQS4oMfm6L2",
+    "first_seen": "2026-12-18T19:00:02.432439+00:00"
+  },
+  "lumuraus": {
+    "mint": "ALnpqD3W4KL275yDE3Le8SSzKpfjt8uSrzdAn5An4xLh",
+    "first_seen": "2026-12-18T19:00:02.968366+00:00"
+  },
+  "erow": {
+    "mint": "DbVbM6679UgMLUkFfnSffz4f3BWY9w6KiChpcHXFpump",
+    "first_seen": "2026-12-18T19:00:08.584406+00:00"
   }
 }
