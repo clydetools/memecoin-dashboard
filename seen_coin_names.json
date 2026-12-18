@@ -82034,5 +82034,37 @@
   "myriad": {
     "mint": "CF4CJ7gYGAnNsnwUJmJXsegt1mBXXUJ4ViUXK1nBuQDS",
     "first_seen": "2026-12-18T10:00:04.375462+00:00"
+  },
+  "chdchrgt": {
+    "mint": "Cwa2tHTELrdMAWFxvTLwwDhMX9B2kuQNkofsrfJgo1Jp",
+    "first_seen": "2026-12-18T10:09:59.576937+00:00"
+  },
+  "com72": {
+    "mint": "ABEYkJ4uLUouTygRrxiPJYYZygbYVjPKVjTbZGcBym8S",
+    "first_seen": "2026-12-18T10:10:00.154013+00:00"
+  },
+  "turiq": {
+    "mint": "E6PAqevZ87Hu5h1u7tw3Khatsf1LDq1hG6V1qcPv6W4g",
+    "first_seen": "2026-12-18T10:10:00.708466+00:00"
+  },
+  "lq1212": {
+    "mint": "42DNLNPffrw26yeYLrX4yzrVubLZvtyUx95xwAjxom2Z",
+    "first_seen": "2026-12-18T10:10:01.748567+00:00"
+  },
+  "yuma": {
+    "mint": "FbmtzhKHVdVwA4K4RiqvUsRhH8HKLaSjooXfP1F8pump",
+    "first_seen": "2026-12-18T10:10:02.311991+00:00"
+  },
+  "brimeok": {
+    "mint": "AQmYCHV8ZxArgsoRJ3ixVo2rbKoekVQijVXhCiCxkh9c",
+    "first_seen": "2026-12-18T10:10:02.869804+00:00"
+  },
+  "kiteaa": {
+    "mint": "FaKp75b3kNdrVt83CqYRVxPvJn2TTeNkcQFF2WXvcho4",
+    "first_seen": "2026-12-18T10:10:03.635475+00:00"
+  },
+  "lipreader": {
+    "mint": "DCJYqjrNeu69Lh3x13xKDYa2zxmYjLeyWCdN5uQJpdre",
+    "first_seen": "2026-12-18T10:10:09.644542+00:00"
   }
 }
