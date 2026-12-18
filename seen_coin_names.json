@@ -81854,5 +81854,29 @@
   "longjohn": {
     "mint": "J7YydVn2pRZkG8QZFYqV9eTiRktbWJHCWGiUZcjad63G",
     "first_seen": "2026-12-18T08:40:00.893419+00:00"
+  },
+  "ttea": {
+    "mint": "CJ4WZBjjgimHy8du5rHcoxRv1h2rzf2WDjL5Tu1Ppump",
+    "first_seen": "2026-12-18T08:44:28.001218+00:00"
+  },
+  "rocketti": {
+    "mint": "54GNrQ2Jrwioz7E3YSC6ecXEsZ3kJHFYwNrd4LE1sdMK",
+    "first_seen": "2026-12-18T08:44:29.686437+00:00"
+  },
+  "droneex": {
+    "mint": "GVTEwkYQKoxE8TBQg2iyXEDmQNyNbXwNXvXATagaSKqP",
+    "first_seen": "2026-12-18T08:44:30.227044+00:00"
+  },
+  "pnck": {
+    "mint": "Et1qusdVhkh5KQg6yRZK5cAfuDg1gauJ3Z6C1UTwVxdW",
+    "first_seen": "2026-12-18T08:44:30.748707+00:00"
+  },
+  "dncngz": {
+    "mint": "wbYTQPPwFvfNGQAouV7fNP6tCmVHhsV2JrR8n5nDTAZ",
+    "first_seen": "2026-12-18T08:44:31.260141+00:00"
+  },
+  "catfi": {
+    "mint": "81EF6eqRF12gLpLFr3dRRZfRcvaNRt1XRBYrMmSybpGY",
+    "first_seen": "2026-12-18T08:44:37.836390+00:00"
   }
 }
