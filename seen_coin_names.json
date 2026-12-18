@@ -81082,5 +81082,25 @@
   "runedesk": {
     "mint": "2mUJcw575bxAwEG1yzckrhTHxq6KCroxaZJAh3xzeaMU",
     "first_seen": "2026-12-18T03:00:08.920434+00:00"
+  },
+  "tea": {
+    "mint": "H7L3pyztB2Y9esEF2CxwFZqCSmUitXmuT6WjZZE1Ahej",
+    "first_seen": "2026-12-18T03:10:01.289298+00:00"
+  },
+  "lemonette": {
+    "mint": "9kNWWoT1dkcVBbjB6XjTamrVrKdpxXNsdGX1Yf5yWg2f",
+    "first_seen": "2026-12-18T03:10:02.342124+00:00"
+  },
+  "fsol": {
+    "mint": "9fac3J8oZDNBmij2TCHCg5Jow2gjLJLcsDw1XKGRpump",
+    "first_seen": "2026-12-18T03:10:02.837457+00:00"
+  },
+  "parw": {
+    "mint": "BYf1pgDiXf8tsyQnZ5RUoMELBmLgbMQt1TwdohkzCghY",
+    "first_seen": "2026-12-18T03:10:07.943787+00:00"
+  },
+  "tsm": {
+    "mint": "8apJZTshLRPtTFExQG8e6Tr5na437qKyszL3xWtVief5",
+    "first_seen": "2026-12-18T03:10:08.018491+00:00"
   }
 }
