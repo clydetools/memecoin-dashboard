@@ -83258,5 +83258,37 @@
   "tridente": {
     "mint": "BgpCkiqx5VJzKWGmgyH76Av6BnLKHUrm2sAziejXpump",
     "first_seen": "2026-12-18T19:40:01.434452+00:00"
+  },
+  "frostyd": {
+    "mint": "4RYSbXSjCmSkhV2YfMEwwZgNokPkhDZZrCuivtyEpump",
+    "first_seen": "2026-12-18T19:49:59.599304+00:00"
+  },
+  "rspb": {
+    "mint": "3sqEiyUVtXphfAqPydiFbrhp45J5WpZfSbigCzFnGo7Y",
+    "first_seen": "2026-12-18T19:50:00.062644+00:00"
+  },
+  "betoo": {
+    "mint": "61HTdkWL5WKQnzvMVFDupwoKELtq6zTN8EhrppbD4jmy",
+    "first_seen": "2026-12-18T19:50:00.811395+00:00"
+  },
+  "samfiyn": {
+    "mint": "5Mhz7h14QTZ8QpcCzZBP4rLHdTFhzPRnAKA9Mawtpump",
+    "first_seen": "2026-12-18T19:50:01.566887+00:00"
+  },
+  "ki57": {
+    "mint": "8uaKPVaNWB9Q9s2AC5dgRHDHBDifjKA8fjZe3E67aAwb",
+    "first_seen": "2026-12-18T19:50:01.964593+00:00"
+  },
+  "neel": {
+    "mint": "8MBiCDkk6YNmJG39QC5GS6HvRstfF4BCgtmeGXp2jrxJ",
+    "first_seen": "2026-12-18T19:50:02.384564+00:00"
+  },
+  "20267": {
+    "mint": "2GsxLmiuZ2hWmnqsKMb7boEeabZLhuivLEooF6mipump",
+    "first_seen": "2026-12-18T19:50:03.121227+00:00"
+  },
+  "dusk": {
+    "mint": "291rsNfF5tfbdw7MMMRZUyKZRLHu8sV4RVLjpUJApump",
+    "first_seen": "2026-12-18T19:50:07.399676+00:00"
   }
 }
