@@ -80674,5 +80674,33 @@
   "lez": {
     "mint": "DeXyjmDXTjZHSRyRtNWzf4NYBkgAH83XBpg1s9mm3kKQ",
     "first_seen": "2026-12-18T00:30:02.818293+00:00"
+  },
+  "x40": {
+    "mint": "E26t54Ck25qt6jSiDoSs33kUg2z5cfYbdsAk1EmsrXU7",
+    "first_seen": "2026-12-18T00:39:53.598201+00:00"
+  },
+  "br99": {
+    "mint": "7q5kgmqCdoWQ2TfesngbzAE98bLVk8F7xz5Bg99GqBdS",
+    "first_seen": "2026-12-18T00:39:54.178453+00:00"
+  },
+  "study": {
+    "mint": "DjBhu9gBmmx3MD8CABdHoJs8f768LuLMD9LVMUWipump",
+    "first_seen": "2026-12-18T00:39:56.150447+00:00"
+  },
+  "yaru": {
+    "mint": "9W7soz7SJYoTe9AVQ9CDzuq8EPPiZcLFV63toEqoxWHw",
+    "first_seen": "2026-12-18T00:39:56.666412+00:00"
+  },
+  "dckctl": {
+    "mint": "DD7figSDW6LGgZBdToq9kKAiff2t6UmcL8wxbXsUFcph",
+    "first_seen": "2026-12-18T00:39:57.138138+00:00"
+  },
+  "qp": {
+    "mint": "By3FL9F4eAVyUE3nLzVFc4fZSUZYQSYPtXQakHs9pump",
+    "first_seen": "2026-12-18T00:40:01.942235+00:00"
+  },
+  "qpeepee": {
+    "mint": "CgUNBbcnetWMj3HLyG8VkU6aetQDick8Fe8ki2vkpump",
+    "first_seen": "2026-12-18T00:40:02.851281+00:00"
   }
 }
