@@ -80702,5 +80702,29 @@
   "qpeepee": {
     "mint": "CgUNBbcnetWMj3HLyG8VkU6aetQDick8Fe8ki2vkpump",
     "first_seen": "2026-12-18T00:40:02.851281+00:00"
+  },
+  "nobn": {
+    "mint": "55QsNWWTb9tnj9ngSDczXf3R34TVZFGPbaX29zk96oj1",
+    "first_seen": "2026-12-18T00:49:54.295766+00:00"
+  },
+  "absolute": {
+    "mint": "7kY5JoYoJpq93DWo93421btozxn6TLJQYsr9rUXGcs7i",
+    "first_seen": "2026-12-18T00:49:55.217436+00:00"
+  },
+  "waddl": {
+    "mint": "HFuVskicjScCL1FWNSrMCD9AnJj34osjKnxfwq2ao6wg",
+    "first_seen": "2026-12-18T00:49:55.714266+00:00"
+  },
+  "millionair": {
+    "mint": "CjdtNMmPTzmBN6tJkrzVkwTERVeB7hJP2bJdekmwpump",
+    "first_seen": "2026-12-18T00:49:56.222846+00:00"
+  },
+  "open68": {
+    "mint": "G89dNrCRaXmePUrPg526VigGk6A27XxRjyjnxGxhkbhC",
+    "first_seen": "2026-12-18T00:49:56.718189+00:00"
+  },
+  "edgepad": {
+    "mint": "5AUdAE4PiHRPXxFD4nJZQQLBjGnLsjvPh8JgUNa3pump",
+    "first_seen": "2026-12-18T00:50:02.163934+00:00"
   }
 }
