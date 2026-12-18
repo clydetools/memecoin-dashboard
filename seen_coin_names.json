@@ -82230,5 +82230,33 @@
   "godot": {
     "mint": "ATPTJYt1r1svhLbuwwg7Zzbjg3N8uP2gKdPspRdLDXFM",
     "first_seen": "2026-12-18T12:00:03.491719+00:00"
+  },
+  "sonar": {
+    "mint": "trMt8bUqMZKzAMKeyg2tsFLCh67kwepepfRvSiDyQ9T",
+    "first_seen": "2026-12-18T12:09:56.000268+00:00"
+  },
+  "hvlo": {
+    "mint": "6sbF7SBArrW8maExFMxmDo2FGrG2k6tT87sVJNbkyQSZ",
+    "first_seen": "2026-12-18T12:09:57.343192+00:00"
+  },
+  "gruna": {
+    "mint": "AX49ohWMgn3gBTMkFc4JZcQEiQYACDUnkv2bCBAoX5JV",
+    "first_seen": "2026-12-18T12:09:57.685492+00:00"
+  },
+  "mak": {
+    "mint": "77SHiFkDQuNhafi6vXKjLqr2gP6LRkMnfDhpxCa7zCPV",
+    "first_seen": "2026-12-18T12:10:02.242449+00:00"
+  },
+  "braincraft": {
+    "mint": "5AJFM8CnqFjbBVht8q5Qd9U277N4PHKK8ViZUekveHXy",
+    "first_seen": "2026-12-18T12:10:02.301686+00:00"
+  },
+  "edgekit": {
+    "mint": "3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump",
+    "first_seen": "2026-12-18T12:10:04.568770+00:00"
+  },
+  "dogimus": {
+    "mint": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+    "first_seen": "2026-12-18T12:10:04.906611+00:00"
   }
 }
