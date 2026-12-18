@@ -82786,5 +82786,29 @@
   "pampuh": {
     "mint": "3hLyDeLUPwyxibKu4ioVDqtABwk5gQcXd2HeSqEJLMuq",
     "first_seen": "2026-12-18T16:20:07.440315+00:00"
+  },
+  "compas24": {
+    "mint": "HnExAmqQXBvjFD51QvphDxJs1Ebfwnd3Povc3z49u7Sj",
+    "first_seen": "2026-12-18T16:29:59.139565+00:00"
+  },
+  "tinycapy": {
+    "mint": "6PLvUDmAQMGMiWe7qfopnmdHP4sksm2wV1gfr8di8wZQ",
+    "first_seen": "2026-12-18T16:30:00.472500+00:00"
+  },
+  "ightgmbl": {
+    "mint": "3gzDTFigbHtACHhfuRibLtMwdqGqwjGRkga3dMQDTGC8",
+    "first_seen": "2026-12-18T16:30:00.944254+00:00"
+  },
+  "tcm": {
+    "mint": "9LPQ1NPuTWjEdwtJHX67MW1qf193JgyYRTQzyaXnRuGc",
+    "first_seen": "2026-12-18T16:30:01.380741+00:00"
+  },
+  "sinai": {
+    "mint": "HF7pxkRWVpm8o28xtNGk7JpzXkqkY2F5Cw589QuYjzNZ",
+    "first_seen": "2026-12-18T16:30:05.965325+00:00"
+  },
+  "clade": {
+    "mint": "46voPDnmEytboeirboMVAisVemeNy2NL5GWguy7jfAFT",
+    "first_seen": "2026-12-18T16:30:07.563517+00:00"
   }
 }
