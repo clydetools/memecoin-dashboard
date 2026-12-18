@@ -81318,5 +81318,33 @@
   "coinmas": {
     "mint": "HGTAU9b6kpXfRte4doBqVu5P7zXEfwEWrMV2vX2uLic6",
     "first_seen": "2026-12-18T04:30:12.861976+00:00"
+  },
+  "nozzz": {
+    "mint": "noESvCdkoJP7SkzTLhPeUA9tQ5EbM2F4isLuA3ZfZzZ",
+    "first_seen": "2026-12-18T04:39:54.143976+00:00"
+  },
+  "canvas": {
+    "mint": "66Em6nTZkcVxuwJmveTw5dK2ZrSPxHW69M6erpG2pump",
+    "first_seen": "2026-12-18T04:39:54.544198+00:00"
+  },
+  "taix": {
+    "mint": "7MsXrgXaPyQxaRHppSFxETWpKm8tx3aAmPeHdCPmmE8V",
+    "first_seen": "2026-12-18T04:39:54.946920+00:00"
+  },
+  "wilddoom": {
+    "mint": "dNk7VZikXrgofvuwYtKLpviK8q84i7dJjbAunySdB5o",
+    "first_seen": "2026-12-18T04:39:55.376145+00:00"
+  },
+  "nftville": {
+    "mint": "CCrouUzKd1XPWcDibxY2imswftMtQtvoCPun8WM5mPX5",
+    "first_seen": "2026-12-18T04:39:56.241214+00:00"
+  },
+  "jubao": {
+    "mint": "9Fk7hnD5jxu3aSoZNWxJEdnnaQgX52ACHKwvQQtUh1an",
+    "first_seen": "2026-12-18T04:40:00.816811+00:00"
+  },
+  "rebound": {
+    "mint": "C8GYaAuLkoFQP16HF1iT6hPVWX5wBgNhKqmjuzTypump",
+    "first_seen": "2026-12-18T04:40:00.928064+00:00"
   }
 }
