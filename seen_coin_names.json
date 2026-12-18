@@ -82918,5 +82918,25 @@
   "yarnoo": {
     "mint": "DYprikxdigYFtKgLcHUTQku1dxLtprRZBtwHZhUgGZUH",
     "first_seen": "2026-12-18T17:20:03.807092+00:00"
+  },
+  "hushpay": {
+    "mint": "5Td4rY3U7vux55U4hFd6neQao1PtfJagHVVgtDtmpump",
+    "first_seen": "2026-12-18T17:29:58.358451+00:00"
+  },
+  "lmaozz": {
+    "mint": "FH2tgBmBsLjA3Ufgxb3VANX994DLmGXRdk3mEkKuW2uD",
+    "first_seen": "2026-12-18T17:29:59.387461+00:00"
+  },
+  "cube": {
+    "mint": "2pFg9XzPJ2bByBeg8MR9PZeyJdgK32xm9Kp9eKqVpump",
+    "first_seen": "2026-12-18T17:30:00.389504+00:00"
+  },
+  "moong": {
+    "mint": "BZgwUDjhEYd6zbaj4eCrVZhHysmeVvUzvhcXABPcv1Wp",
+    "first_seen": "2026-12-18T17:30:00.921434+00:00"
+  },
+  "huginns": {
+    "mint": "2SJD5qCQ4m7Cexbn1ndvSdZGqdBbitovP36r3e1sTSyv",
+    "first_seen": "2026-12-18T17:30:06.735935+00:00"
   }
 }
