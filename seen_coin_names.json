@@ -80978,5 +80978,65 @@
   "thalru": {
     "mint": "4c3Km2bH3ANHXKtmB73oEovQe9p3hM2VsebC8rcQEjsd",
     "first_seen": "2026-12-18T02:36:03.977698+00:00"
+  },
+  "jimland": {
+    "mint": "HCF6jtgQXc7PnprWU5zWDCZg7JdTK4aiiFxhZF3En6Rd",
+    "first_seen": "2026-12-18T02:40:02.484095+00:00"
+  },
+  "kraa": {
+    "mint": "8WYVpRVAXjaiwxN4LG1nGxBEzEERhFka5mwzuorqVdtR",
+    "first_seen": "2026-12-18T02:40:03.007765+00:00"
+  },
+  "39": {
+    "mint": "3HBK979fcYywx4uvEX24esWt7qyecECCCtdMAvn69xAc",
+    "first_seen": "2026-12-18T02:40:04.152690+00:00"
+  },
+  "solmar": {
+    "mint": "Go85xNyVg8jAXVcA2Jv8kFwX3ExD6rQVu3mcSaAVYFtv",
+    "first_seen": "2026-12-18T02:40:06.126266+00:00"
+  },
+  "frobad": {
+    "mint": "GMxvjSpJr9ZrsbxtyKL9k2LQmL4Tjxt1EVx6aziwXhzQ",
+    "first_seen": "2026-12-18T02:40:07.068841+00:00"
+  },
+  "umbwal": {
+    "mint": "UY2fshU4qrfQbaFFUYKcExhTerFCs2Ysqpafa7NPehb",
+    "first_seen": "2026-12-18T02:40:07.614221+00:00"
+  },
+  "sp98": {
+    "mint": "G7pgHuh3R1rViQRMftcgXNuPpF4jhVvqZXykmmL7ErT1",
+    "first_seen": "2026-12-18T02:40:08.113598+00:00"
+  },
+  "gliher": {
+    "mint": "DHmJduqTrnFWQqDS6jnATERnhyCab5eoxKU6PRzNATAJ",
+    "first_seen": "2026-12-18T02:40:08.643254+00:00"
+  },
+  "rivcom": {
+    "mint": "9riHM9EAzXsvGyoTEHigpCAotToj3isYxzcd2EVYDS2i",
+    "first_seen": "2026-12-18T02:40:09.457744+00:00"
+  },
+  "umbosp": {
+    "mint": "DPJ62JAPQkERHBnCqTAqeeFFiJoarDzjM4QXoCoQYvEd",
+    "first_seen": "2026-12-18T02:40:10.180137+00:00"
+  },
+  "wilfal": {
+    "mint": "7MKJZcXBwsZLfMqUjF8BJExXjLxUTsgmcxqNgPT3tEu1",
+    "first_seen": "2026-12-18T02:40:10.707807+00:00"
+  },
+  "umbyak": {
+    "mint": "6PQ8Rj1xUTziQCyrbXNVJsXTyzL8LCgFza4wXK3pztg6",
+    "first_seen": "2026-12-18T02:40:12.656908+00:00"
+  },
+  "velneb": {
+    "mint": "5NZqKm4r14BpHbee6LPQr9s5Kc93GAhe3Gu5DHrULt45",
+    "first_seen": "2026-12-18T02:40:13.202643+00:00"
+  },
+  "colosse": {
+    "mint": "Dpopfk57VdjvDyDj1EvNfsGhXNueJ5LgzUL4Lg2EvgSH",
+    "first_seen": "2026-12-18T02:40:17.774298+00:00"
+  },
+  "chupe": {
+    "mint": "4cqfMsdYyyaSSKytF2HHaXEvBNfx4crggBRqCpNB9uGM",
+    "first_seen": "2026-12-18T02:40:17.886739+00:00"
   }
 }
