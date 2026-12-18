@@ -81662,5 +81662,17 @@
   "bni": {
     "mint": "5Xoj3rZH7hY8JHaJNY6Qvmtor8vHLoGorTvhe2dSTay9",
     "first_seen": "2026-12-18T07:00:03.304369+00:00"
+  },
+  "otteria": {
+    "mint": "D1BEKUTmbuhigA9PpLc2tkt5gLvf2xsXsjSBMtBrWpRu",
+    "first_seen": "2026-12-18T07:09:59.342914+00:00"
+  },
+  "aste64": {
+    "mint": "4f6qWgMRzAwxYdHHPQ6dhn9Eo9oVWVJgf2wob33oPc8P",
+    "first_seen": "2026-12-18T07:10:00.461188+00:00"
+  },
+  "pimzr": {
+    "mint": "13EXeD6FQ8FB4K7rKp9UsLhZjguhhYVmbHArua3AjewK",
+    "first_seen": "2026-12-18T07:10:02.605446+00:00"
   }
 }
