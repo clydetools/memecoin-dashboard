@@ -81590,5 +81590,21 @@
   "decider": {
     "mint": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
     "first_seen": "2026-12-18T06:30:00.284415+00:00"
+  },
+  "rkthfrsp": {
+    "mint": "UoH6ksLqAYXPoPWSRGuYGXzVXv3PJXVW2FjhSEdSR67",
+    "first_seen": "2026-12-18T06:39:59.192334+00:00"
+  },
+  "wsh": {
+    "mint": "HYgGMr4gZg6zKAi74Gc7wSCYggkbVvnrAQsw7osF6ebS",
+    "first_seen": "2026-12-18T06:39:59.968787+00:00"
+  },
+  "girlxiom": {
+    "mint": "5F9yd2aVJKSeApyFXiVyXsJ8Aums7c6qT3RuWmQ7ngYy",
+    "first_seen": "2026-12-18T06:40:04.149143+00:00"
+  },
+  "wino": {
+    "mint": "HxCUY4CgVVC3TrHJ7XGzEEPMgc6nCRPin62sZ5RK3yN3",
+    "first_seen": "2026-12-18T06:40:04.264473+00:00"
   }
 }
