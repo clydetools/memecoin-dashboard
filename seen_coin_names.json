@@ -80966,5 +80966,17 @@
   "orbitas": {
     "mint": "9kTD1wAKeodzhVN2VT82bG7LUrY45cyFaYtzEkY3xyUB",
     "first_seen": "2026-12-18T02:30:04.734251+00:00"
+  },
+  "rauldice": {
+    "mint": "UHBr9XkB2ioWjJTfwb3B5HgTrtnqgYYQ5pNFaiLPz28",
+    "first_seen": "2026-12-18T02:36:02.851903+00:00"
+  },
+  "curvr": {
+    "mint": "3mJtgbJiL4GxQErif59jVyDMsZd1b9U4J63bPHVHpump",
+    "first_seen": "2026-12-18T02:36:03.414132+00:00"
+  },
+  "thalru": {
+    "mint": "4c3Km2bH3ANHXKtmB73oEovQe9p3hM2VsebC8rcQEjsd",
+    "first_seen": "2026-12-18T02:36:03.977698+00:00"
   }
 }
