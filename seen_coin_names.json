@@ -82870,5 +82870,29 @@
   "baboon": {
     "mint": "B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump",
     "first_seen": "2026-12-18T16:50:12.321293+00:00"
+  },
+  "mngdck": {
+    "mint": "BcrrDMmPTdBXFwoRcFi9PhiL3XAPMQsdHQnpXPnpHsZR",
+    "first_seen": "2026-12-18T17:00:00.521621+00:00"
+  },
+  "ovuspad": {
+    "mint": "3ZddW2Qnapxcvkdr6v3UuRuScPjHcWGAaZb2tMAJpump",
+    "first_seen": "2026-12-18T17:00:01.098004+00:00"
+  },
+  "joras": {
+    "mint": "2aeob9obsjz86LFf5uYrfLR459ixuevFu3hrWUm9zBdu",
+    "first_seen": "2026-12-18T17:00:03.761051+00:00"
+  },
+  "pur01": {
+    "mint": "3AEVgeVZAHEroToCnimLYkxFVD64bd1MtraBKbcspump",
+    "first_seen": "2026-12-18T17:00:04.212893+00:00"
+  },
+  "astraweed": {
+    "mint": "HLausu4DmhRoYeEhx2jHTCxS7fQLMjSNKaT8REzJSjSc",
+    "first_seen": "2026-12-18T17:00:09.287992+00:00"
+  },
+  "r0bertmart": {
+    "mint": "DKpQuM4VNfqq95Ny4Rf7YVryaG6Jk58ek6uKjdHZYDer",
+    "first_seen": "2026-12-18T17:00:09.652001+00:00"
   }
 }
