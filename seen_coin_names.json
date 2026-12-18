@@ -83066,5 +83066,37 @@
   "pqca": {
     "mint": "vBSHCXjf3wpsq5Bmd1JtB8ynhtEvUDMXTUBsxaXtqwm",
     "first_seen": "2026-12-18T18:20:05.371616+00:00"
+  },
+  "allian": {
+    "mint": "DaruYH9hhTdh6CETUEmJnvHmC1zrs3m5mkHf65NMq8s2",
+    "first_seen": "2026-12-18T18:29:59.136578+00:00"
+  },
+  "arborn": {
+    "mint": "EG5vt3mJkGkZZofkn3gVaHf3kzYzPav4rHC9tGLypump",
+    "first_seen": "2026-12-18T18:29:59.592686+00:00"
+  },
+  "patr": {
+    "mint": "CFYZuMVy4viVf1wYaoajvqX6M2QEVPbyycCG449Cpump",
+    "first_seen": "2026-12-18T18:30:00.039767+00:00"
+  },
+  "dormant": {
+    "mint": "4oswcS45fBbwF4Mezf9Qvw7oo4NkmYWWdiVyU8cMpump",
+    "first_seen": "2026-12-18T18:30:00.526532+00:00"
+  },
+  "q12": {
+    "mint": "5BiTQHMdSK6BQ49hRPvwXtvBKtNFopwLQY7FzhzqpBjE",
+    "first_seen": "2026-12-18T18:30:01.402272+00:00"
+  },
+  "songgl": {
+    "mint": "6cmD2Kf3TH6cr2DUUDsi8TpwQrBKjCaGZtTdXLq12ctV",
+    "first_seen": "2026-12-18T18:30:02.276747+00:00"
+  },
+  "inkpinch": {
+    "mint": "4QNtbgmnLUxM4JxhCVxxhFCYz37NmLasZ1XLVbsGpump",
+    "first_seen": "2026-12-18T18:30:02.698277+00:00"
+  },
+  "omltvn": {
+    "mint": "B67BXNmUN4uhsER6dWfi152NvPPHejcYgrduxej5qAux",
+    "first_seen": "2026-12-18T18:30:03.152167+00:00"
   }
 }
