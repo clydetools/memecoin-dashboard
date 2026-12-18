@@ -83782,5 +83782,25 @@
   "prot17": {
     "mint": "4WcEB9Gs2PjibkERsFpFLrLXuW1d2mWxDqpUb81Gf91c",
     "first_seen": "2026-12-18T23:21:49.346262+00:00"
+  },
+  "hashbug": {
+    "mint": "2a1rkkPHMsof5YncATqN67hVApT5ktFNA6tTjd7hNn5v",
+    "first_seen": "2026-12-18T23:29:57.656147+00:00"
+  },
+  "hyperrac": {
+    "mint": "EDsaU62H2JqKdVNJMce9BcYJyJSf6YMvYha8wnyXFUBP",
+    "first_seen": "2026-12-18T23:29:58.054056+00:00"
+  },
+  "sworda": {
+    "mint": "54osPLEysUD3zqEjzFsKzjtDZC3ayMYj3c4zmJd4pump",
+    "first_seen": "2026-12-18T23:29:58.837513+00:00"
+  },
+  "drnkr": {
+    "mint": "4eppsoU2pGMKC9zDMqvNabRTyM2wEjZYoAHqhg4ksxfJ",
+    "first_seen": "2026-12-18T23:29:59.905730+00:00"
+  },
+  "kingelon": {
+    "mint": "JAAnBCq6Pjz4RgWaKv2G6DBKHN1Gnjaifv1mpQPLpump",
+    "first_seen": "2026-12-18T23:30:04.552453+00:00"
   }
 }
