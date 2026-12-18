@@ -81706,5 +81706,25 @@
   "anomaly01": {
     "mint": "7ytTTttP1iuLeyvTdvrGdg4f8JiQWyFVUMZyufz2pump",
     "first_seen": "2026-12-18T07:30:12.391175+00:00"
+  },
+  "fenblebro": {
+    "mint": "49Q78N9QYqNq33m2bYJ4aBTNMPJjQag6LT4xyFvm2bvT",
+    "first_seen": "2026-12-18T07:39:58.210300+00:00"
+  },
+  "mooners": {
+    "mint": "HURoWtAsrwY9qKM6HtbaBCrNWxrtyS8jhvF4yTUseQ43",
+    "first_seen": "2026-12-18T07:39:59.349401+00:00"
+  },
+  "honeya": {
+    "mint": "3u5Ktxk4511HJ4166QEqduUN5ebUEDVXvyS5G6QApump",
+    "first_seen": "2026-12-18T07:40:01.956347+00:00"
+  },
+  "ratendo": {
+    "mint": "4mEZ4UqpztnhrXTmen6Am1b8iRhrdkbDDHA55nGNpump",
+    "first_seen": "2026-12-18T07:40:02.444223+00:00"
+  },
+  "ef52": {
+    "mint": "EuYQUpwrLXiDKY5UMSs9eUESyp6vvjHsVKb6n4Qnaa8c",
+    "first_seen": "2026-12-18T07:40:03.377548+00:00"
   }
 }
