@@ -81150,5 +81150,29 @@
   "love": {
     "mint": "Asmgrjk2rsfzxirpsZozXxaY3kK9xVkXHYa7SyX2VTVn",
     "first_seen": "2026-12-18T03:30:07.337642+00:00"
+  },
+  "superuni": {
+    "mint": "GKbHC7JhHunnn7ovcuJWZuHA8As9ZJ7xVRycnu2QxvWQ",
+    "first_seen": "2026-12-18T03:40:03.124397+00:00"
+  },
+  "wkndct": {
+    "mint": "FdgXfNcFAcUZjrWobqJrg7n6xas9aYWRzs3tTCErJM6r",
+    "first_seen": "2026-12-18T03:40:03.546429+00:00"
+  },
+  "paxo": {
+    "mint": "5SoFtNzFb6jQTYMyf65xpB1YeKaHYmoGKSBRGA1RDiEN",
+    "first_seen": "2026-12-18T03:40:03.948093+00:00"
+  },
+  "eats": {
+    "mint": "EATSsiQQ3Q5dvGZscPAwHBNAfpdCtoqmtoZLwyuShvhg",
+    "first_seen": "2026-12-18T03:40:04.663724+00:00"
+  },
+  "catjack": {
+    "mint": "B9Hn1FLcymCF6HYkw9BHDfddLFSc38GcFK6BXHMcLU2U",
+    "first_seen": "2026-12-18T03:40:09.082491+00:00"
+  },
+  "lovebench": {
+    "mint": "GZAYjA24z1cEHB3BBtASqSeGWTevSNDvBbKeK9skm4Z1",
+    "first_seen": "2026-12-18T03:40:10.399398+00:00"
   }
 }
