@@ -81130,5 +81130,25 @@
   "fruitbasket": {
     "mint": "AY3mwfbd1YtAhPDEPePErH1acm9QXiMbx6J3SS2Vpump",
     "first_seen": "2026-12-18T03:20:03.591866+00:00"
+  },
+  "gave": {
+    "mint": "CiDdVmVmHJMGYGMZnU3RdGRocNior1kk1JMbK8TrTwSn",
+    "first_seen": "2026-12-18T03:30:01.580065+00:00"
+  },
+  "bsmile": {
+    "mint": "FGHKX3oP44m1EcNS7YkiDxLuqYXattrneYeFEfAmJAwF",
+    "first_seen": "2026-12-18T03:30:02.013620+00:00"
+  },
+  "arunika": {
+    "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+    "first_seen": "2026-12-18T03:30:06.647701+00:00"
+  },
+  "floppa": {
+    "mint": "BMpP84S1VbUFpcABBVWmvxuHHW7AWRz6kfEB193odn6o",
+    "first_seen": "2026-12-18T03:30:06.773464+00:00"
+  },
+  "love": {
+    "mint": "Asmgrjk2rsfzxirpsZozXxaY3kK9xVkXHYa7SyX2VTVn",
+    "first_seen": "2026-12-18T03:30:07.337642+00:00"
   }
 }
