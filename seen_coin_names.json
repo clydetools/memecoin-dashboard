@@ -82118,5 +82118,13 @@
   "robot": {
     "mint": "GHWLHQPV3fgUzHBtGRNH43hoFby1YZSWoct8XvEpmfun",
     "first_seen": "2026-12-18T10:40:09.567490+00:00"
+  },
+  "fosil88": {
+    "mint": "Fx75SnHdHwdgaieArFZdCvUJENUxhG8XjHP4JTcnpump",
+    "first_seen": "2026-12-18T10:50:00.169716+00:00"
+  },
+  "p27": {
+    "mint": "FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump",
+    "first_seen": "2026-12-18T10:50:06.476481+00:00"
   }
 }
