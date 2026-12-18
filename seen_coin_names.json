@@ -80822,5 +80822,21 @@
   "polsia": {
     "mint": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
     "first_seen": "2026-12-18T01:30:06.298221+00:00"
+  },
+  "lp15": {
+    "mint": "84WxiJnqMAdTynpghDdsNMnjxC852o987Eok4MSB2HHp",
+    "first_seen": "2026-12-18T01:40:00.451866+00:00"
+  },
+  "vfox": {
+    "mint": "AKFY6MpATvtJrhuRBn1tpzqeyEAiXSGfjvWxhKrzpump",
+    "first_seen": "2026-12-18T01:40:01.647343+00:00"
+  },
+  "tmzz": {
+    "mint": "FQaDy3Vfc9KHwi1ALYEDHWPxQhb5iGhRAKYXZgADNmKV",
+    "first_seen": "2026-12-18T01:40:02.774168+00:00"
+  },
+  "563": {
+    "mint": "DPWgWjEVC7VvuqpSBfqtFwzeUp2qdsoSqY8uwVrS6haM",
+    "first_seen": "2026-12-18T01:40:03.805492+00:00"
   }
 }
