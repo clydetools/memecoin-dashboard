@@ -81290,5 +81290,33 @@
   "noaf": {
     "mint": "s3ufnforBeBgWNrFAqryvXo3aEvtMTxGYVktGEgpump",
     "first_seen": "2026-12-18T04:20:13.036465+00:00"
+  },
+  "tbknch": {
+    "mint": "B81HPDCdWpNoa2e2MBgJdfbiBns19P3qwQXKqx8Qh1Fa",
+    "first_seen": "2026-12-18T04:29:59.475689+00:00"
+  },
+  "fungo": {
+    "mint": "E5Cb9KRM6xuiUPwLyDRCVJVEAg9SN9o5Hwuhud5npump",
+    "first_seen": "2026-12-18T04:30:01.740979+00:00"
+  },
+  "doga": {
+    "mint": "EYdrJZDUiU4vxmVHSnhgaqMzPJjP8gkxHSz18kZ6rFMt",
+    "first_seen": "2026-12-18T04:30:05.696320+00:00"
+  },
+  "cto87": {
+    "mint": "8KorbaBbzkEBtgLtZggGaNPHXY3k54FvQgT67YkHAGhQ",
+    "first_seen": "2026-12-18T04:30:06.766695+00:00"
+  },
+  "alonpad": {
+    "mint": "3Fr8K1bNAjw43fbebJght6jRB1SAfC5n7GMyqyX4pump",
+    "first_seen": "2026-12-18T04:30:07.821320+00:00"
+  },
+  "pptt": {
+    "mint": "CTRbw2rzrqgiziXfBuAynyB2LEZWrmXRbabeLwzgx3aP",
+    "first_seen": "2026-12-18T04:30:08.388561+00:00"
+  },
+  "coinmas": {
+    "mint": "HGTAU9b6kpXfRte4doBqVu5P7zXEfwEWrMV2vX2uLic6",
+    "first_seen": "2026-12-18T04:30:12.861976+00:00"
   }
 }
