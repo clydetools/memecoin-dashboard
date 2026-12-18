@@ -83490,5 +83490,29 @@
   "ctnt": {
     "mint": "DzQxWHeaTy4Z7d5fzhCHHL11nCptrt5biCK3MfcnTgwy",
     "first_seen": "2026-12-18T21:10:06.847084+00:00"
+  },
+  "peppapig": {
+    "mint": "7L5Qgb3ZXx67S2XQoNJUpgetvpGej3E4Tbqn88Tpump",
+    "first_seen": "2026-12-18T21:19:56.872883+00:00"
+  },
+  "platter": {
+    "mint": "HCFEzzSqtKn9mfeyeTtfDFNJx16tVzH2RE1hADeppump",
+    "first_seen": "2026-12-18T21:19:57.865207+00:00"
+  },
+  "body": {
+    "mint": "4zCVKuTBhThWTXXUPx91WkYwA4giKqY3V7tbRrmmsXT3",
+    "first_seen": "2026-12-18T21:19:58.357983+00:00"
+  },
+  "thalpo": {
+    "mint": "ATxKGmAy59V3v8CepcuAG6qRfUi5Wgshf2FwnkHr1kdY",
+    "first_seen": "2026-12-18T21:19:59.805156+00:00"
+  },
+  "nohand": {
+    "mint": "ETgjN9RAJEDp9PSwtgR2jc1xDxxJMAub6HBe8Cm1sfwz",
+    "first_seen": "2026-12-18T21:20:00.322842+00:00"
+  },
+  "giniland": {
+    "mint": "412BNp6Csys9EsTwrhRc61e3xX5trpfu5Ej35AWHTYJp",
+    "first_seen": "2026-12-18T21:20:01.248096+00:00"
   }
 }
