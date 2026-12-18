@@ -81234,5 +81234,29 @@
   "klein11": {
     "mint": "HYHDWPf7tydNRBsEzS1uf9Ws559zFopoFmJiHUzSpump",
     "first_seen": "2026-12-18T04:00:04.188212+00:00"
+  },
+  "pixelraz": {
+    "mint": "7Vj4keDJetXN39N7JqEz2RS1MA3EvLXQe7xuuQyWm8Fq",
+    "first_seen": "2026-12-18T04:10:05.259342+00:00"
+  },
+  "born": {
+    "mint": "6gDaimcutLpq832VbcKWSQPnBdkkAb84xpUYzocopump",
+    "first_seen": "2026-12-18T04:10:06.510494+00:00"
+  },
+  "degen81": {
+    "mint": "6gdANxRXSgGD7TnVEkYfGiDpdrZG31R2hRa8CHP2PS2B",
+    "first_seen": "2026-12-18T04:10:06.921041+00:00"
+  },
+  "fxyp": {
+    "mint": "3NNzi9JSxm8AG68KzaeBJvZWcb9XTBi5qnXzCx828BVs",
+    "first_seen": "2026-12-18T04:10:07.327933+00:00"
+  },
+  "sandhill": {
+    "mint": "9AhEcFWZgEXb2GQdKz8H9TBiUa2hRukoW52yqXriB8V8",
+    "first_seen": "2026-12-18T04:10:08.018160+00:00"
+  },
+  "raydeon": {
+    "mint": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+    "first_seen": "2026-12-18T04:10:13.122027+00:00"
   }
 }
