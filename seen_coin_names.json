@@ -82682,5 +82682,29 @@
   "bobcoin": {
     "mint": "Fo8REL6BZkY3v4PVAT5poRaENzPWwCrbkF7GgJgRiE73",
     "first_seen": "2026-12-18T15:30:03.841238+00:00"
+  },
+  "lbl": {
+    "mint": "H5pEmFtgkoWKAwAiWcrC6dfc7nTTdptAyYg8zF8hnWB9",
+    "first_seen": "2026-12-18T15:40:00.454394+00:00"
+  },
+  "eurocoin": {
+    "mint": "G2rASdaXnd8Ux8HsYE3TVM4Z21XQBCpfcbQq3E63pump",
+    "first_seen": "2026-12-18T15:40:01.326066+00:00"
+  },
+  "chf": {
+    "mint": "CJ5miBdBhSfr4mMGSrYaqxe44EVL2PJ6G23TLrZ6zDgx",
+    "first_seen": "2026-12-18T15:40:01.790731+00:00"
+  },
+  "goldendu": {
+    "mint": "67obK1Pzeosr1zgFSj6JyYvP9thwtjEggeFtGEqtU1Ln",
+    "first_seen": "2026-12-18T15:40:02.195825+00:00"
+  },
+  "yike": {
+    "mint": "5j9gfnxqVWxxf1xLSobtTmyLRqifhSz7TmJQPKRfuMBP",
+    "first_seen": "2026-12-18T15:40:02.637027+00:00"
+  },
+  "multipool": {
+    "mint": "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3",
+    "first_seen": "2026-12-18T15:40:06.872365+00:00"
   }
 }
