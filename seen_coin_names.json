@@ -83206,5 +83206,29 @@
   "roundup": {
     "mint": "4uH72KKW6LnByfQrYVM5zygdG3xgGkDLx9vBCp9WYkiL",
     "first_seen": "2026-12-18T19:20:09.764470+00:00"
+  },
+  "mad60": {
+    "mint": "9tepqSnEFrxrpQQQZGN4tArpmMZSKihTfbT8UDsCQZNp",
+    "first_seen": "2026-12-18T19:29:59.540147+00:00"
+  },
+  "kftw": {
+    "mint": "CV4EHBpmhUpi8vEmggWjMex2yqg5qxkmVRHLjHDDpump",
+    "first_seen": "2026-12-18T19:30:01.079554+00:00"
+  },
+  "nomodem": {
+    "mint": "pJYozQKBLLRPMmwG1K3fXasGfSxNsfDH8YZaiZNpump",
+    "first_seen": "2026-12-18T19:30:01.610129+00:00"
+  },
+  "pumppp": {
+    "mint": "24t4J9cQT5SokYCB2ob1oLN4hzm2WAkK7rPSb1S2pump",
+    "first_seen": "2026-12-18T19:30:02.138011+00:00"
+  },
+  "vibez": {
+    "mint": "9rq6tmkD9g6GL2VFYaj5Dnts28ZaU4Tem3Uf6EvUpump",
+    "first_seen": "2026-12-18T19:30:04.113276+00:00"
+  },
+  "catusms": {
+    "mint": "GUWtzSy8K8cVSCUFWVacbyWuekkdzv8gc5WSFPuZF84P",
+    "first_seen": "2026-12-18T19:30:05.025308+00:00"
   }
 }
