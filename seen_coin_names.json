@@ -82294,5 +82294,9 @@
   "archie": {
     "mint": "2avnJQUgVkj7shD3VNHgvtvjVWgmTFw8H1i4YBw7jTPg",
     "first_seen": "2026-12-18T12:30:06.574173+00:00"
+  },
+  "talkdog": {
+    "mint": "42R4soMKrnhgCV68gQq432oiG8R2voMT8rcyVz5Epump",
+    "first_seen": "2026-12-18T12:40:13.708135+00:00"
   }
 }
