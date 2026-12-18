@@ -83022,5 +83022,25 @@
   "spoutfi": {
     "mint": "AiHsEJY7qJTwzotTRn3n7HTzvkyxdK6Rqef4tHri7VKb",
     "first_seen": "2026-12-18T18:00:04.300814+00:00"
+  },
+  "beaconix": {
+    "mint": "Hd6CkMSP9KfAWUyb7tiF4dPo7qBGuS1fPmwWsV4jKb7",
+    "first_seen": "2026-12-18T18:10:03.611714+00:00"
+  },
+  "zmbl": {
+    "mint": "5fz6mrZuDo7orU41Mgy8ecnWaKj7hD4B7M3ZYsCYxuNz",
+    "first_seen": "2026-12-18T18:10:04.403257+00:00"
+  },
+  "cfl": {
+    "mint": "8h1cazbgRcfcAb7SeZF8FEbFBPF35Fd2TxEm4HrB3viL",
+    "first_seen": "2026-12-18T18:10:04.875611+00:00"
+  },
+  "pqca2": {
+    "mint": "ELgabrjWEReMXp6zEg2hcRc3XAL5ktCJT8b65LYqpump",
+    "first_seen": "2026-12-18T18:10:05.297752+00:00"
+  },
+  "quorix": {
+    "mint": "QUoEriC27rNWBmhsRBxsy5aY8pNNJr4B5rFhuULScqV",
+    "first_seen": "2026-12-18T18:10:06.048136+00:00"
   }
 }
