@@ -82126,5 +82126,13 @@
   "p27": {
     "mint": "FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump",
     "first_seen": "2026-12-18T10:50:06.476481+00:00"
+  },
+  "gigabartjr": {
+    "mint": "7wgQJuhoNV8UBphpXwPuP4ikwqeXtuXSdYE9yhXuuXG2",
+    "first_seen": "2026-12-18T10:59:57.712123+00:00"
+  },
+  "com49": {
+    "mint": "Em3bjiHCUS6KPTWsmjnHSG66zKc34Y3Q4p3Vtj6bdWsb",
+    "first_seen": "2026-12-18T10:59:58.251893+00:00"
   }
 }
