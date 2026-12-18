@@ -80626,5 +80626,33 @@
   "mgt": {
     "mint": "AdJWLHt3v8p5SVoFZjr297RGBhw5NsaC9tEn3yYDCgCH",
     "first_seen": "2026-12-18T00:10:11.643281+00:00"
+  },
+  "prt": {
+    "mint": "Dxk3X1Tnr19FKw76y4kryYLtTHzc5PojQQaNYycdrhtD",
+    "first_seen": "2026-12-18T00:20:00.398323+00:00"
+  },
+  "dmt": {
+    "mint": "GSSoWPSJw3RS7ueKjQuhy1poAzMaDwGjgsWnwARfH8Qe",
+    "first_seen": "2026-12-18T00:20:00.979741+00:00"
+  },
+  "supervilla": {
+    "mint": "CnYMiC8cLUh3w6xho6rynEdKipexL29YMp6qi7yMpump",
+    "first_seen": "2026-12-18T00:20:02.115726+00:00"
+  },
+  "st75": {
+    "mint": "3LJBWtMc2t7i6dHaAyZst3V4ZmeUBhKHMSXSfy1tRCW9",
+    "first_seen": "2026-12-18T00:20:03.279070+00:00"
+  },
+  "sunnyhed": {
+    "mint": "4ZC13noVnTCTwq9ZtTDMcesnofMCJgDzSMLt1N2LjtLY",
+    "first_seen": "2026-12-18T00:20:03.851740+00:00"
+  },
+  "floanable": {
+    "mint": "28HWkZuFBxbVMFHJdd371pFrSGYuuRJXZ5SLrowYoj6V",
+    "first_seen": "2026-12-18T00:20:04.495950+00:00"
+  },
+  "pnwhltrn": {
+    "mint": "3CNSpznhTULAWYX85XMRStYXSfDtTTkkixFT9GMJcikK",
+    "first_seen": "2026-12-18T00:20:06.041109+00:00"
   }
 }
