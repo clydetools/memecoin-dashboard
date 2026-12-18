@@ -81782,5 +81782,41 @@
   "elfers": {
     "mint": "GZG4F5pcMne54pSV11Dy8q2ZWBEp3qjsjeT4DuajhQ5Y",
     "first_seen": "2026-12-18T08:20:08.234606+00:00"
+  },
+  "sunnytur": {
+    "mint": "8uGU1moazBjjZzHmAmBASNhJ46GT1vNwor2KXKZ8vKYE",
+    "first_seen": "2026-12-18T08:29:59.218277+00:00"
+  },
+  "avc": {
+    "mint": "6kuzb6sjtQH1ykWq9bzUUjW7uMLrySSwAmgKh4YDYDNX",
+    "first_seen": "2026-12-18T08:30:00.252039+00:00"
+  },
+  "nuiarima": {
+    "mint": "JC1kdxCK8JQSG4SRxoxaoi1jcRHqg4doAo9xEyswpump",
+    "first_seen": "2026-12-18T08:30:01.303058+00:00"
+  },
+  "okayeg": {
+    "mint": "9Fs6M6MiFTdX3fCv3USy5fq1qpZJeDSGCm8pvw1tjTMn",
+    "first_seen": "2026-12-18T08:30:01.846292+00:00"
+  },
+  "dobo": {
+    "mint": "EWsY8B2A6TqXFQm2SXEAemBuJsLxD51TNTGWB46P5Zq4",
+    "first_seen": "2026-12-18T08:30:02.866862+00:00"
+  },
+  "planet34": {
+    "mint": "4EVBtszuCy2auQA4BgwMWtb5yThSKSPR8yzi8LdRjjV1",
+    "first_seen": "2026-12-18T08:30:03.407569+00:00"
+  },
+  "cptkns": {
+    "mint": "6Fp13XqyaqPpcArBaZ9S5uUs6GfHjWvzdgfotgewVsKF",
+    "first_seen": "2026-12-18T08:30:03.941680+00:00"
+  },
+  "bananas31": {
+    "mint": "8kVntjwjioT38tNWAfvLgcvP7zmx4s3YWzCXM9RHSNNz",
+    "first_seen": "2026-12-18T08:30:04.479770+00:00"
+  },
+  "redirect": {
+    "mint": "Be8xMgC24pBBhAocA7x2qaF3GStYouQfF7U4nrT11bF",
+    "first_seen": "2026-12-18T08:30:20.938512+00:00"
   }
 }
