@@ -81174,5 +81174,33 @@
   "lovebench": {
     "mint": "GZAYjA24z1cEHB3BBtASqSeGWTevSNDvBbKeK9skm4Z1",
     "first_seen": "2026-12-18T03:40:10.399398+00:00"
+  },
+  "eqtest": {
+    "mint": "26fe3fNx7m8Zy2uZypykYzK6SDQKBzDAtj7WrNigxx1V",
+    "first_seen": "2026-12-18T03:49:53.869254+00:00"
+  },
+  "boulevarde": {
+    "mint": "EQcT69Je5SHeV1U7qtLjuTkCypGD22TXMd5TDY9rbu8j",
+    "first_seen": "2026-12-18T03:49:56.704711+00:00"
+  },
+  "gnr": {
+    "mint": "GYyzNz5skh35T3BbJ1VZgRMuDSkQj1sZMkwPcc38Fdmy",
+    "first_seen": "2026-12-18T03:49:58.200538+00:00"
+  },
+  "cosmicra": {
+    "mint": "CKoHCx64h4vo5uCBJWYA7hmE5qk216wyWu5zpZUpezkr",
+    "first_seen": "2026-12-18T03:49:58.721026+00:00"
+  },
+  "quindecillinu": {
+    "mint": "7syMVu8oLSoy117BoTSMXVuPp9so8AABLTBx1uybFmB7",
+    "first_seen": "2026-12-18T03:49:59.266587+00:00"
+  },
+  "mibi": {
+    "mint": "HYaSDcNKG5b9YUvaQrFneRexQ9ZVRd6piyxhKGp8xHMA",
+    "first_seen": "2026-12-18T03:50:00.292065+00:00"
+  },
+  "singulaty": {
+    "mint": "84iiu6gVmb8iwU87wR55B41R5CvARQ52TLTUYWYdir3x",
+    "first_seen": "2026-12-18T03:50:04.896385+00:00"
   }
 }
