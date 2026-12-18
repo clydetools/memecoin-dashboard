@@ -81046,5 +81046,41 @@
   "sootsv": {
     "mint": "9wvD6KcSQKCvZtqHbhv3vMuy8t2uu65NDNfxQBYqXnRk",
     "first_seen": "2026-12-18T02:50:01.840709+00:00"
+  },
+  "arcnbd": {
+    "mint": "6DmFsKVP9bfJPbCgoRymWo9bKMBFFUgoiXP2JMasMUJJ",
+    "first_seen": "2026-12-18T02:59:54.679991+00:00"
+  },
+  "juno": {
+    "mint": "45US2MGrfdUQW39EMiRRyeNBw1dqtqBWPUm54JEGpump",
+    "first_seen": "2026-12-18T02:59:55.772589+00:00"
+  },
+  "satinurug": {
+    "mint": "6AGAAtPeLgD23iBijddH2uchwBmYV5F1Psc27KKABSy2",
+    "first_seen": "2026-12-18T03:00:00.780301+00:00"
+  },
+  "offboarding": {
+    "mint": "GF1C9uQf3ygYpQxNSnESrKcTinvUyKAa9fQpnMaDpump",
+    "first_seen": "2026-12-18T03:00:01.711180+00:00"
+  },
+  "rektxmas": {
+    "mint": "42EhCLNZCFBfRTsekDex1WfScK1jYuVgYqdE7c1wKYd9",
+    "first_seen": "2026-12-18T03:00:02.658499+00:00"
+  },
+  "thld": {
+    "mint": "GGAPJwA17sN7DP7GqmzymbTxyWEdmV18zh74ydQCTEYG",
+    "first_seen": "2026-12-18T03:00:03.195561+00:00"
+  },
+  "meme82": {
+    "mint": "orRUXGRZmyzyhnALxjNX3bFVUwFxVMPkaYD2PwayQPT",
+    "first_seen": "2026-12-18T03:00:03.681423+00:00"
+  },
+  "jepad": {
+    "mint": "4K5jZev7Vg2mUBcsxxTAoPZ4BBXQK2zSaKPR3Cs8E61U",
+    "first_seen": "2026-12-18T03:00:08.295268+00:00"
+  },
+  "runedesk": {
+    "mint": "2mUJcw575bxAwEG1yzckrhTHxq6KCroxaZJAh3xzeaMU",
+    "first_seen": "2026-12-18T03:00:08.920434+00:00"
   }
 }
