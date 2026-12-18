@@ -83802,5 +83802,17 @@
   "kingelon": {
     "mint": "JAAnBCq6Pjz4RgWaKv2G6DBKHN1Gnjaifv1mpQPLpump",
     "first_seen": "2026-12-18T23:30:04.552453+00:00"
+  },
+  "rollinsc": {
+    "mint": "9GpLmR5AEPGB2JJLvaxHQ98ngrutasYrSijenKHxpump",
+    "first_seen": "2026-12-18T23:39:57.590047+00:00"
+  },
+  "pestle": {
+    "mint": "DgUQeHjpYeySGy4izGWa5LBENKzc8jEDETYGMoJGpump",
+    "first_seen": "2026-12-18T23:39:58.077598+00:00"
+  },
+  "polly": {
+    "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+    "first_seen": "2026-12-18T23:40:02.951711+00:00"
   }
 }
