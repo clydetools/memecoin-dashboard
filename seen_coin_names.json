@@ -83466,5 +83466,29 @@
   "iswarm": {
     "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
     "first_seen": "2026-12-18T21:00:04.295704+00:00"
+  },
+  "agora": {
+    "mint": "4jdmQ3pyW4SXwFc8nvktpWHphsSYfzpvVu19nWPLpump",
+    "first_seen": "2026-12-18T21:09:57.924833+00:00"
+  },
+  "bea23": {
+    "mint": "GEbjG49WtABLbsdcy2YERvoR7wuqZrkktHHvrdEQcape",
+    "first_seen": "2026-12-18T21:09:58.718540+00:00"
+  },
+  "frostytu": {
+    "mint": "8PW1nBdN3rQsACy9j43tbU8nadCuVxjHukGajid9yNpo",
+    "first_seen": "2026-12-18T21:10:00.655917+00:00"
+  },
+  "dario": {
+    "mint": "APt5zpF81jjoRukj3y8W72Cm5PSg9GUysedcZjHrpump",
+    "first_seen": "2026-12-18T21:10:01.043419+00:00"
+  },
+  "ruoksbtc": {
+    "mint": "822hb2thQtwFMbx4QyjEgJwPZKYTz4EykWfPjtfUpump",
+    "first_seen": "2026-12-18T21:10:05.683610+00:00"
+  },
+  "ctnt": {
+    "mint": "DzQxWHeaTy4Z7d5fzhCHHL11nCptrt5biCK3MfcnTgwy",
+    "first_seen": "2026-12-18T21:10:06.847084+00:00"
   }
 }
