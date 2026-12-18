@@ -81606,5 +81606,29 @@
   "wino": {
     "mint": "HxCUY4CgVVC3TrHJ7XGzEEPMgc6nCRPin62sZ5RK3yN3",
     "first_seen": "2026-12-18T06:40:04.264473+00:00"
+  },
+  "grokbots": {
+    "mint": "GfykXSseMS85EScwoNo6cf9eYDGQiyibxveLjNXRpump",
+    "first_seen": "2026-12-18T06:49:52.749327+00:00"
+  },
+  "break": {
+    "mint": "5kkVQUrWstoEC7Hp922duKY1JUGwCFMMukXWwUahoaaY",
+    "first_seen": "2026-12-18T06:49:53.213533+00:00"
+  },
+  "petry": {
+    "mint": "Cia7ZGuF9aaS4QbRdvpp2d1mAhrBN7JTFZTPJGq68pgK",
+    "first_seen": "2026-12-18T06:49:54.504980+00:00"
+  },
+  "fntr": {
+    "mint": "6SsD7uedHHbD7vqWTy6muegZf3hDpCE8gNTSFKhopump",
+    "first_seen": "2026-12-18T06:49:54.905963+00:00"
+  },
+  "elmo": {
+    "mint": "75Xi3FmUF9cccBvhQVbtHQe9UaFe614uaitT5nPHpump",
+    "first_seen": "2026-12-18T06:49:55.658968+00:00"
+  },
+  "tessera": {
+    "mint": "7bhAfJrMF2kC41mv8FRvL1u2x12hBLzLeX2ihrkARoaX",
+    "first_seen": "2026-12-18T06:50:00.240073+00:00"
   }
 }
