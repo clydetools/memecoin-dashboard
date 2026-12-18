@@ -83426,5 +83426,45 @@
   "irs": {
     "mint": "G3v3R5qFMcbNCCnzbDpA2RezbDAH4GXwMF7xxgw64xrn",
     "first_seen": "2026-12-18T20:50:08.370630+00:00"
+  },
+  "up3": {
+    "mint": "3TdEkkx5G5F9LbJBUFARuRQ3bXDGzaufTjqx7bwEGhUP",
+    "first_seen": "2026-12-18T20:59:55.775581+00:00"
+  },
+  "granolaish": {
+    "mint": "9EArpty1iy4f2N4i5PDa8TdjAmLAHSxzjTokL95bKBxJ",
+    "first_seen": "2026-12-18T20:59:56.377212+00:00"
+  },
+  "banjo": {
+    "mint": "A8jEPd9ie8aRTfPdNx9J2pnA1AhpNuGHTkiUe6G1pump",
+    "first_seen": "2026-12-18T20:59:56.895463+00:00"
+  },
+  "frfrlamp": {
+    "mint": "DEh7q14tgqycxaV69YfxkxDiaLwtXh3rQ5nHGyRo68h8",
+    "first_seen": "2026-12-18T20:59:57.404876+00:00"
+  },
+  "moron": {
+    "mint": "9bpG7ZXFvogCHdvcJx15bmbwRy684py4QPQo8Xra2QQq",
+    "first_seen": "2026-12-18T20:59:57.904480+00:00"
+  },
+  "giraffe": {
+    "mint": "2diFXz4cbSc5ErP99jjWNb5C8bv8wis8AHEoxweUYLLE",
+    "first_seen": "2026-12-18T20:59:58.369020+00:00"
+  },
+  "pxkzr": {
+    "mint": "33u5YvHFsxtAphEo8RcYq78vis9xfuLttYpoWFM5TbVM",
+    "first_seen": "2026-12-18T20:59:59.293609+00:00"
+  },
+  "shut27": {
+    "mint": "5cfpX3hEP1cHa6f9A61RBPWmefhhuYRZR1t7ZM2N11am",
+    "first_seen": "2026-12-18T20:59:59.749249+00:00"
+  },
+  "bawk": {
+    "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+    "first_seen": "2026-12-18T21:00:04.199833+00:00"
+  },
+  "iswarm": {
+    "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+    "first_seen": "2026-12-18T21:00:04.295704+00:00"
   }
 }
