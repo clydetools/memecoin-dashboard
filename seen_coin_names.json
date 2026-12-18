@@ -81630,5 +81630,37 @@
   "tessera": {
     "mint": "7bhAfJrMF2kC41mv8FRvL1u2x12hBLzLeX2ihrkARoaX",
     "first_seen": "2026-12-18T06:50:00.240073+00:00"
+  },
+  "jiumao": {
+    "mint": "2U21uTC6FbU6GkL8uWawvCQfZNtPPgQcKCq1kGRupump",
+    "first_seen": "2026-12-18T06:59:54.344977+00:00"
+  },
+  "hrm": {
+    "mint": "G4YqqZgw4jp862hhwvE88n4QN3M2eTDRA18DFYW1pump",
+    "first_seen": "2026-12-18T06:59:54.799118+00:00"
+  },
+  "imgland": {
+    "mint": "CKSBozWm2tFPuiNMkDbKYgvnfBED7o8sBuNZqr95xRS2",
+    "first_seen": "2026-12-18T06:59:55.195615+00:00"
+  },
+  "ratella": {
+    "mint": "BtCX6Gyuq4jvkRkyjELocqhJz3ABpZ9HSkVRc5Cupump",
+    "first_seen": "2026-12-18T06:59:56.472982+00:00"
+  },
+  "frogma": {
+    "mint": "6EZrvkEmZqxWcnE5M1E6mKS6heqe3ZgSxyjeduUMcAd3",
+    "first_seen": "2026-12-18T06:59:56.868641+00:00"
+  },
+  "morudor": {
+    "mint": "7J6kbVp8uD1j9ge9YNBAF3d4WohTA75bmE2gtW5QTCbK",
+    "first_seen": "2026-12-18T06:59:57.927452+00:00"
+  },
+  "ontour": {
+    "mint": "EsmtwLrAe5baaJYZLYkEDBpzGrMA5a5PS5xej2KYpump",
+    "first_seen": "2026-12-18T06:59:59.094659+00:00"
+  },
+  "bni": {
+    "mint": "5Xoj3rZH7hY8JHaJNY6Qvmtor8vHLoGorTvhe2dSTay9",
+    "first_seen": "2026-12-18T07:00:03.304369+00:00"
   }
 }
