@@ -83098,5 +83098,33 @@
   "omltvn": {
     "mint": "B67BXNmUN4uhsER6dWfi152NvPPHejcYgrduxej5qAux",
     "first_seen": "2026-12-18T18:30:03.152167+00:00"
+  },
+  "qglow": {
+    "mint": "51Jk3Lyz6oF38GgS6VFe1EwfQLH4bQcTEE9LMb8Rpump",
+    "first_seen": "2026-12-18T18:40:18.972340+00:00"
+  },
+  "adt": {
+    "mint": "HTguigPmKm61QYX63dbcCgCdNzaCwmarkQfmAfo4EwP3",
+    "first_seen": "2026-12-18T18:40:20.095566+00:00"
+  },
+  "chemistry": {
+    "mint": "CHuLAi6ZXurY5VfioXPkHPGDh4z6j7TSuC2YkW9Z5kGP",
+    "first_seen": "2026-12-18T18:40:21.237845+00:00"
+  },
+  "mers": {
+    "mint": "9uU6Wvp5cbEziy7pHjVDVJ3m6GZmUwy3ubfwy8RH7Ux1",
+    "first_seen": "2026-12-18T18:40:26.010248+00:00"
+  },
+  "lly": {
+    "mint": "LLYuwZ33keFihgwoxXsBawy31AiRFLFSva32TYq5TvD",
+    "first_seen": "2026-12-18T18:40:26.103120+00:00"
+  },
+  "fragg": {
+    "mint": "4UJMd5ukVy7vG7ZitQLDfDzjLrYUW9X5sYedkkPUxbrw",
+    "first_seen": "2026-12-18T18:40:26.947124+00:00"
+  },
+  "blk": {
+    "mint": "BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf",
+    "first_seen": "2026-12-18T18:40:27.496526+00:00"
   }
 }
