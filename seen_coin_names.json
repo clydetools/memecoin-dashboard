@@ -81918,5 +81918,21 @@
   "clicker": {
     "mint": "BPGumYy3SPWTeYp4QWsYJtT7x4XQ8a8md7ofG7DBMe6b",
     "first_seen": "2026-12-18T09:00:27.210187+00:00"
+  },
+  "paxel": {
+    "mint": "GnavG9Pmv9yhhxVWu9tHtMvSkwt316bLtn7DJyzTnPwm",
+    "first_seen": "2026-12-18T09:10:01.383670+00:00"
+  },
+  "als": {
+    "mint": "EG49gvogEf8W1E4r4mefinqugsdydxMYSAu8eQb9b4wW",
+    "first_seen": "2026-12-18T09:10:01.931230+00:00"
+  },
+  "pvl": {
+    "mint": "56MkLR3dgraxsUdZvqek1GQCSJYReEP9ht3yJGPW71bW",
+    "first_seen": "2026-12-18T09:10:04.329949+00:00"
+  },
+  "haszz": {
+    "mint": "6uvH8p37LEPYzQn2baS9YWtVAa3ZNAuvJYgE53rNfSkN",
+    "first_seen": "2026-12-18T09:10:04.880625+00:00"
   }
 }
