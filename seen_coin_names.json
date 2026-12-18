@@ -80890,5 +80890,33 @@
   "cogent": {
     "mint": "9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump",
     "first_seen": "2026-12-18T02:00:03.741694+00:00"
+  },
+  "lmps": {
+    "mint": "FvmgmW4iS69iYLZ1NQjBgndJWMUTJk1v5AtdbJMbnYDe",
+    "first_seen": "2026-12-18T02:10:20.274378+00:00"
+  },
+  "thllbh": {
+    "mint": "EWM2AHG8gmc8zpcMjbFKzBZcWGjHwWnLQZP4ohkyiYtT",
+    "first_seen": "2026-12-18T02:10:20.940986+00:00"
+  },
+  "dotspad": {
+    "mint": "Ap62WwyrZqrux4gGrsq8FbZ96QJPCdGWVD5nMvSBpump",
+    "first_seen": "2026-12-18T02:10:21.291445+00:00"
+  },
+  "aaut": {
+    "mint": "ED5rAYkmQb92rNPRbhBkYTx9m14kHMujTWKRxBxMMANs",
+    "first_seen": "2026-12-18T02:10:21.644021+00:00"
+  },
+  "compa22": {
+    "mint": "2TE2jHnkp6ZM8TTJrv2DyPoF4C3MhYktFQdxRhEo8zoe",
+    "first_seen": "2026-12-18T02:10:22.002549+00:00"
+  },
+  "tinyhams": {
+    "mint": "GkcCxPDWX9dTqCYzooutKWZjSsKReP2r7jQHTkt4qjMi",
+    "first_seen": "2026-12-18T02:10:22.667094+00:00"
+  },
+  "shamrock": {
+    "mint": "9LvaVcFpSR5PwTmfAs38TkpdgiaotVtQxoj1xwGzpump",
+    "first_seen": "2026-12-18T02:10:23.025338+00:00"
   }
 }
