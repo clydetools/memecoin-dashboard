@@ -82662,5 +82662,25 @@
   "kaisin": {
     "mint": "63S2PhmmgHEyyz5ihQ7PFibtdzpf45CKMsGPGDa3pump",
     "first_seen": "2026-12-18T15:25:06.945330+00:00"
+  },
+  "marin": {
+    "mint": "EyzevKC16ew9QDTdL2HYa6a5FCgB8fdHaP27PVGN84Rp",
+    "first_seen": "2026-12-18T15:29:58.672963+00:00"
+  },
+  "bndchrry": {
+    "mint": "55Tha4WxYRJfwqSociThf2353xCNTGBVUSUMPmhWX25u",
+    "first_seen": "2026-12-18T15:29:59.632022+00:00"
+  },
+  "tbrzr": {
+    "mint": "52H11E6ugvzjHxDsstkeSWS6AGx6TuoxvRiozmaXhRSs",
+    "first_seen": "2026-12-18T15:30:00.153223+00:00"
+  },
+  "frog34": {
+    "mint": "Eq1277Zt7d2tZw8xgrwcguYAgPi36bKNUGGGvBjNVAUS",
+    "first_seen": "2026-12-18T15:30:01.103407+00:00"
+  },
+  "bobcoin": {
+    "mint": "Fo8REL6BZkY3v4PVAT5poRaENzPWwCrbkF7GgJgRiE73",
+    "first_seen": "2026-12-18T15:30:03.841238+00:00"
   }
 }
