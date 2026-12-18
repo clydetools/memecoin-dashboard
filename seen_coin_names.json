@@ -81374,5 +81374,13 @@
   "goodbucks": {
     "mint": "3nueRnpFYR7K7tvBfYozhYg8Ukfgccp2Vbhe8Z44VKwe",
     "first_seen": "2026-12-18T04:50:03.214863+00:00"
+  },
+  "derpi": {
+    "mint": "HcRwCgdvR5hyEo1UcgrG19o42b5M4kabEsRuNGzTktio",
+    "first_seen": "2026-12-18T05:00:00.671367+00:00"
+  },
+  "zerocoin": {
+    "mint": "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump",
+    "first_seen": "2026-12-18T05:00:05.832406+00:00"
   }
 }
