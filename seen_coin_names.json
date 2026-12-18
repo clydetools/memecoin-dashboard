@@ -82970,5 +82970,41 @@
   "ppv": {
     "mint": "CdtUDK6bkj1wKPSSz3oP89SnkPVPq7M8iuBLMBdpbEop",
     "first_seen": "2026-12-18T17:40:32.924241+00:00"
+  },
+  "richard": {
+    "mint": "3B1HyMpxzUbC2YeqFxDLUyN8SNwnhB1vAFkAspA74gRF",
+    "first_seen": "2026-12-18T17:50:13.351341+00:00"
+  },
+  "rivora": {
+    "mint": "Fc25M6t8HURbV3NuEt2r3NLNLooRUCkXrrTNAi1dpump",
+    "first_seen": "2026-12-18T17:50:13.978666+00:00"
+  },
+  "lyx": {
+    "mint": "AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump",
+    "first_seen": "2026-12-18T17:50:15.159029+00:00"
+  },
+  "pimugle": {
+    "mint": "D6to8QnWEkWjNDPamSXSJtn75kFZR8dRyff2JDGVZDFu",
+    "first_seen": "2026-12-18T17:50:18.827677+00:00"
+  },
+  "truf": {
+    "mint": "32wQsJjZWtpZsL7fvhHWUEGruXrqUZocjS63i3gTY7Mm",
+    "first_seen": "2026-12-18T17:50:20.051772+00:00"
+  },
+  "betterga": {
+    "mint": "Bs2HPLqwFFxbMJTNZDP4deq5wyXjrQNNdFjDj577CNbf",
+    "first_seen": "2026-12-18T17:50:20.651358+00:00"
+  },
+  "8472": {
+    "mint": "UsXpNX6e9VAcx346nbszCDdDv7UPr68TEm3jFzGpump",
+    "first_seen": "2026-12-18T17:50:21.823576+00:00"
+  },
+  "mayday": {
+    "mint": "DTcHbcBCpAcfFddHYNrmMeLsu1JFDiY3M7v4oymdtZKe",
+    "first_seen": "2026-12-18T17:50:28.575460+00:00"
+  },
+  "2sakuras": {
+    "mint": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+    "first_seen": "2026-12-18T17:50:28.652563+00:00"
   }
 }
