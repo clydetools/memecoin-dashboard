@@ -83814,5 +83814,41 @@
   "polly": {
     "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
     "first_seen": "2026-12-18T23:40:02.951711+00:00"
+  },
+  "unwrap": {
+    "mint": "4qddVPAMNdTi5F7fbELkhMVJcH4sioKDpik5d3Cqpump",
+    "first_seen": "2026-12-18T23:50:12.422922+00:00"
+  },
+  "bedrot": {
+    "mint": "8sXXGAeqYyR2sf8Z973wGQmgtHg2aGNmgwDFqaPDpump",
+    "first_seen": "2026-12-18T23:50:13.133817+00:00"
+  },
+  "cntt": {
+    "mint": "5Qu6moNhVzXp6es7dE7kV1Wh6k2GNeW7dcz7kEb9aNhH",
+    "first_seen": "2026-12-18T23:50:13.824086+00:00"
+  },
+  "ofsctr": {
+    "mint": "JE1m78YzavisdyWDz6cVwJiNWmi9imskEyD3aMwMLcge",
+    "first_seen": "2026-12-18T23:50:14.438743+00:00"
+  },
+  "bravetis": {
+    "mint": "FoijwhziYiiWJ4HgZWiRu3omnt9FqG2Gr9df8Czkmic5",
+    "first_seen": "2026-12-18T23:50:16.175139+00:00"
+  },
+  "jilmek": {
+    "mint": "GTbnaNGKzFiFcqp8h4fMisAzm2WCUg93nKDGJGY6pump",
+    "first_seen": "2026-12-18T23:50:17.329824+00:00"
+  },
+  "orbitq21": {
+    "mint": "5nmGXa2cA47MuZvYwkt4pUKVNw4QS2KsAAZjDwPmcicN",
+    "first_seen": "2026-12-18T23:50:17.927374+00:00"
+  },
+  "freemocap": {
+    "mint": "5yrMvcExwQuv1FaXPjb7yAq8Fr1XyF1VKZC3vrfWsgVM",
+    "first_seen": "2026-12-18T23:50:22.519951+00:00"
+  },
+  "thor": {
+    "mint": "DLq5k1fNx1VfEaA7qpbFD3MDM7sjoWxpE8mGEcQUGq5M",
+    "first_seen": "2026-12-18T23:50:23.807294+00:00"
   }
 }
