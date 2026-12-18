@@ -82938,5 +82938,37 @@
   "huginns": {
     "mint": "2SJD5qCQ4m7Cexbn1ndvSdZGqdBbitovP36r3e1sTSyv",
     "first_seen": "2026-12-18T17:30:06.735935+00:00"
+  },
+  "di50": {
+    "mint": "Bnw2H5pkLFtHM6xRqeg58sfY1FKVVHkX9JjDifM6vy9X",
+    "first_seen": "2026-12-18T17:40:21.748541+00:00"
+  },
+  "800": {
+    "mint": "CD7o2fWyjYYYhRzfNcbwMjLArajMDxBf4S6N76J4gYjs",
+    "first_seen": "2026-12-18T17:40:22.364967+00:00"
+  },
+  "universali": {
+    "mint": "6MJ1WypWC3g6DwKtm9GMAYWRBk3prCTohgkJzjG1pump",
+    "first_seen": "2026-12-18T17:40:23.101407+00:00"
+  },
+  "laptopaa": {
+    "mint": "CRtZwWkiJAszqdLBPdZ5frryz9yhtWrxrsUnCpTtoaC9",
+    "first_seen": "2026-12-18T17:40:24.260677+00:00"
+  },
+  "field": {
+    "mint": "2g9ntXDTjTywRWma2doJqdukwHKpUKPWUJ8AKcgdpump",
+    "first_seen": "2026-12-18T17:40:25.412995+00:00"
+  },
+  "shilled": {
+    "mint": "HaCjybLQdsYUAik6AUYrm7cH2whGpE7w8BD78st8HtKb",
+    "first_seen": "2026-12-18T17:40:26.577556+00:00"
+  },
+  "turb19": {
+    "mint": "CumQyCogWucuRZy4HLQVhw6zHrxdtxPCkwgY6f4CmbSn",
+    "first_seen": "2026-12-18T17:40:27.898876+00:00"
+  },
+  "ppv": {
+    "mint": "CdtUDK6bkj1wKPSSz3oP89SnkPVPq7M8iuBLMBdpbEop",
+    "first_seen": "2026-12-18T17:40:32.924241+00:00"
   }
 }
