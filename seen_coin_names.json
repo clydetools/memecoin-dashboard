@@ -81818,5 +81818,41 @@
   "redirect": {
     "mint": "Be8xMgC24pBBhAocA7x2qaF3GStYouQfF7U4nrT11bF",
     "first_seen": "2026-12-18T08:30:20.938512+00:00"
+  },
+  "neontaco": {
+    "mint": "25dEBBBDSANyiNFo8fKUd1TXmnLpSULfBVEcM5ht4gHf",
+    "first_seen": "2026-12-18T08:39:52.037074+00:00"
+  },
+  "hampter": {
+    "mint": "CAYQeRrq5w1fHvbjSW5BuCPdr15G2vKLLJXaK8AiqRQN",
+    "first_seen": "2026-12-18T08:39:52.459326+00:00"
+  },
+  "catjam": {
+    "mint": "A64kG5Gex3ZzVvY5Qt8ibiD4UdKkhWJ9jAFdKQP4SGUs",
+    "first_seen": "2026-12-18T08:39:54.527152+00:00"
+  },
+  "thumbs": {
+    "mint": "CtANAErwSrQEQV1NmH6hQ8tco2Y72PbsfMkrMhiYoeR1",
+    "first_seen": "2026-12-18T08:39:54.940278+00:00"
+  },
+  "dgbtns": {
+    "mint": "8s9dgF37YQPG8o7UNn5CaqipBEobBSYWa7xUfAP2XvCH",
+    "first_seen": "2026-12-18T08:39:57.586527+00:00"
+  },
+  "aste48": {
+    "mint": "EnNRYVFDbW4Rykk8uESmwyiE1iwQKpzc5WjBmhZLwSdg",
+    "first_seen": "2026-12-18T08:39:59.174176+00:00"
+  },
+  "skeltal": {
+    "mint": "7bvVAXC7727oYi5dzQgPfygNXvSi45gXP1vwQLJKybbb",
+    "first_seen": "2026-12-18T08:39:59.568202+00:00"
+  },
+  "cdksphn": {
+    "mint": "GWx9B4ntR2G6FPeQJjFnRhWWLcXY8Tm23bDrpV2kerDW",
+    "first_seen": "2026-12-18T08:39:59.947033+00:00"
+  },
+  "longjohn": {
+    "mint": "J7YydVn2pRZkG8QZFYqV9eTiRktbWJHCWGiUZcjad63G",
+    "first_seen": "2026-12-18T08:40:00.893419+00:00"
   }
 }
