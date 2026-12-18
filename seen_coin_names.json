@@ -81422,5 +81422,33 @@
   "cupseycoin": {
     "mint": "5mY7A2SdSVQqkSuvZFMpfipAF2GBWchbxqMonGC5yFFj",
     "first_seen": "2026-12-18T05:20:06.467812+00:00"
+  },
+  "vkzl": {
+    "mint": "DCTSi9TTG3Z6xiFfLX7t8rPE6z3DRe9oH51Xa7Vrfmi8",
+    "first_seen": "2026-12-18T05:29:55.371822+00:00"
+  },
+  "sntvl": {
+    "mint": "J68k4nMqs2324jxYwCkXwG71z5mkyhWDL3YWEdCtmH6W",
+    "first_seen": "2026-12-18T05:29:56.921689+00:00"
+  },
+  "crazymoo": {
+    "mint": "74xHsNgv2ejrJVnu2RhTkXMvCLfxRBuHQLkoPYfEZhoQ",
+    "first_seen": "2026-12-18T05:29:57.894221+00:00"
+  },
+  "lmwx": {
+    "mint": "42jgSTiTyJQAMuUHoTrGdpA7FeHNT27c2a81VWJc9i2c",
+    "first_seen": "2026-12-18T05:29:58.459726+00:00"
+  },
+  "carcade": {
+    "mint": "4noYyAkypbLLu5kcHXQjUjPiHFwhEhDUhxvfmdYLpump",
+    "first_seen": "2026-12-18T05:29:58.952406+00:00"
+  },
+  "qdimon": {
+    "mint": "7NwD3YMwu9sCPTaFj9MitkUF5A4dF3giGxfHCqeApump",
+    "first_seen": "2026-12-18T05:30:00.191669+00:00"
+  },
+  "maggiecoin": {
+    "mint": "8dKqPu38q1JSXabLaiFQJaHdJjJGEops5n3qynj4pump",
+    "first_seen": "2026-12-18T05:30:05.561595+00:00"
   }
 }
