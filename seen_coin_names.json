@@ -81474,5 +81474,33 @@
   "ge15": {
     "mint": "ENgsH1vtBkpZwd5SJgBLPLJx8RbLUdnrLKQmS5sXnNVX",
     "first_seen": "2026-12-18T05:39:57.871974+00:00"
+  },
+  "gtube": {
+    "mint": "FfemWWV3ihc2Rfn2WBjQvLbMQPajBkwtXtDUR2PYpump",
+    "first_seen": "2026-12-18T05:49:58.947021+00:00"
+  },
+  "aural": {
+    "mint": "9Z4qstCBoZjsRqYtT4WW7sUM6RyCWEhwrqa3VvC6pump",
+    "first_seen": "2026-12-18T05:50:00.734046+00:00"
+  },
+  "2dogs": {
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "first_seen": "2026-12-18T05:50:01.135211+00:00"
+  },
+  "genclub": {
+    "mint": "7nxXEmoP2pZ5bBDsQ93bnbwAsaHVn9iJrHv685hrEkfg",
+    "first_seen": "2026-12-18T05:50:02.257124+00:00"
+  },
+  "cybr": {
+    "mint": "3tYkZ1Xwo14kvuvYYYJkCBzopV5K422WPLiL6GwUJPZh",
+    "first_seen": "2026-12-18T05:50:03.140535+00:00"
+  },
+  "stnhr": {
+    "mint": "8NT9KVsiQeiucVaP8CV22uaXuvmhhudQQnhM6mnzKgc8",
+    "first_seen": "2026-12-18T05:50:03.892421+00:00"
+  },
+  "skycraft": {
+    "mint": "EjEtdk5jMKYfZGC7g9zxvsDQKSTRri2zkAJdyeDSjxb9",
+    "first_seen": "2026-12-18T05:50:08.277747+00:00"
   }
 }
