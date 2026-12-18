@@ -83042,5 +83042,29 @@
   "quorix": {
     "mint": "QUoEriC27rNWBmhsRBxsy5aY8pNNJr4B5rFhuULScqV",
     "first_seen": "2026-12-18T18:10:06.048136+00:00"
+  },
+  "pufi": {
+    "mint": "FPX84ut1Q3R31zS8x4kZwLKf5fbRkWHnTnBKrMdLv1g9",
+    "first_seen": "2026-12-18T18:19:57.216015+00:00"
+  },
+  "moneyball": {
+    "mint": "76U41LnZmSu7Jxuo8fJsTTjpiHpAKALas54Dvr2DZBmG",
+    "first_seen": "2026-12-18T18:19:57.832419+00:00"
+  },
+  "sats": {
+    "mint": "7dYP19oFjJYSbXBAcWoJTShAy2wyCLiAd5VuwewDgPyL",
+    "first_seen": "2026-12-18T18:19:58.310000+00:00"
+  },
+  "perpaid": {
+    "mint": "PwoS8VPeTyb2s1ajMr4TthfwaNEiD7uLzLg1ooNpump",
+    "first_seen": "2026-12-18T18:19:58.815981+00:00"
+  },
+  "horse86": {
+    "mint": "4oXUQdbVVyE7JSfftU8TbfV2nKsnPTTAUf4xhf9xDLQU",
+    "first_seen": "2026-12-18T18:20:00.283344+00:00"
+  },
+  "pqca": {
+    "mint": "vBSHCXjf3wpsq5Bmd1JtB8ynhtEvUDMXTUBsxaXtqwm",
+    "first_seen": "2026-12-18T18:20:05.371616+00:00"
   }
 }
