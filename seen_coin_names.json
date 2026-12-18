@@ -83230,5 +83230,33 @@
   "catusms": {
     "mint": "GUWtzSy8K8cVSCUFWVacbyWuekkdzv8gc5WSFPuZF84P",
     "first_seen": "2026-12-18T19:30:05.025308+00:00"
+  },
+  "ightaa": {
+    "mint": "H6uYM6NtUTCz67Fdzg3QToQBprcGsrdi1QK8u8yfM2yF",
+    "first_seen": "2026-12-18T19:39:57.327599+00:00"
+  },
+  "wsbk": {
+    "mint": "DgFss6q15LYgVzTxhg1C6QsWGYBiUm3Yf9yn45anpump",
+    "first_seen": "2026-12-18T19:39:57.876371+00:00"
+  },
+  "trgt": {
+    "mint": "4vXKF8q4AxBcfv1JR7d8uMWgyQG1NwxJN7b8jDru57nU",
+    "first_seen": "2026-12-18T19:39:58.372410+00:00"
+  },
+  "geardoom": {
+    "mint": "85Cq6PqbGmgzTNFmGinxM8Jz3bsitRKk21QmF6tsLPXS",
+    "first_seen": "2026-12-18T19:39:58.895291+00:00"
+  },
+  "perpin": {
+    "mint": "EndRRmkY5k12LLboaj1JzLaCT6hj62wr4rnmCVCEpump",
+    "first_seen": "2026-12-18T19:39:59.404730+00:00"
+  },
+  "ghstpc": {
+    "mint": "G3DHz8P5oQEVDVf4BjT6BDQzHaM5AQLtwR6b3aUv2AKY",
+    "first_seen": "2026-12-18T19:39:59.927601+00:00"
+  },
+  "tridente": {
+    "mint": "BgpCkiqx5VJzKWGmgyH76Av6BnLKHUrm2sAziejXpump",
+    "first_seen": "2026-12-18T19:40:01.434452+00:00"
   }
 }
