@@ -81202,5 +81202,37 @@
   "singulaty": {
     "mint": "84iiu6gVmb8iwU87wR55B41R5CvARQ52TLTUYWYdir3x",
     "first_seen": "2026-12-18T03:50:04.896385+00:00"
+  },
+  "obw": {
+    "mint": "77x4ajtLU3L7siKuAQoXicCGXr8dHbALEvxx3FZKYvw9",
+    "first_seen": "2026-12-18T03:59:54.597769+00:00"
+  },
+  "iii": {
+    "mint": "7hd7VAtGxJreiP2aGaeG6inDYu5nnJDa2Dut7T7sC1Zm",
+    "first_seen": "2026-12-18T03:59:55.329939+00:00"
+  },
+  "cedosp": {
+    "mint": "B2cbcyiXeP8bcoDh9u8HkoYYbac2Lf6n7rj9CTzMJt56",
+    "first_seen": "2026-12-18T03:59:56.995098+00:00"
+  },
+  "zepsal": {
+    "mint": "EB1Z938xL1c8U6PU7jT1Dh4kEDjUNAkabtkxfEoqZACp",
+    "first_seen": "2026-12-18T03:59:57.366639+00:00"
+  },
+  "lunmar": {
+    "mint": "CQTLf2PUBVLDAAxNFFVbwTgg3BXvLfyRUMw2SnnAHutn",
+    "first_seen": "2026-12-18T03:59:57.751883+00:00"
+  },
+  "ambgro": {
+    "mint": "FnsJ7ciLtdXFHVqnEDeqpVyzpFopeSBGvxAnYwSkJgeu",
+    "first_seen": "2026-12-18T03:59:58.280791+00:00"
+  },
+  "wilbad": {
+    "mint": "GPfRopWsEwi8CXp2aPfC2s5Kh6Ljpo5HFAWQhfVn4tar",
+    "first_seen": "2026-12-18T03:59:58.660095+00:00"
+  },
+  "klein11": {
+    "mint": "HYHDWPf7tydNRBsEzS1uf9Ws559zFopoFmJiHUzSpump",
+    "first_seen": "2026-12-18T04:00:04.188212+00:00"
   }
 }
