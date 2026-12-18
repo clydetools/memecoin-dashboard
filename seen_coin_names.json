@@ -81450,5 +81450,29 @@
   "maggiecoin": {
     "mint": "8dKqPu38q1JSXabLaiFQJaHdJjJGEops5n3qynj4pump",
     "first_seen": "2026-12-18T05:30:05.561595+00:00"
+  },
+  "tbthchck": {
+    "mint": "CgJodSzbUQhAzJKRZQrLAEzK8HSX46ZpW8diK4FdEnvC",
+    "first_seen": "2026-12-18T05:39:53.125420+00:00"
+  },
+  "crazydra": {
+    "mint": "4Edi3TkeJrorT6mybqNgLqJxewRMDKyP31j97ih5jNdc",
+    "first_seen": "2026-12-18T05:39:54.729310+00:00"
+  },
+  "ketame": {
+    "mint": "6XDdUNzEJxcYp4SMpMD34mSb53vik9cnSSzrZLrypump",
+    "first_seen": "2026-12-18T05:39:55.227053+00:00"
+  },
+  "satpot": {
+    "mint": "Aj2zwaaAthL69QLx1aYnzn4VuNbgR1ZGhR6qLAKGpump",
+    "first_seen": "2026-12-18T05:39:55.684418+00:00"
+  },
+  "ssns": {
+    "mint": "DhXL15FMkjx4m8dpqtvZDHdC2PKhwyGfAW7DA1YnSnEV",
+    "first_seen": "2026-12-18T05:39:56.142067+00:00"
+  },
+  "ge15": {
+    "mint": "ENgsH1vtBkpZwd5SJgBLPLJx8RbLUdnrLKQmS5sXnNVX",
+    "first_seen": "2026-12-18T05:39:57.871974+00:00"
   }
 }
