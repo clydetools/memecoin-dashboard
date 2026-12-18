@@ -81102,5 +81102,33 @@
   "tsm": {
     "mint": "8apJZTshLRPtTFExQG8e6Tr5na437qKyszL3xWtVief5",
     "first_seen": "2026-12-18T03:10:08.018491+00:00"
+  },
+  "kuni": {
+    "mint": "BYN5cRcxLA4c5taeiS2tQhLboxvXEuARvgdVz5K7ErqG",
+    "first_seen": "2026-12-18T03:19:54.374032+00:00"
+  },
+  "ac79": {
+    "mint": "5cEK5ivMwSzHhErTsZtAmTcVsb1p9rosPGDDhjhwgZMN",
+    "first_seen": "2026-12-18T03:19:55.315928+00:00"
+  },
+  "yoy": {
+    "mint": "9yPxmw4BUq4uwpWuxE9NRh4KV2qSoavJpw6MMtV4Wig5",
+    "first_seen": "2026-12-18T03:19:56.275057+00:00"
+  },
+  "missv": {
+    "mint": "CnB2MaPcuk4353t1Cs7phC3bmTi3R1tKYBU7LHccZBu3",
+    "first_seen": "2026-12-18T03:19:57.123038+00:00"
+  },
+  "mononoke": {
+    "mint": "FLbdNNmZwBLqBmDSz2MC3NXmiAuGeWRuAfnmW4DMPBvq",
+    "first_seen": "2026-12-18T03:19:57.569198+00:00"
+  },
+  "qat": {
+    "mint": "qJeTbTTJtEMHVGJbihUxvvFZea2VRgytXRCNtok2Nme",
+    "first_seen": "2026-12-18T03:20:03.038603+00:00"
+  },
+  "fruitbasket": {
+    "mint": "AY3mwfbd1YtAhPDEPePErH1acm9QXiMbx6J3SS2Vpump",
+    "first_seen": "2026-12-18T03:20:03.591866+00:00"
   }
 }
