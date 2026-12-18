@@ -81346,5 +81346,33 @@
   "rebound": {
     "mint": "C8GYaAuLkoFQP16HF1iT6hPVWX5wBgNhKqmjuzTypump",
     "first_seen": "2026-12-18T04:40:00.928064+00:00"
+  },
+  "supergan": {
+    "mint": "8fEqFYxzWGJNTf3LfHX7tXj5ZMbZA4AYdgURJNDsp35B",
+    "first_seen": "2026-12-18T04:49:54.422608+00:00"
+  },
+  "baiwan": {
+    "mint": "3Hs6XioFdT42BAkLjupjcKRFbq4HUyVR8jNvDCxSpump",
+    "first_seen": "2026-12-18T04:49:54.894623+00:00"
+  },
+  "ibtt": {
+    "mint": "6ehXBm7hsdKcYwY4t3Ew1WUjEkq3NS1uq9PuHyDRASix",
+    "first_seen": "2026-12-18T04:49:56.758212+00:00"
+  },
+  "granno": {
+    "mint": "237bqpxU3iobuNT9rK4r7SNRh3nqQFVz9x3EVQnupump",
+    "first_seen": "2026-12-18T04:49:57.605299+00:00"
+  },
+  "cedurabo": {
+    "mint": "9Lspu1Jq4MguziBBNtobwv8tEmBH9PNkMoXETwVbRqwB",
+    "first_seen": "2026-12-18T04:49:58.025775+00:00"
+  },
+  "xmasbull": {
+    "mint": "Bhy3FNxzuKEjPoyy5SC66nGAoH63K3LFFYKjx2co2av8",
+    "first_seen": "2026-12-18T04:49:58.736761+00:00"
+  },
+  "goodbucks": {
+    "mint": "3nueRnpFYR7K7tvBfYozhYg8Ukfgccp2Vbhe8Z44VKwe",
+    "first_seen": "2026-12-18T04:50:03.214863+00:00"
   }
 }
