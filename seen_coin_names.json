@@ -82134,5 +82134,25 @@
   "com49": {
     "mint": "Em3bjiHCUS6KPTWsmjnHSG66zKc34Y3Q4p3Vtj6bdWsb",
     "first_seen": "2026-12-18T10:59:58.251893+00:00"
+  },
+  "cttr": {
+    "mint": "3W2uqoa7i8TmKD9CPAnDVUAZYJ4MSNxygVs2wUYS4tRD",
+    "first_seen": "2026-12-18T11:10:01.834584+00:00"
+  },
+  "stdn": {
+    "mint": "5XRoEGibkUUkrMEHC8rfDxUo5yip8CvEwuesj2vCsTHN",
+    "first_seen": "2026-12-18T11:10:02.646860+00:00"
+  },
+  "enormous": {
+    "mint": "uJBexfYVXr8vgC8UriLZG5Kd5pqbBYZcoL2vYX6nk4B",
+    "first_seen": "2026-12-18T11:10:03.219598+00:00"
+  },
+  "turbocof": {
+    "mint": "2w77JTXQ1AUX4A7Wdfky7xjeuvNrt5D3b2cyz85V2F11",
+    "first_seen": "2026-12-18T11:10:04.366339+00:00"
+  },
+  "chaty2k": {
+    "mint": "8PqMAqbBpPqHK1jzEKd9qmPmGC3YBpHFTQAG8M3Zrnwp",
+    "first_seen": "2026-12-18T11:10:08.821901+00:00"
   }
 }
