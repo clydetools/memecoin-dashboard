@@ -82542,5 +82542,21 @@
   "hxm": {
     "mint": "2Y8Zc4xxbbAXAVidnAnDDg2aJn6fx8m7KiLMfDLrL1uZ",
     "first_seen": "2026-12-18T14:50:03.434439+00:00"
+  },
+  "lostsock": {
+    "mint": "HDqewDCMpEjtHQZ8sh4hEUsTAq13iQt9RTLbnRvAmeme",
+    "first_seen": "2026-12-18T14:59:59.372647+00:00"
+  },
+  "trow": {
+    "mint": "B6RdZNPPL9AhmEKznG8ATj9s8swjLcWwDRm5Y1KTpump",
+    "first_seen": "2026-12-18T14:59:59.996860+00:00"
+  },
+  "qlrt": {
+    "mint": "8bjE3X6rZxrVDRLGQZBbVdawMppZR1JswkqYG4zL6KBY",
+    "first_seen": "2026-12-18T15:00:00.575349+00:00"
+  },
+  "chaoticpre": {
+    "mint": "2ktmRzJmrcBceKbo74yDtUQ3NS8k3Pq5hmG4UXbkByv7",
+    "first_seen": "2026-12-18T15:00:03.599850+00:00"
   }
 }
