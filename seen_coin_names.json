@@ -81734,5 +81734,17 @@
   "mgoatd": {
     "mint": "8epeSMVzuehg2kdzRxjZeVQqrbTXcbB6FbBYSbpkDiZi",
     "first_seen": "2026-12-18T07:49:58.923023+00:00"
+  },
+  "nobaly": {
+    "mint": "HhBcLvy2Ah2kDEUF9vQS311S3LR9cbu8Ta5nxTGosyUc",
+    "first_seen": "2026-12-18T07:59:58.737472+00:00"
+  },
+  "dllrsttn": {
+    "mint": "9UeCa6LF3a73Yb26bFYfuFFSNvg4Q5BHNaR677nEUgRA",
+    "first_seen": "2026-12-18T07:59:59.686043+00:00"
+  },
+  "peerswap": {
+    "mint": "4KGHKDRnF3oes5a5i8Mb4WGiRaNucqjLAZpppxzqaL8B",
+    "first_seen": "2026-12-18T08:00:04.699963+00:00"
   }
 }
