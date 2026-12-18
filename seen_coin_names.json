@@ -80854,5 +80854,41 @@
   "swarm001": {
     "mint": "HFd17zcTgbi5GEPmmnXKspggGxnURi2yiRKeJWMn5Rxv",
     "first_seen": "2026-12-18T01:50:06.066818+00:00"
+  },
+  "qsd": {
+    "mint": "8XWF4VCm7ZYqsoqXyMMdnP6FHo5CJUuQutC7V4Tbpump",
+    "first_seen": "2026-12-18T01:59:54.258094+00:00"
+  },
+  "wind285": {
+    "mint": "GXqZ26isBh17jPmBjcUzR4SLGyBA5AED6FkQfLRVCYpi",
+    "first_seen": "2026-12-18T01:59:55.874722+00:00"
+  },
+  "polygraph": {
+    "mint": "6R4cQBSxA1BTjxxxUYe7AiULveN42Uze25SbKh22pump",
+    "first_seen": "2026-12-18T01:59:56.931441+00:00"
+  },
+  "sumi": {
+    "mint": "7RTmg4gubKQsHdp8sAaxjAcYBDy7ykCg2Rma3D34m77f",
+    "first_seen": "2026-12-18T01:59:58.030082+00:00"
+  },
+  "simpsons": {
+    "mint": "7q3ckBkUuUpCARiGkpnwskK8x3Y78afKab4yGs75GMGB",
+    "first_seen": "2026-12-18T01:59:59.125421+00:00"
+  },
+  "tiktokfined": {
+    "mint": "FP49iheRRokxsWwtcvCL8irspDsxxzmhpLfCV4JRpump",
+    "first_seen": "2026-12-18T02:00:03.590767+00:00"
+  },
+  "naus": {
+    "mint": "7MWJmNyym4cVik6rpenmML65NRkyuZgnu9JCvNmMeyKs",
+    "first_seen": "2026-12-18T02:00:03.633221+00:00"
+  },
+  "permanent": {
+    "mint": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+    "first_seen": "2026-12-18T02:00:03.676991+00:00"
+  },
+  "cogent": {
+    "mint": "9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump",
+    "first_seen": "2026-12-18T02:00:03.741694+00:00"
   }
 }
