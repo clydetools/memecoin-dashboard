@@ -82526,5 +82526,21 @@
   "falling": {
     "mint": "7R8vmH5gTGZm4jeneR7qdZRqcZsT2AWy9amBLHR6v7qH",
     "first_seen": "2026-12-18T14:40:10.764748+00:00"
+  },
+  "usov": {
+    "mint": "Es4UhjjiEH1ibcukTdN4QdcZorcdqESe3NkomkLKpump",
+    "first_seen": "2026-12-18T14:50:00.757131+00:00"
+  },
+  "bizzop": {
+    "mint": "CDZfscczZViYAKvFGdEKCbNfuGJDSDDuPcz5oStypump",
+    "first_seen": "2026-12-18T14:50:02.338603+00:00"
+  },
+  "th58": {
+    "mint": "JAzNjaqwosH6jrS1HHUhMnpe6KssGJNGBHfUbKcgUaxA",
+    "first_seen": "2026-12-18T14:50:02.897270+00:00"
+  },
+  "hxm": {
+    "mint": "2Y8Zc4xxbbAXAVidnAnDDg2aJn6fx8m7KiLMfDLrL1uZ",
+    "first_seen": "2026-12-18T14:50:03.434439+00:00"
   }
 }
