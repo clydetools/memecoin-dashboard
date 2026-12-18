@@ -81886,5 +81886,37 @@
   "mnzz": {
     "mint": "8WeT8XiqnjGr7zXYwC4egGAKfDoR6LFEh1eJi5E7sz7T",
     "first_seen": "2026-12-18T08:49:54.217054+00:00"
+  },
+  "plumboor": {
+    "mint": "G8PH6xTQXvEsDC9gwhUzgnQvJqpzxoSUGdbxXyrNpump",
+    "first_seen": "2026-12-18T09:00:17.643532+00:00"
+  },
+  "glimonk": {
+    "mint": "D1P1mhJZLdgXVqETCt6bo1UWr4yRSSmAR51jVRmuAQmd",
+    "first_seen": "2026-12-18T09:00:18.265212+00:00"
+  },
+  "co92": {
+    "mint": "6bzYCUL8iyskP1r4ABn7pXBPuG5BXFaphToEW7S95Vy5",
+    "first_seen": "2026-12-18T09:00:18.847353+00:00"
+  },
+  "turbocla": {
+    "mint": "GfkYD2ndyzCzqNEVM4w74vS91AsLzqDmedRizkocyTqR",
+    "first_seen": "2026-12-18T09:00:19.433092+00:00"
+  },
+  "drmsktbr": {
+    "mint": "EKMbaNnf5wtWG6ehTvrmbEYwfmgegnt81UtFoic362ra",
+    "first_seen": "2026-12-18T09:00:20.016797+00:00"
+  },
+  "chrry": {
+    "mint": "BMvDeA9qsUdYHJLwYn6v6ECzLDjdbpL3fcwhixTmAxVH",
+    "first_seen": "2026-12-18T09:00:21.563695+00:00"
+  },
+  "qchat": {
+    "mint": "2P1AZKBA9136FuWB8n1oHBMxNVyGTX1XDveXkebQjNej",
+    "first_seen": "2026-12-18T09:00:26.087402+00:00"
+  },
+  "clicker": {
+    "mint": "BPGumYy3SPWTeYp4QWsYJtT7x4XQ8a8md7ofG7DBMe6b",
+    "first_seen": "2026-12-18T09:00:27.210187+00:00"
   }
 }
