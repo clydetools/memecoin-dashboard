@@ -82386,5 +82386,17 @@
   "sens35": {
     "mint": "9ZGdcpMiTZ2PSQBnDujgsU53dea282Va4NFjnbDuDFbF",
     "first_seen": "2026-12-18T13:40:02.750937+00:00"
+  },
+  "tuxedo": {
+    "mint": "7Crj7HyQLy5oc84UFoHUwa8FeTbbbTvpjA57mZ2Wpump",
+    "first_seen": "2026-12-18T13:50:01.225670+00:00"
+  },
+  "nmt": {
+    "mint": "BLpsgQ3UoguH13am4DRuD7KrbAE6e86dbT9iFJUidTU3",
+    "first_seen": "2026-12-18T13:50:01.621079+00:00"
+  },
+  "gitworth": {
+    "mint": "6fM9cM5nf9w8h3PajneFm8SLKZM7qs1x7ahk5kd375wq",
+    "first_seen": "2026-12-18T13:50:05.888820+00:00"
   }
 }
