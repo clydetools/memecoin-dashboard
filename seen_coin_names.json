@@ -80726,5 +80726,41 @@
   "edgepad": {
     "mint": "5AUdAE4PiHRPXxFD4nJZQQLBjGnLsjvPh8JgUNa3pump",
     "first_seen": "2026-12-18T00:50:02.163934+00:00"
+  },
+  "shalomillions": {
+    "mint": "H52cZUe2ewNNrDug9LHEsFTi7Frvnv8HNuQSrXv4pump",
+    "first_seen": "2026-12-18T01:00:01.195003+00:00"
+  },
+  "qlrmpc": {
+    "mint": "81u71opwEBsakoy9duxSpo4pGmXmigqZo56ugAx4oyoN",
+    "first_seen": "2026-12-18T01:00:02.261510+00:00"
+  },
+  "tinsel": {
+    "mint": "B8y1qmpkdodeuUxskwS2tD5iKayckQiQU7wAdFZtpump",
+    "first_seen": "2026-12-18T01:00:02.868248+00:00"
+  },
+  "edgecat": {
+    "mint": "DbZeU63SEHLdHbX8UCutcAEiRBNKH92FwewCvBeoQokR",
+    "first_seen": "2026-12-18T01:00:03.418528+00:00"
+  },
+  "walking": {
+    "mint": "55dqMEo3JZG7JzagseZgcS7949cdLffRyfwJsUGP9Nc8",
+    "first_seen": "2026-12-18T01:00:05.896603+00:00"
+  },
+  "nof": {
+    "mint": "xCpaBAXepo1YTYM4RHiMbhtkg6vfUaJz42HVSpepump",
+    "first_seen": "2026-12-18T01:00:10.299107+00:00"
+  },
+  "gtfs": {
+    "mint": "Cz3LEhsv5enHmwomeZG5JUcvNU7rRK52oXkkrm3Tpump",
+    "first_seen": "2026-12-18T01:00:10.433513+00:00"
+  },
+  "santana": {
+    "mint": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
+    "first_seen": "2026-12-18T01:00:10.536674+00:00"
+  },
+  "parody": {
+    "mint": "3NqTf5GGqqFu9yFXyoxp8kxEu6xNYhg2HoTibrAsx4ha",
+    "first_seen": "2026-12-18T01:00:10.634885+00:00"
   }
 }
