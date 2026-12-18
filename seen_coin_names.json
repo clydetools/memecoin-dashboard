@@ -80654,5 +80654,25 @@
   "pnwhltrn": {
     "mint": "3CNSpznhTULAWYX85XMRStYXSfDtTTkkixFT9GMJcikK",
     "first_seen": "2026-12-18T00:20:06.041109+00:00"
+  },
+  "rdrf": {
+    "mint": "DZQC2kpM8Tp6hkuhn7vq49viNtmntPjo3iGZA96rkTPF",
+    "first_seen": "2026-12-18T00:29:56.090214+00:00"
+  },
+  "grunumink": {
+    "mint": "83uKCNoGR9L9nYyq6MdZzhKvcUkBnrbUZ1CuNxKTjj95",
+    "first_seen": "2026-12-18T00:29:56.829171+00:00"
+  },
+  "dlp": {
+    "mint": "9n1L8tRVUjTxLxAUPHeqFkDYznLfyEytCspKJKSkyUue",
+    "first_seen": "2026-12-18T00:29:57.418535+00:00"
+  },
+  "sidekick": {
+    "mint": "5xyC6pqVykadcgkjGr5gHCs3XhPfDmVpHvESTgNNpump",
+    "first_seen": "2026-12-18T00:30:01.813546+00:00"
+  },
+  "lez": {
+    "mint": "DeXyjmDXTjZHSRyRtNWzf4NYBkgAH83XBpg1s9mm3kKQ",
+    "first_seen": "2026-12-18T00:30:02.818293+00:00"
   }
 }
