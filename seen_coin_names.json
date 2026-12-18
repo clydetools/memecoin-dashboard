@@ -82314,5 +82314,13 @@
   "mngtgprc": {
     "mint": "H59NY1QkP4nRow2oDihiHJfj8pRSgFSFqzuepos8qZzh",
     "first_seen": "2026-12-18T12:49:58.777286+00:00"
+  },
+  "selly": {
+    "mint": "AASvY5DpVo92MbN6SSa477fvyQXcGHEZVtCqBHLpbPJ2",
+    "first_seen": "2026-12-18T13:00:02.387526+00:00"
+  },
+  "frostyno": {
+    "mint": "EJbeNHuQZpZkoJ7k9FNxswcEQ7baRUp65FwgNj3PFMGH",
+    "first_seen": "2026-12-18T13:00:03.940749+00:00"
   }
 }
