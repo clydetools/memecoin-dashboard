@@ -82214,5 +82214,21 @@
   "cagma": {
     "mint": "GLT7apYLpFEuJMkXCPhTn6gqasCgGatNpvZBg3D1pump",
     "first_seen": "2026-12-18T11:50:19.974147+00:00"
+  },
+  "rzr": {
+    "mint": "Fut71sAe5yMopBPTWxbHn8gntzVv3B4sidkeadi7yGjf",
+    "first_seen": "2026-12-18T11:59:57.061561+00:00"
+  },
+  "an52": {
+    "mint": "E3Duk9xtJxRJVWmXDi3jqYqHfAWHV9FDbxABhCficPsY",
+    "first_seen": "2026-12-18T11:59:57.448596+00:00"
+  },
+  "qlb": {
+    "mint": "HYiWYHdmCuUKmK1BaxqLS4u6fp5J6krZaTBHCGaYHwAv",
+    "first_seen": "2026-12-18T11:59:58.563990+00:00"
+  },
+  "godot": {
+    "mint": "ATPTJYt1r1svhLbuwwg7Zzbjg3N8uP2gKdPspRdLDXFM",
+    "first_seen": "2026-12-18T12:00:03.491719+00:00"
   }
 }
