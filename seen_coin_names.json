@@ -80798,5 +80798,29 @@
   "badgeria": {
     "mint": "3w9CWBGzNxsp7aFdWDMmxPg1PFVySnWUn4mLKXzrYQLr",
     "first_seen": "2026-12-18T01:20:02.556033+00:00"
+  },
+  "roll": {
+    "mint": "6dFFkSRmzWrvLVPoc7SqY2bvxEBtJdJkrvkUgwm1roLL",
+    "first_seen": "2026-12-18T01:29:57.466897+00:00"
+  },
+  "zimubo": {
+    "mint": "45LcJLtcC97JwLr4uLR7BU6PL6tNz4J234SwKvFE2Tck",
+    "first_seen": "2026-12-18T01:29:57.975029+00:00"
+  },
+  "walrus": {
+    "mint": "6WXYUr3g6huUNYTVMCAg9VRTMh447zzmUrjQYSUMNYfu",
+    "first_seen": "2026-12-18T01:29:58.469050+00:00"
+  },
+  "fiveno": {
+    "mint": "4hGqykFTpXnh7mo1KGpTBUxoox4Juv464JE5KxKHpump",
+    "first_seen": "2026-12-18T01:29:59.836177+00:00"
+  },
+  "chadmas": {
+    "mint": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+    "first_seen": "2026-12-18T01:30:05.480951+00:00"
+  },
+  "polsia": {
+    "mint": "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump",
+    "first_seen": "2026-12-18T01:30:06.298221+00:00"
   }
 }
