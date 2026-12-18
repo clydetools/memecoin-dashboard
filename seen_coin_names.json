@@ -80934,5 +80934,37 @@
   "abv": {
     "mint": "GesRqYGASUa3eLRqfwCSuub9ELce4UPbWNPz4g7Wpump",
     "first_seen": "2026-12-18T02:20:07.430078+00:00"
+  },
+  "cha84": {
+    "mint": "BxbWesX8HBfS3Gs6yzpnWDPLkBs3BYreHA2ZAWPPGvQW",
+    "first_seen": "2026-12-18T02:29:53.665609+00:00"
+  },
+  "ctlmsry": {
+    "mint": "DfZWDV2v5Mo27TPuBMWrDEGEApASPGKRp8xtk6a9xYC3",
+    "first_seen": "2026-12-18T02:29:55.577726+00:00"
+  },
+  "coded": {
+    "mint": "EGnb1y51S2goJy8DWFZxyyHyTRkEejaVrLPJEUqUAU43",
+    "first_seen": "2026-12-18T02:29:56.087202+00:00"
+  },
+  "mcto": {
+    "mint": "DWdGwXWRt22H34972TkjvHX5HED4Ur9FQAKUuC2ppump",
+    "first_seen": "2026-12-18T02:29:56.615868+00:00"
+  },
+  "grnthf": {
+    "mint": "9utRGPqCgQrNs45aTryp93qzrBV2WhgJdHVfDzcTXWu3",
+    "first_seen": "2026-12-18T02:29:57.126781+00:00"
+  },
+  "santadia": {
+    "mint": "BbuP2okuB6girqw59pPfb3F5sFJBs257J6rzXd97uYdv",
+    "first_seen": "2026-12-18T02:29:58.968317+00:00"
+  },
+  "scraggoth": {
+    "mint": "4TBQUA1fKjHX62pknBkxgXjiw8jZ4KzVMTFXbyLopump",
+    "first_seen": "2026-12-18T02:29:59.476287+00:00"
+  },
+  "orbitas": {
+    "mint": "9kTD1wAKeodzhVN2VT82bG7LUrY45cyFaYtzEkY3xyUB",
+    "first_seen": "2026-12-18T02:30:04.734251+00:00"
   }
 }
