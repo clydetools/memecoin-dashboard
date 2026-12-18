@@ -82010,5 +82010,29 @@
   "quta": {
     "mint": "CHYVBqT82ATkrTVausPx3UE9WbtwCMmgvdM4kSBizC51",
     "first_seen": "2026-12-18T09:50:07.204124+00:00"
+  },
+  "gloffe": {
+    "mint": "2QYnMEVoLxmZ4t2tiX4XG9TGuxd4XkCq6Zv7pnMxpump",
+    "first_seen": "2026-12-18T09:59:57.276301+00:00"
+  },
+  "re27": {
+    "mint": "7zbe5zqW8MzK1yVdrZcRa81PGf81uNFai8uyD2CYmThw",
+    "first_seen": "2026-12-18T09:59:57.862204+00:00"
+  },
+  "000000001": {
+    "mint": "CzFYmEsEginxTXoBPzEdP7rkUDN4hnacKYeRUwh1pump",
+    "first_seen": "2026-12-18T09:59:58.882083+00:00"
+  },
+  "bss": {
+    "mint": "2UMTNw6YYKipaCvpCC6itJnh5gjJhx2SbdGAiaqwBm8a",
+    "first_seen": "2026-12-18T09:59:59.362550+00:00"
+  },
+  "re53": {
+    "mint": "3d87rHb72oMpXMPzdipFfPc6qkz2iK541v6UhBLJVG64",
+    "first_seen": "2026-12-18T09:59:59.885974+00:00"
+  },
+  "myriad": {
+    "mint": "CF4CJ7gYGAnNsnwUJmJXsegt1mBXXUJ4ViUXK1nBuQDS",
+    "first_seen": "2026-12-18T10:00:04.375462+00:00"
   }
 }
