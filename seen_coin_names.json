@@ -80838,5 +80838,21 @@
   "563": {
     "mint": "DPWgWjEVC7VvuqpSBfqtFwzeUp2qdsoSqY8uwVrS6haM",
     "first_seen": "2026-12-18T01:40:03.805492+00:00"
+  },
+  "mempeak": {
+    "mint": "FEoHK7pYL3wvsKFTRhiFD4CYyVKTA75JJmxF9KmJpump",
+    "first_seen": "2026-12-18T01:49:55.102910+00:00"
+  },
+  "littleca": {
+    "mint": "AJ2GkipQxeMTfMk87J9tMvi5tPcFb6y2ytpwwx8gadbr",
+    "first_seen": "2026-12-18T01:49:56.474045+00:00"
+  },
+  "ve91": {
+    "mint": "Gb5TW7Fm9pxXpWxZUebT61nyTs8fjEbQaN8DG9ocGMTt",
+    "first_seen": "2026-12-18T01:50:00.216844+00:00"
+  },
+  "swarm001": {
+    "mint": "HFd17zcTgbi5GEPmmnXKspggGxnURi2yiRKeJWMn5Rxv",
+    "first_seen": "2026-12-18T01:50:06.066818+00:00"
   }
 }
