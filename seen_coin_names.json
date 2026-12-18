@@ -81402,5 +81402,25 @@
   "ahdai": {
     "mint": "C6o9irr8DTCZ4czTU6ZYXhMt5pcHNhztw93CkYGypump",
     "first_seen": "2026-12-18T05:10:02.870410+00:00"
+  },
+  "rallyg51": {
+    "mint": "4N4kTEUV8QVbDd5ZP9gh8qVC6Pd2egbA5XSR2YnSEoai",
+    "first_seen": "2026-12-18T05:20:01.097036+00:00"
+  },
+  "yolo138": {
+    "mint": "HCtPPaYDThVKSzcGRtuEsaSKgtuocK6uqLZymvwLWXzq",
+    "first_seen": "2026-12-18T05:20:02.486400+00:00"
+  },
+  "pmb": {
+    "mint": "HX57s14w1mNSH76gXkw8K6JaBun4irMGTrfHybmwPkcU",
+    "first_seen": "2026-12-18T05:20:02.929684+00:00"
+  },
+  "fundex": {
+    "mint": "G7pRHgXfFC9GfRBnQwz5AfpCnA87jX6QyKhwQ6bw8arp",
+    "first_seen": "2026-12-18T05:20:05.984193+00:00"
+  },
+  "cupseycoin": {
+    "mint": "5mY7A2SdSVQqkSuvZFMpfipAF2GBWchbxqMonGC5yFFj",
+    "first_seen": "2026-12-18T05:20:06.467812+00:00"
   }
 }
