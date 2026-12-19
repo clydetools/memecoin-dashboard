@@ -86042,5 +86042,29 @@
   "lumovy": {
     "mint": "8poxJWgQgdD4zXPk6XPQh5g27trXzJoUKb3fnYaam6wE",
     "first_seen": "2026-12-19T17:50:00.198580+00:00"
+  },
+  "onboarde": {
+    "mint": "na7PqthJc16tf6GYdzhRD2FGmGpKGhbc9fFExZPw3wc",
+    "first_seen": "2026-12-19T17:59:56.057111+00:00"
+  },
+  "krable": {
+    "mint": "5Y3eteKp8hBneNJi3avLhQbfmigLkqgisdTfaN2ymLR7",
+    "first_seen": "2026-12-19T17:59:56.829103+00:00"
+  },
+  "nutsv": {
+    "mint": "2Qt3tTiRtjs7PLuZJxCe7TZu9S3VAZFMLSRbji5XnTeN",
+    "first_seen": "2026-12-19T17:59:57.238180+00:00"
+  },
+  "sh40": {
+    "mint": "J3Lzi67QUD9bgz3o4oBB4E2bSYsMEeSDRvQyQbGcXQTr",
+    "first_seen": "2026-12-19T17:59:57.649116+00:00"
+  },
+  "sixm": {
+    "mint": "7V8te69ruoijRkaHPq9xrm1U5stDrTsoWQ4U4rB7pump",
+    "first_seen": "2026-12-19T18:00:02.654218+00:00"
+  },
+  "skylink": {
+    "mint": "6kaJM8LT8nGTfbQVAxT57C2ZuaW4JpQyAB4yiuQGpump",
+    "first_seen": "2026-12-19T18:00:03.843079+00:00"
   }
 }
