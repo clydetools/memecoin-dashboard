@@ -84538,5 +84538,17 @@
   "politico": {
     "mint": "HG5MERqxpRZUtKoumoB3FXBKAsMVxT8JioFyNAdpump",
     "first_seen": "2026-12-19T05:19:58.902569+00:00"
+  },
+  "claws": {
+    "mint": "w6Y5yGFJhHjbZkUn4ZdSUM9YsMf9qEdsYE5UNtupump",
+    "first_seen": "2026-12-19T05:29:58.476327+00:00"
+  },
+  "turbocoo": {
+    "mint": "B4VWVLCatyt4dD57yiFikDCn8Qa6frxSaP5rM4ZLa7sU",
+    "first_seen": "2026-12-19T05:30:00.121960+00:00"
+  },
+  "gltdg": {
+    "mint": "6cx6zeQdkryoRUNpTCtLoGuBysRKYWefkEFyX8RL9LH7",
+    "first_seen": "2026-12-19T05:30:00.705761+00:00"
   }
 }
