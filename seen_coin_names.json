@@ -86018,5 +86018,25 @@
   "gainzy": {
     "mint": "BveN591czrmwB8V3BUQ8fDrSQxjj6UEWHk8epQCQpump",
     "first_seen": "2026-12-19T17:30:11.174395+00:00"
+  },
+  "copve": {
+    "mint": "HSVEL9YsVPScCYAtcYNGtP3B2DDAEwnBnJcwh5CMokmp",
+    "first_seen": "2026-12-19T17:39:57.626309+00:00"
+  },
+  "hkt": {
+    "mint": "DSVP6JoHoKn9oYe71nYpQ8gLC8jJ8CZD3ANX5MeBpump",
+    "first_seen": "2026-12-19T17:39:58.115371+00:00"
+  },
+  "wblsgnd": {
+    "mint": "DEYUKY2Hx8h53YajL5mAbYyv1KANax5cGPM9CPh5n1Ej",
+    "first_seen": "2026-12-19T17:39:59.066784+00:00"
+  },
+  "teammate": {
+    "mint": "A8kyHCUNTNofJoBqyyvkLj8bQLYeNBbAWkacSEqDpump",
+    "first_seen": "2026-12-19T17:40:00.014876+00:00"
+  },
+  "frostyba": {
+    "mint": "Br6dWVZYwKZ3Si2teRHxjKntzPEH3ius143M2wnn2asK",
+    "first_seen": "2026-12-19T17:40:00.535622+00:00"
   }
 }
