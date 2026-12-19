@@ -86170,5 +86170,33 @@
   "hoodinu": {
     "mint": "6p6uWEuT3Z1shYJNKZhWWyLGKUETkN35JQNV3ffKpump",
     "first_seen": "2026-12-19T18:30:11.384338+00:00"
+  },
+  "bu17": {
+    "mint": "ABYvVxVZdbr7f7NMFoDHSBEU5DmB1GuGJZ7Y5V4g75gY",
+    "first_seen": "2026-12-19T18:40:33.559594+00:00"
+  },
+  "flo": {
+    "mint": "6JEa3cQpk881pqPqKX1mGqhJVECANMs9Hd928m2Epump",
+    "first_seen": "2026-12-19T18:40:33.973082+00:00"
+  },
+  "misanthropic": {
+    "mint": "35X8zmsAGQcPw4NpmQaVbU5qmsDfQNJTdyf5cKCp5f4K",
+    "first_seen": "2026-12-19T18:40:34.365268+00:00"
+  },
+  "yolozz": {
+    "mint": "3vg8SfjDPUSegMoTeUWNYY6cAxsk8jo1bZ6vDQWEvsYU",
+    "first_seen": "2026-12-19T18:40:34.737301+00:00"
+  },
+  "gandie": {
+    "mint": "3MhEwbLJr6i9H3jMAwcuMwNJYHAWpyckikV6nQg8pump",
+    "first_seen": "2026-12-19T18:40:35.121184+00:00"
+  },
+  "sprtny": {
+    "mint": "DGoApW9jv6bPBkmMSE74RPNusdF1UT35KJ6Zm7Jj3LXm",
+    "first_seen": "2026-12-19T18:40:35.513267+00:00"
+  },
+  "mogbattles": {
+    "mint": "9Rna3HDGiegzV42Qb3GVvTjF2h9Lv2QhRKCjCi94zbhm",
+    "first_seen": "2026-12-19T18:40:40.151702+00:00"
   }
 }
