@@ -86602,5 +86602,21 @@
   "rover": {
     "mint": "5GWEAVrj2JcxDnX56hy3J2xYFmWyoZkSFmvftyo7pump",
     "first_seen": "2026-12-19T22:10:05.846937+00:00"
+  },
+  "cling": {
+    "mint": "CgD3fN9RwPBGvguxYZYgNXBX5hXbzeG5mw8Khd5Xpump",
+    "first_seen": "2026-12-19T22:19:59.413900+00:00"
+  },
+  "kitnap": {
+    "mint": "4jDi6yTthMH8sp1CBjF26xCoyjWVKsHL7m6nym9rxv8C",
+    "first_seen": "2026-12-19T22:19:59.902279+00:00"
+  },
+  "sleepyst": {
+    "mint": "8rWgaoUS3nawiEvpUJ6ngga3UYye8RYSND6sBYYyGHDm",
+    "first_seen": "2026-12-19T22:20:02.221689+00:00"
+  },
+  "bitts": {
+    "mint": "5yFCoWUtP8AfDqUXa3cvgYzDCiq8Vp9v9icw58dppump",
+    "first_seen": "2026-12-19T22:20:02.988518+00:00"
   }
 }
