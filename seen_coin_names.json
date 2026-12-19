@@ -86134,5 +86134,41 @@
   "shrjs": {
     "mint": "EG63WicrDR4onTiBZuvA4d4X9XBgqic6gNk55WASpump",
     "first_seen": "2026-12-19T18:20:14.759078+00:00"
+  },
+  "crimejump": {
+    "mint": "BsLcYj7EB76LGS9bAQVzY87X7RKGc7Mv7D6hRrpPdLvT",
+    "first_seen": "2026-12-19T18:29:59.686474+00:00"
+  },
+  "merry": {
+    "mint": "HbL4ty2ZJi8U4c899kZQavqJM62tRf7gJrmu66fqpump",
+    "first_seen": "2026-12-19T18:30:00.253664+00:00"
+  },
+  "huxly": {
+    "mint": "8TUyN15FYaW5sXHEhZ7J13kG5QKzQMpPvV8PPoR8nScd",
+    "first_seen": "2026-12-19T18:30:00.795822+00:00"
+  },
+  "sntl": {
+    "mint": "4XbXfKqLQhRzpY5oVsEh9zhoBRM8zvPSw8qACJJ1pump",
+    "first_seen": "2026-12-19T18:30:01.300213+00:00"
+  },
+  "superuti": {
+    "mint": "AnZ5QhQiFchwGNSUjspCbnecxMpK8dZwKk1MMZ96qmsK",
+    "first_seen": "2026-12-19T18:30:01.807789+00:00"
+  },
+  "wlpmny": {
+    "mint": "2h5nSvPwmoMYoueo6u3wiw6HuwgcNdZNrJMNL5MorBfY",
+    "first_seen": "2026-12-19T18:30:03.299240+00:00"
+  },
+  "blltnw": {
+    "mint": "48BzCjgn1ALfpL86u57Tgyn5v3QpopRMFDszz2AiVwQ1",
+    "first_seen": "2026-12-19T18:30:04.326054+00:00"
+  },
+  "alternate": {
+    "mint": "CNVoRkC83tWz2H6PPtV4hWhk4fFJ7k8L6aLtsta2iiHE",
+    "first_seen": "2026-12-19T18:30:09.830811+00:00"
+  },
+  "hoodinu": {
+    "mint": "6p6uWEuT3Z1shYJNKZhWWyLGKUETkN35JQNV3ffKpump",
+    "first_seen": "2026-12-19T18:30:11.384338+00:00"
   }
 }
