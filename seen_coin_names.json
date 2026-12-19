@@ -85298,5 +85298,33 @@
   "aerial": {
     "mint": "CwvhBzrmt7hLvzhau6m9Tt4BsUBM2b58tTD5pCgc75rY",
     "first_seen": "2026-12-19T10:10:08.606729+00:00"
+  },
+  "stompy": {
+    "mint": "V2mV3YbcrBANe3y5E7V7rRNe22xRCaho5XgMZGCpump",
+    "first_seen": "2026-12-19T10:19:59.238011+00:00"
+  },
+  "per19": {
+    "mint": "22UBbARWKNHpTvDK7jYGJts9FgyurHfjMujwbjuJ7zK4",
+    "first_seen": "2026-12-19T10:19:59.658288+00:00"
+  },
+  "crdpks": {
+    "mint": "CFPrV7EFiqSuy4eh75cAPWYUJ9gLp59G3yY7NQmXhhd2",
+    "first_seen": "2026-12-19T10:20:00.133653+00:00"
+  },
+  "glmb": {
+    "mint": "9Covw8gPxQc3kfr3HVLFestn94JqaBTJ86XEMrbeKSwd",
+    "first_seen": "2026-12-19T10:20:00.542165+00:00"
+  },
+  "megavibe": {
+    "mint": "87f3UNKu5jc5ShPYScJDJruvtVgS1yLQ1vN9u6h93R5t",
+    "first_seen": "2026-12-19T10:20:01.286068+00:00"
+  },
+  "santarally": {
+    "mint": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
+    "first_seen": "2026-12-19T10:20:05.503816+00:00"
+  },
+  "mittens": {
+    "mint": "Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump",
+    "first_seen": "2026-12-19T10:20:07.737187+00:00"
   }
 }
