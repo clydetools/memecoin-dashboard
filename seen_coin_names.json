@@ -84070,5 +84070,29 @@
   "clavicul": {
     "mint": "7z8bn1AkmfX6qKfYWgKVPgMfL6j58qdVVLFQnje5cjw3",
     "first_seen": "2026-12-19T01:30:06.324526+00:00"
+  },
+  "chris": {
+    "mint": "AoS28oAxP2MMEu7R4hHQ8F4MZKCxSru4LHVB8rX9pump",
+    "first_seen": "2026-12-19T01:39:59.136511+00:00"
+  },
+  "tumblecat": {
+    "mint": "DcoopzDN4oAVZLwZt4WupRRupDfaGNaVaybruRX2pump",
+    "first_seen": "2026-12-19T01:40:01.076090+00:00"
+  },
+  "fhcon": {
+    "mint": "6REcN1UByHha1hhXVeVrX48oPiviQxLYpquZ4nzVBKQ1",
+    "first_seen": "2026-12-19T01:40:01.589951+00:00"
+  },
+  "zrnth": {
+    "mint": "wckvMdn5S9RQVG57QyPcJHwQ3fhkRvNjda72j3jgLeJ",
+    "first_seen": "2026-12-19T01:40:03.082259+00:00"
+  },
+  "rattlesnake": {
+    "mint": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
+    "first_seen": "2026-12-19T01:40:07.548620+00:00"
+  },
+  "mitsuki": {
+    "mint": "5b3gWWxBvuaTY4tWd4RZhtXLAFeM3LFCMB2SrvUwzcaK",
+    "first_seen": "2026-12-19T01:40:08.718564+00:00"
   }
 }
