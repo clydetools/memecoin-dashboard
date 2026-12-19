@@ -83850,5 +83850,21 @@
   "thor": {
     "mint": "DLq5k1fNx1VfEaA7qpbFD3MDM7sjoWxpE8mGEcQUGq5M",
     "first_seen": "2026-12-18T23:50:23.807294+00:00"
+  },
+  "shao": {
+    "mint": "DtPZeDKhEa7MMAujcnkvZEBo37JFxRsDZzAMWxtepump",
+    "first_seen": "2026-12-18T23:59:58.735744+00:00"
+  },
+  "orbbbs": {
+    "mint": "GmVe8jiP3n7WijWHE6AdorS5RCyNzW7Pm7NzCQLzc2mm",
+    "first_seen": "2026-12-18T23:59:59.232470+00:00"
+  },
+  "mlbx": {
+    "mint": "D9M5rvsD2TR6gCQN84FWXAQEcJuCLZBH6Z3m6LrXcC2Q",
+    "first_seen": "2026-12-19T00:00:00.464910+00:00"
+  },
+  "luzia": {
+    "mint": "4oDWJgBbvmmf35ZVDyAs5QFP6dzTya7AkXjA3ZHmpump",
+    "first_seen": "2026-12-19T00:00:07.509700+00:00"
   }
 }
