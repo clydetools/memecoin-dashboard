@@ -84490,5 +84490,33 @@
   "orbmpbn": {
     "mint": "GMcywQt4w58Y5TubsjzRmz36SeRnMCRh63fiqy6nPRe8",
     "first_seen": "2026-12-19T04:49:59.589003+00:00"
+  },
+  "notbike": {
+    "mint": "7sP4ZKoM3rKpNgpGQVuXboK9AGjcfx7RMvTi63ispump",
+    "first_seen": "2026-12-19T04:59:57.183228+00:00"
+  },
+  "homerpc": {
+    "mint": "ETqqwCtLQqHCoH6bxKx4uCnDtzWW4PL3kphFi19Hpump",
+    "first_seen": "2026-12-19T04:59:58.481372+00:00"
+  },
+  "pokemoey9": {
+    "mint": "HgdmZ3EF1BNx391bp8oicasvF6MDhUtiRqsKqJbmpump",
+    "first_seen": "2026-12-19T04:59:59.521189+00:00"
+  },
+  "ufg": {
+    "mint": "98jzL7ViUoiBZKhzYjQCwhfPDTJzxtg8ExsgmQqcmeGc",
+    "first_seen": "2026-12-19T05:00:00.568951+00:00"
+  },
+  "sobnallah": {
+    "mint": "7VaX9wSdxhz9CqYF71YCUQ6V79MUaRg7WCgroZkQpump",
+    "first_seen": "2026-12-19T05:00:01.143763+00:00"
+  },
+  "balo": {
+    "mint": "SmwyvBYTUWzTMG9cAc9PaPXHpubF3jHJtgNv6U7Etfx",
+    "first_seen": "2026-12-19T05:00:01.694853+00:00"
+  },
+  "supergeorg": {
+    "mint": "CQFefByDVUhsfVHRFE2h5UGCyKDc5WZAbeTayf9QFUZB",
+    "first_seen": "2026-12-19T05:00:06.764821+00:00"
   }
 }
