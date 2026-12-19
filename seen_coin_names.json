@@ -83866,5 +83866,29 @@
   "luzia": {
     "mint": "4oDWJgBbvmmf35ZVDyAs5QFP6dzTya7AkXjA3ZHmpump",
     "first_seen": "2026-12-19T00:00:07.509700+00:00"
+  },
+  "faucets": {
+    "mint": "DbTGFEMKCJbHrbcGnnmyC8STMQSjEpXcaXPGfGBQ2kqC",
+    "first_seen": "2026-12-19T00:09:58.969164+00:00"
+  },
+  "beyond": {
+    "mint": "2Q1Etwp43AvrtSnWJD224yPc5c3fhbm8UDFVzygNpump",
+    "first_seen": "2026-12-19T00:09:59.688966+00:00"
+  },
+  "prplpl": {
+    "mint": "8rAtvfLrn67zsXFEHeLcPVq6xj3hfksHWy5mGwogwZ17",
+    "first_seen": "2026-12-19T00:10:00.760244+00:00"
+  },
+  "mibvy": {
+    "mint": "39KMp9Q4i71N6prK28W8B6z8EPazLpTWkRSkk3oMbugS",
+    "first_seen": "2026-12-19T00:10:01.167401+00:00"
+  },
+  "gtshq": {
+    "mint": "CtRv9Tm8kU1J8KMmv2iCm22kPGgnWTnmiauGGdYNfa5P",
+    "first_seen": "2026-12-19T00:10:01.540785+00:00"
+  },
+  "angels": {
+    "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+    "first_seen": "2026-12-19T00:10:05.760825+00:00"
   }
 }
