@@ -86522,5 +86522,37 @@
   "basissol": {
     "mint": "4aZs8kjHXyW63V2Zdhq8nijE7oUvp1FaHPRyyq3i1LCy",
     "first_seen": "2026-12-19T21:30:09.208935+00:00"
+  },
+  "douchebag": {
+    "mint": "DNvcYarnFcW89BKYYnz5gx8egAGptr3mnne7WQB2pump",
+    "first_seen": "2026-12-19T21:40:00.540021+00:00"
+  },
+  "pumppairs": {
+    "mint": "Ds8sTAsgb7hS912jaWs1qwDm8DS5s8PMqaNpFS9cpump",
+    "first_seen": "2026-12-19T21:40:01.595554+00:00"
+  },
+  "vombat": {
+    "mint": "ArtFMcTbAeTP6duHakxKCghsaFcm8zCs92aeJ7ECpump",
+    "first_seen": "2026-12-19T21:40:02.161452+00:00"
+  },
+  "liocat": {
+    "mint": "3inWVA6Vvk5Ti4S8TKzfktkni9NzUinP5ALW79nnpump",
+    "first_seen": "2026-12-19T21:40:02.701892+00:00"
+  },
+  "sunnyfox": {
+    "mint": "EZGQCNiBAKa22g9jWhG2fueWVsAnSVsLrnsCHNwLqNjJ",
+    "first_seen": "2026-12-19T21:40:03.740789+00:00"
+  },
+  "mrzrwy": {
+    "mint": "CYFgpVyPHWsUVUF5NfJcyqoUnPNVYshPYRXJGjzcD3rT",
+    "first_seen": "2026-12-19T21:40:05.271230+00:00"
+  },
+  "santapepe": {
+    "mint": "CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump",
+    "first_seen": "2026-12-19T21:40:09.809047+00:00"
+  },
+  "lcc": {
+    "mint": "7D7rjd5RYZSx3bPYaL2z27Cwx4VJsXqGVQM3kDfHuxSS",
+    "first_seen": "2026-12-19T21:40:10.680523+00:00"
   }
 }
