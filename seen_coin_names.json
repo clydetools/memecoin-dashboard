@@ -85674,5 +85674,105 @@
   "humanity": {
     "mint": "45u2KxahsD8oD4SGgNyGzrvZw6SBK1MgaxVJ8REnpump",
     "first_seen": "2026-12-19T14:30:03.604642+00:00"
+  },
+  "pslpad": {
+    "mint": "E8HNkTkTNr5qCTjwMaANH5tZF88MtZwzmNkbTTjUpump",
+    "first_seen": "2026-12-19T14:40:00.359515+00:00"
+  },
+  "tarc": {
+    "mint": "CZDv5eEaJXHTArmvZZJLLxvFwajuH9gjXUx7mYsxFrVX",
+    "first_seen": "2026-12-19T14:40:01.847425+00:00"
+  },
+  "norsal": {
+    "mint": "4h9TWz2SefqPw3FxQnZSQxhAfQtfN85d5xZbrmvVii3u",
+    "first_seen": "2026-12-19T14:40:02.401122+00:00"
+  },
+  "fropuf": {
+    "mint": "FWv9aPff2T513cYATR6ww9yXP8jTLVuMzY8T1tBAMVCs",
+    "first_seen": "2026-12-19T14:40:03.405258+00:00"
+  },
+  "ochsal": {
+    "mint": "PYENHexS3zzHpEnPxA3Wi5puwbh7bHz2W8BoXzLYAPZ",
+    "first_seen": "2026-12-19T14:40:03.942295+00:00"
+  },
+  "jadlan": {
+    "mint": "H4vmy8rSSEaxR6wBnvrTePPeew8SkYiFAExkHcPq6813",
+    "first_seen": "2026-12-19T14:40:04.503086+00:00"
+  },
+  "velmar": {
+    "mint": "9inwhmAgTJW3ccywU3jodmR9JetKcUdiANmmdxZw5QGC",
+    "first_seen": "2026-12-19T14:40:05.004678+00:00"
+  },
+  "frovip": {
+    "mint": "6d4j534EgxF28t7bLQ45tNnC3Ko74VnC8LZqEgKG5yWA",
+    "first_seen": "2026-12-19T14:40:05.535811+00:00"
+  },
+  "ginu": {
+    "mint": "AUGz3D2UJXSJzyc7hiekmj7xFhRAxorG6xQHkfDKpump",
+    "first_seen": "2026-12-19T14:40:06.505127+00:00"
+  },
+  "kesher": {
+    "mint": "BxsAGCUcomvLm52wATKDs3JHa2GMvtBxQMfRTjymvg4g",
+    "first_seen": "2026-12-19T14:40:07.012324+00:00"
+  },
+  "glivip": {
+    "mint": "DMxGBSxhp2GYVLmcq9uz8GoQLmQpvQ3c9Pi2TFtVtKxG",
+    "first_seen": "2026-12-19T14:40:08.064725+00:00"
+  },
+  "rivpuf": {
+    "mint": "8YVuHRWLPdCtxK9xJmmafWCymVz93qZPEWL13X3rD948",
+    "first_seen": "2026-12-19T14:40:08.640675+00:00"
+  },
+  "jadthr": {
+    "mint": "4qLtTEwQSm8mnQpQbfZ8rPxWCMq94zSsPMrkKDuuAE4k",
+    "first_seen": "2026-12-19T14:40:09.194262+00:00"
+  },
+  "jadvip": {
+    "mint": "HyCjiQiWkYFs1yDJQtENmvPJz3HGZikSbbM7wRDd72Eg",
+    "first_seen": "2026-12-19T14:40:09.699181+00:00"
+  },
+  "solinl": {
+    "mint": "3PnQD2WqXNXdv5goQLXcC48btzKttULTGKNcjrjTzNPt",
+    "first_seen": "2026-12-19T14:40:10.232783+00:00"
+  },
+  "quabad": {
+    "mint": "Aeba9dhRtyLZs3LgQLHfGf2CPUDu7HYkuKju9CwZzT8V",
+    "first_seen": "2026-12-19T14:40:10.837847+00:00"
+  },
+  "rivinl": {
+    "mint": "37EKdFHzyX2z7XminiwJ5idj6e11TY9raHuqw4SuKizw",
+    "first_seen": "2026-12-19T14:40:11.853493+00:00"
+  },
+  "zepfal": {
+    "mint": "9JHLSMbkdNQZG6uWFz6tMCx5ez1ywwKvRTDwAACeJasL",
+    "first_seen": "2026-12-19T14:40:12.355669+00:00"
+  },
+  "drivip": {
+    "mint": "2BJhmG5jv9aaUNpeTqEijnb31M4UQgwrajK7Tg8XTuwv",
+    "first_seen": "2026-12-19T14:40:12.905560+00:00"
+  },
+  "jadher": {
+    "mint": "XD4NKaiB4zx4CsDnF3xu6UovrF69boQBobBFuh4q1b8",
+    "first_seen": "2026-12-19T14:40:13.397805+00:00"
+  },
+  "gigwol": {
+    "mint": "HK81MnmNaozUk2akNYi1Bsrh7ufD4AxX8nuLpUCJRVRy",
+    "first_seen": "2026-12-19T14:40:13.881832+00:00"
+  },
+  "neox": {
+    "mint": "ASjsrAHP8ggic2rGWWbTWsJaNAQsNcf3uG98m8ZtWVyL",
+    "first_seen": "2026-12-19T14:40:14.900880+00:00"
+  },
+  "solneb": {
+    "mint": "9ezsQgKRq9BfLwqgWdTXUu7ADaMZ5GeYMwQbubXrnVFm",
+    "first_seen": "2026-12-19T14:40:15.440902+00:00"
+  },
+  "echfox": {
+    "mint": "AcKDzUUFBmy7pKJWtm8pneSPz8DGM5DeYw4ijUuNfdW",
+    "first_seen": "2026-12-19T14:40:15.956417+00:00"
+  },
+  "rivrid": {
+    "mint": "FcVzLoAW1vkHXtFzJ82uVWiF5ExxSLmEciA3fJaZKiNh",
+    "first_seen": "2026-12-19T14:40:16.524417+00:00"
   }
 }
