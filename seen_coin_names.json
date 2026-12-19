@@ -84382,5 +84382,25 @@
   "wibwob": {
     "mint": "4Cakob31c4mAPuvowXZDxcYbpnrdvp8HgyJt3V58Ncri",
     "first_seen": "2026-12-19T03:50:09.242033+00:00"
+  },
+  "santas": {
+    "mint": "HFWyvZTzArZ8j1tWdG58ubYVi44ax993Swjmv7ev3S4d",
+    "first_seen": "2026-12-19T04:00:00.911145+00:00"
+  },
+  "selador": {
+    "mint": "3TnprXbjUpMChfCBttt3Bd8LGQ1uYvVSE6YQcBBDLKxy",
+    "first_seen": "2026-12-19T04:00:02.097481+00:00"
+  },
+  "shuttl29": {
+    "mint": "9D3RTRur35rK3eudc1Wysf4uBLoJZcnM2EwRrnTa8WFB",
+    "first_seen": "2026-12-19T04:00:03.234767+00:00"
+  },
+  "weq": {
+    "mint": "6bvUdjgPX7BHRZm8KY6R1kmcoSjjqTQWMBbcU4s7pump",
+    "first_seen": "2026-12-19T04:00:04.344775+00:00"
+  },
+  "mrsclaus": {
+    "mint": "5mSQYCjbD49ikF4HnaFyyQKHhHSCM4MS4mxA1c465Rz6",
+    "first_seen": "2026-12-19T04:00:09.341407+00:00"
   }
 }
