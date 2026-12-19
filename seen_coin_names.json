@@ -85946,5 +85946,21 @@
   "cbltc": {
     "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
     "first_seen": "2026-12-19T16:40:03.887897+00:00"
+  },
+  "fluffybu": {
+    "mint": "BzXrehYzfxKX11t5z9PHRt9c58So3dqwsnnD2R2KE6z9",
+    "first_seen": "2026-12-19T16:50:16.430345+00:00"
+  },
+  "moruraus": {
+    "mint": "3KKmAQ4sfGf4w3xVArgDkdUwYnGCF5qx7eCJDfLuXzgU",
+    "first_seen": "2026-12-19T16:50:18.255967+00:00"
+  },
+  "nytcoin": {
+    "mint": "FTyvLABcKAyoJPFXG1XW5UwPBQgbkG8g2SxfnXVQvB72",
+    "first_seen": "2026-12-19T16:50:23.253330+00:00"
+  },
+  "squatterco": {
+    "mint": "yNRBaSvoBCQRza6zR7wezJc1iKkkfEHamGgkHFNXNtY",
+    "first_seen": "2026-12-19T16:50:23.315636+00:00"
   }
 }
