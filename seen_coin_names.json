@@ -85006,5 +85006,29 @@
   "pawse": {
     "mint": "F2PyrdSvycfNuXAqXczt12ZzZxTo2mfijKK82Xfv87GS",
     "first_seen": "2026-12-19T09:00:06.818141+00:00"
+  },
+  "lm43": {
+    "mint": "5Y2t16VBLavE8fswXeVeyYmcohCzn67sR8TKkTiCAg9r",
+    "first_seen": "2026-12-19T09:09:56.495884+00:00"
+  },
+  "openultron": {
+    "mint": "9W6sGKnUu5eFUR5S5wLZfTAgVv6JJgiBdE7nK4XBpump",
+    "first_seen": "2026-12-19T09:09:57.606456+00:00"
+  },
+  "eggia": {
+    "mint": "GQvZhC1fPn8kA2hxym71cUcaWM78o8WR9reAwGFz87Ae",
+    "first_seen": "2026-12-19T09:09:58.177191+00:00"
+  },
+  "ukllct": {
+    "mint": "As6n91sctgKRWkojcV1FF8FiZ8Y8p6pCjkmd41xYKf1h",
+    "first_seen": "2026-12-19T09:10:00.320462+00:00"
+  },
+  "aivandal": {
+    "mint": "3uo1uehBC1acersy46g27iMRAZDptJakokq37mNA4ghZ",
+    "first_seen": "2026-12-19T09:10:01.386839+00:00"
+  },
+  "cheegyu": {
+    "mint": "GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS",
+    "first_seen": "2026-12-19T09:10:08.162270+00:00"
   }
 }
