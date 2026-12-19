@@ -84274,5 +84274,21 @@
   "founder": {
     "mint": "2X5WdxYZHgxiDs3g4vXcbY3G8c22PWp5CTrSuiFMFVyq",
     "first_seen": "2026-12-19T03:00:06.524231+00:00"
+  },
+  "cuffem": {
+    "mint": "86HGCbZWLQJNapKaZik9SyUo6TbhFespJNBnBgTipump",
+    "first_seen": "2026-12-19T03:09:59.090011+00:00"
+  },
+  "len98": {
+    "mint": "DR7pp5vq9To3DgKZ339zHmch6h7WnF4WzmkVcoofXh8j",
+    "first_seen": "2026-12-19T03:09:59.850783+00:00"
+  },
+  "bnntll": {
+    "mint": "D1dDcXkV49fBjjpbBPnay1n8DKwB46MWVtxP1FLhuto3",
+    "first_seen": "2026-12-19T03:10:00.262356+00:00"
+  },
+  "hilbert": {
+    "mint": "PNqkuM4Jfapci6AE2x3uwezbotgfG9HJU4rAcryGsvm",
+    "first_seen": "2026-12-19T03:10:08.325946+00:00"
   }
 }
