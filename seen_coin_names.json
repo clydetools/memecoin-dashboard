@@ -84130,5 +84130,33 @@
   "compass": {
     "mint": "7EXCtG12GyUFy9PViZrWQxfCRaweT1bKKK6QQ7j3jttN",
     "first_seen": "2026-12-19T02:00:00.616403+00:00"
+  },
+  "stnksdgs": {
+    "mint": "3gi7UMczVQyfFv6c7933Qhnu49zwyiW1CZzbpyoEukZ9",
+    "first_seen": "2026-12-19T02:09:59.513133+00:00"
+  },
+  "bipenas": {
+    "mint": "92aKQ4Cs8cUP2VfFj8573ama3ADW72DMPVxQtKV6pump",
+    "first_seen": "2026-12-19T02:09:59.969792+00:00"
+  },
+  "insidex": {
+    "mint": "B6ZN535eDLLBDUBzToysYG1uM5P4ViNt5ZQzhUGSpump",
+    "first_seen": "2026-12-19T02:10:00.732531+00:00"
+  },
+  "jor": {
+    "mint": "6aiygdy1rvWYiHc7enVSQgL8PMjdFfQxyXj3U4zsfXmM",
+    "first_seen": "2026-12-19T02:10:01.112879+00:00"
+  },
+  "gbot": {
+    "mint": "9PQZna6UXqjcp98PCm8rc8UHq5pxHqGWp5JK8qC9HZHd",
+    "first_seen": "2026-12-19T02:10:01.541745+00:00"
+  },
+  "leanz": {
+    "mint": "2vP8N2SkgJxPDXWt9mfWwDnZmnCfXK5EDMXDUZRpif69",
+    "first_seen": "2026-12-19T02:10:02.252176+00:00"
+  },
+  "trucado": {
+    "mint": "Ae2pJ8DTszuPosyhGCdbL9AxwfunjaaHeJ1ETCkHjGbh",
+    "first_seen": "2026-12-19T02:10:06.577317+00:00"
   }
 }
