@@ -86378,5 +86378,29 @@
   "kidowner": {
     "mint": "4Uqy45bX7cmAFUnaYgv5ExuxeSSwv3wBRBaQWbUipump",
     "first_seen": "2026-12-19T20:00:03.701928+00:00"
+  },
+  "kudog": {
+    "mint": "3vRZy9ZKBgCXy9AwrbTSoCQUBRnGbhfuvrpjAYJ1pump",
+    "first_seen": "2026-12-19T20:09:54.975292+00:00"
+  },
+  "warr5caf7": {
+    "mint": "CfhfFoWuwcFwyPbPzwg4NDC8VSQPonnAEeB5sMbvPQ8Z",
+    "first_seen": "2026-12-19T20:09:55.393394+00:00"
+  },
+  "yielder": {
+    "mint": "7djs28dma26RWKjzsm8jKxRade5u84fGnMxCRTpdpump",
+    "first_seen": "2026-12-19T20:09:55.780663+00:00"
+  },
+  "99lives": {
+    "mint": "6JwbvgLMQUpTjvb3AmTXZnGQbwYSGedecvT6Lk3xpump",
+    "first_seen": "2026-12-19T20:09:57.290469+00:00"
+  },
+  "mwezi": {
+    "mint": "2aPQ147XPgJP3gsj57cV7nRzjEcdnnQj5FsrskGmpump",
+    "first_seen": "2026-12-19T20:09:57.698058+00:00"
+  },
+  "jackfrost": {
+    "mint": "HbH4NNTpkC2k9SjLVK3zvgN8MDuKW7wRcre3egHkpump",
+    "first_seen": "2026-12-19T20:09:59.651792+00:00"
   }
 }
