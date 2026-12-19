@@ -83890,5 +83890,29 @@
   "angels": {
     "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
     "first_seen": "2026-12-19T00:10:05.760825+00:00"
+  },
+  "sh12": {
+    "mint": "C9XQJ4UVNiRGbAVJgPsfbnF4y4hSq33b1uTLqY6pYxRD",
+    "first_seen": "2026-12-19T00:19:56.294205+00:00"
+  },
+  "qntmbm": {
+    "mint": "FJDmzryzj66E2t3qpdDAzmqwG9PcrN8o3qXQJoD3YoTm",
+    "first_seen": "2026-12-19T00:19:56.865463+00:00"
+  },
+  "nov": {
+    "mint": "HQhL7PUQ5GfRRGEoNXPD7pXD9diyGSeCseLiVNuN9KTR",
+    "first_seen": "2026-12-19T00:19:57.351989+00:00"
+  },
+  "bigmeow": {
+    "mint": "As9SoFQjJKjYKuwmb26xDekv2D76XC9LjDp8bwYUpump",
+    "first_seen": "2026-12-19T00:19:58.274832+00:00"
+  },
+  "braveroc": {
+    "mint": "9YDfiYDkkxJZMBuri72vJprpd7xqFJPz4dpVHQxwkJt4",
+    "first_seen": "2026-12-19T00:19:58.934462+00:00"
+  },
+  "t100": {
+    "mint": "Hew6SQeSMC2Hc3nKh61gfLPWf2dy3rZRsud1qd1LbRHt",
+    "first_seen": "2026-12-19T00:20:03.375464+00:00"
   }
 }
