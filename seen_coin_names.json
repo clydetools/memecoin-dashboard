@@ -83934,5 +83934,29 @@
   "biscuit": {
     "mint": "8XiVyXyhaPosV9mK52TD1JUvbTNeGRvjnhSQcMC1pump",
     "first_seen": "2026-12-19T00:30:26.014965+00:00"
+  },
+  "zonnon": {
+    "mint": "9Z9W3494h1XRbJNxKS5gvJdS14V2HmGcQrVVw4YMpump",
+    "first_seen": "2026-12-19T00:40:02.864599+00:00"
+  },
+  "ightz": {
+    "mint": "BanKF3T5D6Q1H79WgdbzMKUkpPCEZveRj9mrgeoNEmLP",
+    "first_seen": "2026-12-19T00:40:03.491859+00:00"
+  },
+  "bogi": {
+    "mint": "819rCEUskNVjfWAdfeLv8WQtdL9UAitGWCNyVMPKpump",
+    "first_seen": "2026-12-19T00:40:04.078467+00:00"
+  },
+  "above": {
+    "mint": "8S7CYTf8KqtYuqVroF5MiXucBEFwaUDWxEzufG6n4CtH",
+    "first_seen": "2026-12-19T00:40:04.637471+00:00"
+  },
+  "memenews": {
+    "mint": "GQCo8azXDsLAmVG16GyoZ1ndczpsoSFBEVuPmKNg6heN",
+    "first_seen": "2026-12-19T00:40:05.257940+00:00"
+  },
+  "solblox": {
+    "mint": "8uyYDVnk36LHFc3MS1y7s5eoV6PaNrM256hCogwRSYJq",
+    "first_seen": "2026-12-19T00:40:11.975567+00:00"
   }
 }
