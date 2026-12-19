@@ -86494,5 +86494,33 @@
   "imago": {
     "mint": "ExpFyEkMxSxHBK6ZaHpD5X8yKHnyHthViVMEhro8pump",
     "first_seen": "2026-12-19T21:20:06.159070+00:00"
+  },
+  "fmlcc": {
+    "mint": "FAV3SvTKMHgKabZuUGCBv4nHmGjvTCaYHzgYcRbLwvAU",
+    "first_seen": "2026-12-19T21:30:00.139656+00:00"
+  },
+  "gyb": {
+    "mint": "GBF6fDXhvQyWP179DASqUjVyYZr4wmjDtpyuS55Bpump",
+    "first_seen": "2026-12-19T21:30:01.112726+00:00"
+  },
+  "gnn": {
+    "mint": "GnFd6uhjP3g5pvXS1QJL6d4Z9D3Mj38y3WJRPY7fpump",
+    "first_seen": "2026-12-19T21:30:02.024664+00:00"
+  },
+  "fmc": {
+    "mint": "AiEBAt7MFVP1cuhEypUdFAuDQNRq2fPSbHo4nidqpump",
+    "first_seen": "2026-12-19T21:30:02.938274+00:00"
+  },
+  "nethack": {
+    "mint": "CKapJQsHAde9mdtQC29nWBpbaDZ1VVY5meLEJtXUyvha",
+    "first_seen": "2026-12-19T21:30:03.429208+00:00"
+  },
+  "hackerinu": {
+    "mint": "6mEvYdk9XkcfekGkdjxd6FtPxP8XyboLqrcwsKAdpump",
+    "first_seen": "2026-12-19T21:30:09.123549+00:00"
+  },
+  "basissol": {
+    "mint": "4aZs8kjHXyW63V2Zdhq8nijE7oUvp1FaHPRyyq3i1LCy",
+    "first_seen": "2026-12-19T21:30:09.208935+00:00"
   }
 }
