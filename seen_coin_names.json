@@ -85526,5 +85526,13 @@
   "harambot": {
     "mint": "HqLvE433zoum7bJ6eK5MVwUmnuyDmWKRv263CVxoE8sp",
     "first_seen": "2026-12-19T12:40:04.688821+00:00"
+  },
+  "itis": {
+    "mint": "5VF1HaeHMQfcM4LicQ1Qt4BetXjbFgND2tt6Chac77tB",
+    "first_seen": "2026-12-19T12:50:00.603778+00:00"
+  },
+  "sape": {
+    "mint": "EWo5noYoNScqPmXBX5ikVhNKkwL44i9mYQHQYnVKo5Qf",
+    "first_seen": "2026-12-19T12:50:05.750151+00:00"
   }
 }
