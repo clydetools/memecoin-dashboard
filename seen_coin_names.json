@@ -85482,5 +85482,21 @@
   "inutility": {
     "mint": "kT8Hd1YZvwPse9VfrHYzAcHoyPgQ8YFHTFwrfrGtBuK",
     "first_seen": "2026-12-19T12:10:07.400584+00:00"
+  },
+  "ziman": {
+    "mint": "DLrNLYDYXSvbwToBgEZr2j5BKvtdqDKxLHbkFRrJMbzS",
+    "first_seen": "2026-12-19T12:20:01.930376+00:00"
+  },
+  "plsbuy": {
+    "mint": "DWcahrWgvEjjUF9CR1raofcDqyYufNjhbtFK95SSpump",
+    "first_seen": "2026-12-19T12:20:02.932785+00:00"
+  },
+  "shitbox": {
+    "mint": "GUP4ZArk6gqr87mpEALZhKmWtfVRrEGzVF2Qjgojpump",
+    "first_seen": "2026-12-19T12:20:03.844890+00:00"
+  },
+  "harma": {
+    "mint": "EWfohwP2Vwr2Xg3wrWkEHWKGEFyJvfLRvzZefQB4ZZPo",
+    "first_seen": "2026-12-19T12:20:04.378233+00:00"
   }
 }
