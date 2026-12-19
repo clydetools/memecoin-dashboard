@@ -84530,5 +84530,13 @@
   "robmas": {
     "mint": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
     "first_seen": "2026-12-19T05:10:04.762399+00:00"
+  },
+  "wwcat": {
+    "mint": "BkjX4pSUZPKvvEchyqVRVfS2HkGUPVEmzjwdY6nwE2ki",
+    "first_seen": "2026-12-19T05:19:58.192698+00:00"
+  },
+  "politico": {
+    "mint": "HG5MERqxpRZUtKoumoB3FXBKAsMVxT8JioFyNAdpump",
+    "first_seen": "2026-12-19T05:19:58.902569+00:00"
   }
 }
