@@ -86410,5 +86410,21 @@
   "melaniapeace": {
     "mint": "7rLHNBR9g4Q9rb8bp6SgyxtawJREmamcEf6QUKHipump",
     "first_seen": "2026-12-19T20:20:04.993303+00:00"
+  },
+  "poopbench": {
+    "mint": "7TN4vZ2itr1TiqyJKFM1MQcGCoz5ndHmL8qgbBCBVNRW",
+    "first_seen": "2026-12-19T20:29:58.712964+00:00"
+  },
+  "appubot": {
+    "mint": "CEqTG2vsDQ7rn3Mvk14HqWnXxsaKKg534Br4h6tMpump",
+    "first_seen": "2026-12-19T20:30:00.892148+00:00"
+  },
+  "pen2": {
+    "mint": "DDqXhmW6rVs9mrY5A8MUDJeNdzqb85QXFLGQwKDBpump",
+    "first_seen": "2026-12-19T20:30:01.409366+00:00"
+  },
+  "kruise": {
+    "mint": "3maFYbqwyqyRDjQMo5zCQdZw5JupfFQvX69fp96HsAxD",
+    "first_seen": "2026-12-19T20:30:05.953478+00:00"
   }
 }
