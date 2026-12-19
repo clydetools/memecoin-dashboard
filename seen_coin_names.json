@@ -84406,5 +84406,29 @@
   "trnc": {
     "mint": "AYFmM7rd2m7yoJYMnNwPwFjLDxPwgB6Bzg2NvAjmsgN9",
     "first_seen": "2026-12-19T04:09:56.542960+00:00"
+  },
+  "chilldeer": {
+    "mint": "6XK4z2rR7hErfsutUZAQkDMZUFbf6gyVKTuJZHbqpump",
+    "first_seen": "2026-12-19T04:19:58.315079+00:00"
+  },
+  "dmct": {
+    "mint": "Go6oNCgB4JUWuYXNbhVXvwTG848bpxcKY4fBxwih4BJr",
+    "first_seen": "2026-12-19T04:19:58.773239+00:00"
+  },
+  "decembear": {
+    "mint": "7FP7n8SBz5MjjzkGMQGjssnTLvrDWinpDWjXUMunpump",
+    "first_seen": "2026-12-19T04:19:59.215147+00:00"
+  },
+  "moonghos": {
+    "mint": "CD4PCJQzW2fYPw8RNNsEnb6grP9HC7U2s6zATdsxnNzB",
+    "first_seen": "2026-12-19T04:19:59.665120+00:00"
+  },
+  "lemonpink": {
+    "mint": "7JdZbKwnV2zA9pKhPFCWM3ETFPX2mZfGExqJqn5Mpump",
+    "first_seen": "2026-12-19T04:20:00.120781+00:00"
+  },
+  "dynamo20": {
+    "mint": "4yFk6BYCwXaAQ83mMs5a7rKFXcTd1pBNbmuj6ebojkd",
+    "first_seen": "2026-12-19T04:20:00.567805+00:00"
   }
 }
