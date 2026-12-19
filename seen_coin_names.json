@@ -85394,5 +85394,21 @@
   "jujutsu": {
     "mint": "cHGBP3UmWK6MJCbgr5LYJ83t1kNyecCYGmufCGJqFaq",
     "first_seen": "2026-12-19T10:59:59.669471+00:00"
+  },
+  "frostyle": {
+    "mint": "DSvjAyhW8BASs9jat3DMfatY3VZPViKamVSq3Y86NuBL",
+    "first_seen": "2026-12-19T11:09:59.002147+00:00"
+  },
+  "jlt": {
+    "mint": "61rig6szstJDSqfzL3gwAjohDZBBrpuZGJhprwPQ7pV6",
+    "first_seen": "2026-12-19T11:09:59.413681+00:00"
+  },
+  "bingmas": {
+    "mint": "4dEgfE6fDoTBZUYF8Y9RxtDmWZqtbfaj8dVbLWuGpump",
+    "first_seen": "2026-12-19T11:10:00.170571+00:00"
+  },
+  "bolide": {
+    "mint": "6CsTH2W3Lx6E7m5qpWcNSJwfPYPWnBLtinEKThsbpump",
+    "first_seen": "2026-12-19T11:10:06.464290+00:00"
   }
 }
