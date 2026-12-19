@@ -84814,5 +84814,33 @@
   "ea": {
     "mint": "4savukFGFYiCstBJXhDLfd9zBPwyBzNBaMHah2566UVN",
     "first_seen": "2026-12-19T07:40:04.257432+00:00"
+  },
+  "finch": {
+    "mint": "FVbdWaNJFHNfbKaCD2WzAfgW7xXw1G4ysvNfnScNpump",
+    "first_seen": "2026-12-19T07:49:57.077235+00:00"
+  },
+  "rin": {
+    "mint": "78GDTwQardCAggv4ooNEUrZPRe87mM5gao1m3DKSpump",
+    "first_seen": "2026-12-19T07:49:57.497690+00:00"
+  },
+  "sylvain340": {
+    "mint": "Bu9uezEtdWWZ6Na7aBMFvU2CWwkC3wPvKuXh3U2PLfLy",
+    "first_seen": "2026-12-19T07:49:58.262324+00:00"
+  },
+  "comics": {
+    "mint": "74eVWmAd95WrmfaL7MY2GjChazkgHoKfWQvgghjppump",
+    "first_seen": "2026-12-19T07:49:58.742267+00:00"
+  },
+  "vszghs": {
+    "mint": "G7JeSQiKHkJV7gAS4ipjUj5aLyYn455pQmAtG32rXYbB",
+    "first_seen": "2026-12-19T07:49:59.159378+00:00"
+  },
+  "q48": {
+    "mint": "3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump",
+    "first_seen": "2026-12-19T07:50:03.546151+00:00"
+  },
+  "obscura": {
+    "mint": "4xsxVRcNYqEsjXrS3nrKoLAzHFJ5AKmML4W234JNKTJ1",
+    "first_seen": "2026-12-19T07:50:04.078632+00:00"
   }
 }
