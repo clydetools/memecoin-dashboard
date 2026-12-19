@@ -85498,5 +85498,21 @@
   "harma": {
     "mint": "EWfohwP2Vwr2Xg3wrWkEHWKGEFyJvfLRvzZefQB4ZZPo",
     "first_seen": "2026-12-19T12:20:04.378233+00:00"
+  },
+  "gpr": {
+    "mint": "J8NDPNWTQHHJgcL8AfkY18hNu2nrZEwCSzdLcQrCBGR2",
+    "first_seen": "2026-12-19T12:30:00.213925+00:00"
+  },
+  "sntkll": {
+    "mint": "4GknRx1yJudoAJcZwm1QkApEvVv8CjBEBzMpBbwpa71p",
+    "first_seen": "2026-12-19T12:30:01.792956+00:00"
+  },
+  "lmnmr": {
+    "mint": "6AYASysnifyL5qhjwdhLDNw1DiJpHMNBkXMWS9Q6Z5tF",
+    "first_seen": "2026-12-19T12:30:02.340769+00:00"
+  },
+  "gf": {
+    "mint": "BBjuCUHpH23yaKmRQmeBpb17gtHyr843Am5JPsSbL63x",
+    "first_seen": "2026-12-19T12:30:02.876553+00:00"
   }
 }
