@@ -84250,5 +84250,29 @@
   "batteryx": {
     "mint": "BVZ567JLq4ytB7xYGZHs6GmHbLzQTG761ELxCSGMXQmj",
     "first_seen": "2026-12-19T02:50:00.917389+00:00"
+  },
+  "sshj": {
+    "mint": "5EmUsUu4UXhrB6yph7RTyycABiKYJ24e3h3DqhpuU7Me",
+    "first_seen": "2026-12-19T02:59:58.201166+00:00"
+  },
+  "uh": {
+    "mint": "Cpzc1W8qK5CkfDH4wVXBF6HCikDuB8BWg386v2iz3D38",
+    "first_seen": "2026-12-19T02:59:58.672843+00:00"
+  },
+  "nebulax": {
+    "mint": "Cp7n6H888qfM6XYMqhWg3sEv3n9M3Jdf3WXnB5NZ3vEN",
+    "first_seen": "2026-12-19T02:59:59.542759+00:00"
+  },
+  "lmmlpr": {
+    "mint": "FK3JJnnq2epEP6gvt2xtt93FviTCWF8MwLEsbnow9hwM",
+    "first_seen": "2026-12-19T03:00:00.702939+00:00"
+  },
+  "geminihel": {
+    "mint": "HeW9KMwjYW5P7rkSbRdtCaD6B8tko8FUWNEcQMqdKMJf",
+    "first_seen": "2026-12-19T03:00:06.247015+00:00"
+  },
+  "founder": {
+    "mint": "2X5WdxYZHgxiDs3g4vXcbY3G8c22PWp5CTrSuiFMFVyq",
+    "first_seen": "2026-12-19T03:00:06.524231+00:00"
   }
 }
