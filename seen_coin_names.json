@@ -85534,5 +85534,13 @@
   "sape": {
     "mint": "EWo5noYoNScqPmXBX5ikVhNKkwL44i9mYQHQYnVKo5Qf",
     "first_seen": "2026-12-19T12:50:05.750151+00:00"
+  },
+  "soalna": {
+    "mint": "HpNoCpWi1m9mbNA2BRwSLigJ1GPXYC1tjvVwfr1hpump",
+    "first_seen": "2026-12-19T13:00:00.921345+00:00"
+  },
+  "mldsa44": {
+    "mint": "EigjvJXtYm2ndnCdqmXDsz6KJ97YseoBXb9Y96pxGM8E",
+    "first_seen": "2026-12-19T13:00:03.124242+00:00"
   }
 }
