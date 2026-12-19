@@ -86694,5 +86694,21 @@
   "ugos": {
     "mint": "9L7KdiwsMpXcYMxvgAh9DCR1sW5cLttdEYJAXpVJoZMJ",
     "first_seen": "2026-12-19T23:10:10.611443+00:00"
+  },
+  "cryptoti": {
+    "mint": "9SFexfU38a7mP6bu5J7Xj5EagbUvMvgAcX4ozNLAGKnQ",
+    "first_seen": "2026-12-19T23:19:59.312812+00:00"
+  },
+  "suburbia": {
+    "mint": "8h6CYQT34L78xZMAPkeBQw79MLd6EmfYvCUTpoVMUdKB",
+    "first_seen": "2026-12-19T23:20:00.273258+00:00"
+  },
+  "shovel": {
+    "mint": "9b766eYUY3XG9kLpHapxthasGTWRSkkJuv8ZU19n5SrZ",
+    "first_seen": "2026-12-19T23:20:01.588843+00:00"
+  },
+  "stonkmas": {
+    "mint": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
+    "first_seen": "2026-12-19T23:20:10.390180+00:00"
   }
 }
