@@ -86338,5 +86338,33 @@
   "knox": {
     "mint": "D6FBdrVoSW2Mw67whNrLX2FiFXDTbPqPRyxh16p74aep",
     "first_seen": "2026-12-19T19:40:09.451215+00:00"
+  },
+  "degeys": {
+    "mint": "iZHh9FrsTGZUmNiKp5HDVSft9jB7j4NS64GqyRv6eYo",
+    "first_seen": "2026-12-19T19:49:58.894738+00:00"
+  },
+  "plunder": {
+    "mint": "DJnn8byTu17NgPMbWfivoxTNrh7wxKr7aj3P6S5Tpump",
+    "first_seen": "2026-12-19T19:49:59.466511+00:00"
+  },
+  "glmp": {
+    "mint": "xUpBwXU6VFdTjPqq4vQbTCq1pvEoCcQTo2XmnzHV4oJ",
+    "first_seen": "2026-12-19T19:50:00.536319+00:00"
+  },
+  "sunnycap": {
+    "mint": "3XuDRcVaG7c7rrqEArdK7CufChV1BgnTGek9Qo9g2hvx",
+    "first_seen": "2026-12-19T19:50:02.603360+00:00"
+  },
+  "xmascoin": {
+    "mint": "GcWFkuR3jKzUyRqVzPcXQuVHaco9334cbNr9rXugpump",
+    "first_seen": "2026-12-19T19:50:07.233188+00:00"
+  },
+  "ratx": {
+    "mint": "6NDJtvGXBgsPE5xBDRYjoePkWxNrR5nm36cspjkMpump",
+    "first_seen": "2026-12-19T19:50:07.741168+00:00"
+  },
+  "lamport": {
+    "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+    "first_seen": "2026-12-19T19:50:09.582911+00:00"
   }
 }
