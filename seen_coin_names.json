@@ -85602,5 +85602,17 @@
   "merrychri": {
     "mint": "3awY4RDJWZpK4NnX26rXwpEoy4LmuBHHuDbW49knZcVe",
     "first_seen": "2026-12-19T13:30:06.581698+00:00"
+  },
+  "taya": {
+    "mint": "9XF2uppGsLaRzsm4Mx7hHCeiBJHTwJEYriy3uunKpump",
+    "first_seen": "2026-12-19T13:40:00.279493+00:00"
+  },
+  "spoiler": {
+    "mint": "DVGCmXRwWutGoyMZSbQv17sY94LZfKvrnF6FJSGcpump",
+    "first_seen": "2026-12-19T13:40:02.083765+00:00"
+  },
+  "ceideon": {
+    "mint": "4sbj2TSdANDko8WwZkFnJ3RtKAJvqZS69fzcoXx4576S",
+    "first_seen": "2026-12-19T13:40:06.558998+00:00"
   }
 }
