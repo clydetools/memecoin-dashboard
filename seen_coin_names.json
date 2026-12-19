@@ -86630,5 +86630,33 @@
   "2he": {
     "mint": "5yYn4ztYur7sTQ28VLfwXmxCwag1hq5ZhF6KbLqnk4Fn",
     "first_seen": "2026-12-19T22:30:06.711484+00:00"
+  },
+  "toastle": {
+    "mint": "7dFCRisj5Fduss4e3MTPNySzHhVy7WDGggEK5c4HKyED",
+    "first_seen": "2026-12-19T22:39:56.742352+00:00"
+  },
+  "theplan": {
+    "mint": "AmsJA84ecg25f144154RWXsuaao7aZttKFRooVEHpump",
+    "first_seen": "2026-12-19T22:39:57.243223+00:00"
+  },
+  "mutant": {
+    "mint": "G1GBFyGxxrLpaDK16XENX2cH3xfFecK7F7LkgEGcpump",
+    "first_seen": "2026-12-19T22:39:58.211469+00:00"
+  },
+  "quelnk": {
+    "mint": "A5sNV5kEHBrkPncwLGTSN7rfHNs5wrFe7qXZWQ9SJd5",
+    "first_seen": "2026-12-19T22:39:59.556407+00:00"
+  },
+  "rovers": {
+    "mint": "Cawg7p9iUM57i9uiqTtVxHpCEtRxcpsXHYQYz6hwT8rs",
+    "first_seen": "2026-12-19T22:40:04.010411+00:00"
+  },
+  "satl": {
+    "mint": "4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump",
+    "first_seen": "2026-12-19T22:40:04.105154+00:00"
+  },
+  "spcxdrop": {
+    "mint": "AkkvBceLZvbnnwRLrAktkw2vuZRFCVuTDgZFrss3pump",
+    "first_seen": "2026-12-19T22:40:04.765794+00:00"
   }
 }
