@@ -86710,5 +86710,21 @@
   "stonkmas": {
     "mint": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
     "first_seen": "2026-12-19T23:20:10.390180+00:00"
+  },
+  "lgnd": {
+    "mint": "A65N213Gy2a7N9Hxmc4Mg5SRv3A6hV4rbfhEFwpxktcR",
+    "first_seen": "2026-12-19T23:30:00.761743+00:00"
+  },
+  "satinuita": {
+    "mint": "EypQPqTVgKeWKveppjSs9bmLvzyFgQF3TAmMua2tFRoU",
+    "first_seen": "2026-12-19T23:30:01.890438+00:00"
+  },
+  "pepechan": {
+    "mint": "CbpkEXq9y3ZcELA8zYwoyPgCzSFEo2f1BDLHVc8ZYqAz",
+    "first_seen": "2026-12-19T23:30:02.545227+00:00"
+  },
+  "selth": {
+    "mint": "5NHMuJRVzNdVEJL9bvYKeVKQdR6r43DLu5jvj4NVYgTG",
+    "first_seen": "2026-12-19T23:30:03.184285+00:00"
   }
 }
