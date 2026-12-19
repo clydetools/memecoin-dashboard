@@ -84790,5 +84790,13 @@
   "sohi": {
     "mint": "91mPycsjL3b44MDCqygLVm5DmRAQTFtXz8WKpinMjyWj",
     "first_seen": "2026-12-19T07:20:07.119277+00:00"
+  },
+  "frgttp": {
+    "mint": "FPUpJU4zGBAzqouqUqd1aHv66EBP1Ya8LqFjQXBXSY8p",
+    "first_seen": "2026-12-19T07:30:02.106727+00:00"
+  },
+  "grnl": {
+    "mint": "7C7tQuGuerYNYqVPnpn4qEtdB3GZzALMi67QacAUd438",
+    "first_seen": "2026-12-19T07:30:03.319815+00:00"
   }
 }
