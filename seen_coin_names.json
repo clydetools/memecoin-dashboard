@@ -83974,5 +83974,33 @@
   "shonen": {
     "mint": "26kdGE8XQ5sHG378GPRzB8akZmKZWfA1qrFab5KmNUUg",
     "first_seen": "2026-12-19T00:50:04.176178+00:00"
+  },
+  "las72": {
+    "mint": "5LFTPqADi44C5GjseUcYZ7YDgpeV7F87x6XbbHKBYzjz",
+    "first_seen": "2026-12-19T00:59:58.948686+00:00"
+  },
+  "capuchin": {
+    "mint": "GfJWiFEvT2yppzdAjvLvCeysAzkHRhTdTBBnwb6Ypump",
+    "first_seen": "2026-12-19T00:59:59.591336+00:00"
+  },
+  "tencrs": {
+    "mint": "D5mC5SyTtFq7DwceGSSjvCXAh8anjAaQEKFHUaCupump",
+    "first_seen": "2026-12-19T01:00:00.717930+00:00"
+  },
+  "flflbl": {
+    "mint": "DwnLepta91a66pgb2B368yEG51n7PjPtkGY349dwpnJ6",
+    "first_seen": "2026-12-19T01:00:01.228515+00:00"
+  },
+  "tinyling": {
+    "mint": "Dspxa28Wp4ptx7E33Xj7qQmVoZkrPgvd7P1E7yYN5DJ9",
+    "first_seen": "2026-12-19T01:00:02.357132+00:00"
+  },
+  "wbl": {
+    "mint": "BTdkt1vrx8S9DsrAR5JGp5HKsV2goeXmqPyuiehDweKx",
+    "first_seen": "2026-12-19T01:00:02.927244+00:00"
+  },
+  "btt": {
+    "mint": "5rmH3DjNRvuDPgsyckkVpbGHXsf6uQ6SPaSUqUJjGxzR",
+    "first_seen": "2026-12-19T01:00:03.460501+00:00"
   }
 }
