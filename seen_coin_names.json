@@ -85514,5 +85514,17 @@
   "gf": {
     "mint": "BBjuCUHpH23yaKmRQmeBpb17gtHyr843Am5JPsSbL63x",
     "first_seen": "2026-12-19T12:30:02.876553+00:00"
+  },
+  "frdhd": {
+    "mint": "Dw432pXMrj7xeQi2BP4Se3X5CvMo1bzRM6Am1cnj3zee",
+    "first_seen": "2026-12-19T12:39:59.964332+00:00"
+  },
+  "moonratia": {
+    "mint": "B9XSTbCccr8ohRCUntGRFSSCQtQ1zG1fes6vdNnPZo9c",
+    "first_seen": "2026-12-19T12:40:00.383950+00:00"
+  },
+  "harambot": {
+    "mint": "HqLvE433zoum7bJ6eK5MVwUmnuyDmWKRv263CVxoE8sp",
+    "first_seen": "2026-12-19T12:40:04.688821+00:00"
   }
 }
