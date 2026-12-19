@@ -84862,5 +84862,13 @@
   "woodycoin": {
     "mint": "54KHZA9K6aAFUTvxdWvp6bo4xqhRvVWBUP1j436Mpump",
     "first_seen": "2026-12-19T08:00:19.712198+00:00"
+  },
+  "dvs": {
+    "mint": "7dM3upxnXbTaa2trxPBd5G71ujoTC2NhaEGpR9vA9F8y",
+    "first_seen": "2026-12-19T08:09:56.495778+00:00"
+  },
+  "chrrchsn": {
+    "mint": "8emLkysvvvrHezU7JkfQqWRVsNacDqMooL4VDY1So1V",
+    "first_seen": "2026-12-19T08:09:57.165438+00:00"
   }
 }
