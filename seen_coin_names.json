@@ -86090,5 +86090,49 @@
   "suspended": {
     "mint": "9iZqpPTfrwNg8zcC2wRdaFZ9BRAmrKTE8Uk5hjnnpump",
     "first_seen": "2026-12-19T18:10:02.611272+00:00"
+  },
+  "thg": {
+    "mint": "9XmFnXWPXma4tBxLLb9FBd2wKq4jR3NUmFJem2MwZ19G",
+    "first_seen": "2026-12-19T18:20:06.084844+00:00"
+  },
+  "itt": {
+    "mint": "Be2JdcE3UCQeofNzkU2WRVKCJ9maVU6jurR8ZjW1pump",
+    "first_seen": "2026-12-19T18:20:06.708853+00:00"
+  },
+  "foomie": {
+    "mint": "GWeHCu2cV6NcvrSrt2rzZkBSugiCa6LaVrxzTFLrHWeg",
+    "first_seen": "2026-12-19T18:20:08.407892+00:00"
+  },
+  "orbkin": {
+    "mint": "CRJZrbpZZYU4poCv4jeo3DpLEJVBUJt2zNubLdsJpAiC",
+    "first_seen": "2026-12-19T18:20:09.000881+00:00"
+  },
+  "oldhousescom": {
+    "mint": "2N4saBpqiGy1W7jGFNPDrX3sMFUgUGhRE3ReHf18pump",
+    "first_seen": "2026-12-19T18:20:09.590726+00:00"
+  },
+  "vnmsp": {
+    "mint": "CmZfYokQUee3PDWK4jPfoe6Fj9udRxDACiY9rEZ3pump",
+    "first_seen": "2026-12-19T18:20:11.281080+00:00"
+  },
+  "tmldk": {
+    "mint": "79d7iU6oax8SFnSAq7bfXsa6gSHU44QUHFDaeGmapump",
+    "first_seen": "2026-12-19T18:20:12.410220+00:00"
+  },
+  "chtw": {
+    "mint": "6FJyBGd4cjHVqqVs77ARvPUbxLDKi2iyGAo15RR8mpkD",
+    "first_seen": "2026-12-19T18:20:12.992894+00:00"
+  },
+  "satbat": {
+    "mint": "5y2w8R2DUqWxs2DAXgz2Uz6ZGAfAqn96XV9cqLxRfVC2",
+    "first_seen": "2026-12-19T18:20:13.578934+00:00"
+  },
+  "betmirror": {
+    "mint": "DmzjK7Gnt1LG18ngapwFZfzwn6eMwfRs2yRdCV6qgxeD",
+    "first_seen": "2026-12-19T18:20:14.169679+00:00"
+  },
+  "shrjs": {
+    "mint": "EG63WicrDR4onTiBZuvA4d4X9XBgqic6gNk55WASpump",
+    "first_seen": "2026-12-19T18:20:14.759078+00:00"
   }
 }
