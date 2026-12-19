@@ -86426,5 +86426,9 @@
   "kruise": {
     "mint": "3maFYbqwyqyRDjQMo5zCQdZw5JupfFQvX69fp96HsAxD",
     "first_seen": "2026-12-19T20:30:05.953478+00:00"
+  },
+  "solagent": {
+    "mint": "5YkHC7XktbTngL5sQDXFb4fiTnU489uFNrZV7BkWpump",
+    "first_seen": "2026-12-19T20:40:03.123087+00:00"
   }
 }
