@@ -86430,5 +86430,17 @@
   "solagent": {
     "mint": "5YkHC7XktbTngL5sQDXFb4fiTnU489uFNrZV7BkWpump",
     "first_seen": "2026-12-19T20:40:03.123087+00:00"
+  },
+  "doomed": {
+    "mint": "CcUCzAnUB4iJ5FEj2o87XQqHzdNSUKM8a9gj4U7f8LD1",
+    "first_seen": "2026-12-19T20:50:02.863554+00:00"
+  },
+  "sleepyax": {
+    "mint": "BbHLCps9qWP3XNe99oc3Q1gZZXXviYEgJcqYJcaStzTq",
+    "first_seen": "2026-12-19T20:50:07.250166+00:00"
+  },
+  "pincer1": {
+    "mint": "HDFCQZVp59MNJrC6Eq6mXzFgDAGJHPqLDHDcyUFzpump",
+    "first_seen": "2026-12-19T20:50:12.458774+00:00"
   }
 }
