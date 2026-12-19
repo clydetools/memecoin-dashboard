@@ -85666,5 +85666,13 @@
   "pimu": {
     "mint": "Exgz6fzNaQCov5Css6pDhTRGfXRKJg1J2gnc3MDvNqCT",
     "first_seen": "2026-12-19T14:23:03.632509+00:00"
+  },
+  "lumbo": {
+    "mint": "ARDhF7JXFmXCHaenJxgf4qFZQ5nzTghMFFNXcC6evSUJ",
+    "first_seen": "2026-12-19T14:30:02.833541+00:00"
+  },
+  "humanity": {
+    "mint": "45u2KxahsD8oD4SGgNyGzrvZw6SBK1MgaxVJ8REnpump",
+    "first_seen": "2026-12-19T14:30:03.604642+00:00"
   }
 }
