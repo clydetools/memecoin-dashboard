@@ -84734,5 +84734,29 @@
   "btcq": {
     "mint": "6VZhR9bogppzTb44qSftchD5W3etcCdhykgu5GnckKFx",
     "first_seen": "2026-12-19T06:50:02.349975+00:00"
+  },
+  "dicezz": {
+    "mint": "YPSFPL9GRbhX3c9gcsgPSXbAjkE6uzGxRo4jmjqRY6b",
+    "first_seen": "2026-12-19T06:59:57.117916+00:00"
+  },
+  "sldl": {
+    "mint": "2AXDwxcTwgQvZATm2oauhfW5gQa554PggY2cspY7gHvQ",
+    "first_seen": "2026-12-19T06:59:57.657537+00:00"
+  },
+  "snowman": {
+    "mint": "9nbGPXpYsjDR1feN9qoD4p77zPyiGHb3SUcjwYMvuNo4",
+    "first_seen": "2026-12-19T06:59:58.190021+00:00"
+  },
+  "swdka": {
+    "mint": "4egQFq16j14QJzNnaHku5ppDFW3CXCmK8CzHkUvrpump",
+    "first_seen": "2026-12-19T06:59:59.240275+00:00"
+  },
+  "qed": {
+    "mint": "56XSWcBQkT3VVvnUAzMiXJdz3F8ibBcjRkHTbciXXf54",
+    "first_seen": "2026-12-19T07:00:04.388580+00:00"
+  },
+  "liplight": {
+    "mint": "EWrdX7FyJcgKH9CDBUh7AbpCvYZN8edxkH4E6SXipNmx",
+    "first_seen": "2026-12-19T07:00:05.836122+00:00"
   }
 }
