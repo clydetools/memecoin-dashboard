@@ -85914,5 +85914,37 @@
   "djungelsko": {
     "mint": "G2vCVBg9dQaoCvU3dPWaj4d3Ku3MHamrHnLJB6ZMMURX",
     "first_seen": "2026-12-19T16:30:08.808955+00:00"
+  },
+  "goldgoat": {
+    "mint": "6jnfR4YSVX6uVbHPAVq93iPU7gw8PbS9YQPGsV5upump",
+    "first_seen": "2026-12-19T16:39:56.230973+00:00"
+  },
+  "solsticea": {
+    "mint": "FpcMEzwDGfgk3RDcewj22d5UgkzJtVJh7uTMF6e8pump",
+    "first_seen": "2026-12-19T16:39:56.659571+00:00"
+  },
+  "veto": {
+    "mint": "BBuqmWmyG5croCv3S55STLvWkoFLaPKs3wgyYvypump",
+    "first_seen": "2026-12-19T16:39:57.071899+00:00"
+  },
+  "pimus": {
+    "mint": "DLaShwda732zkNFW6nJrZa3cQUtDJq7fEQbt7qHDte8b",
+    "first_seen": "2026-12-19T16:39:57.446661+00:00"
+  },
+  "squatter": {
+    "mint": "FS5g3a3oa3wHLD8RfcTqsZNCHjYyUkiTakJme4uX3yT8",
+    "first_seen": "2026-12-19T16:39:58.169784+00:00"
+  },
+  "branch": {
+    "mint": "9eEq38yMM43DyqD9nca4buGBDhGAE6JnDQhiiVbDc2b8",
+    "first_seen": "2026-12-19T16:39:58.582195+00:00"
+  },
+  "hail": {
+    "mint": "5UMGMm6Dt6QaqQsp2M3gAdjYCBCNSY1fpb4FZNjUpump",
+    "first_seen": "2026-12-19T16:39:59.310487+00:00"
+  },
+  "cbltc": {
+    "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+    "first_seen": "2026-12-19T16:40:03.887897+00:00"
   }
 }
