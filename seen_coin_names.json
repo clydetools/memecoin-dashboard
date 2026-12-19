@@ -84730,5 +84730,9 @@
   "agentsages": {
     "mint": "C3dTSSVAq1danTMRbXf3zADjczPDJTLn9uHdpJeZpump",
     "first_seen": "2026-12-19T06:40:00.463279+00:00"
+  },
+  "btcq": {
+    "mint": "6VZhR9bogppzTb44qSftchD5W3etcCdhykgu5GnckKFx",
+    "first_seen": "2026-12-19T06:50:02.349975+00:00"
   }
 }
