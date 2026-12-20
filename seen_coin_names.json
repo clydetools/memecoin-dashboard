@@ -86810,5 +86810,29 @@
   "boobillions": {
     "mint": "9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump",
     "first_seen": "2026-12-20T00:00:01.397568+00:00"
+  },
+  "zmnk": {
+    "mint": "HzHvXixpBQKPE38FupKMqG2CUkXtWpgV6fBVrgFSkUzf",
+    "first_seen": "2026-12-20T00:07:40.692962+00:00"
+  },
+  "bbvc": {
+    "mint": "2RQvWkJc495rHtC2UB5JjitT7KhU9P8JMBn8di9Jpump",
+    "first_seen": "2026-12-20T00:07:42.630963+00:00"
+  },
+  "prtldy": {
+    "mint": "2RervUyrFMYREX7i94hzwjkb6W8zHyVkTCWAKSruNUFk",
+    "first_seen": "2026-12-20T00:07:43.262118+00:00"
+  },
+  "cachete": {
+    "mint": "9PcajJ2mEZN4RwEdJEBeKhyEXW7agZZ4FMJ1sHbnpump",
+    "first_seen": "2026-12-20T00:07:43.865681+00:00"
+  },
+  "fido": {
+    "mint": "14kGuu8eKjjiHojnUdCBe7r8CXKuyDmFwCWEsZ5vpump",
+    "first_seen": "2026-12-20T00:07:48.306413+00:00"
+  },
+  "mdx": {
+    "mint": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch",
+    "first_seen": "2026-12-20T00:07:50.730743+00:00"
   }
 }
