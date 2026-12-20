@@ -86878,5 +86878,9 @@
   "openthropic": {
     "mint": "ACPWszBeg8sW4F383oceRCCJMjTwgotUhDN9PP2cpump",
     "first_seen": "2026-12-20T00:20:06.524153+00:00"
+  },
+  "cacti": {
+    "mint": "DmhdM8Qb31Vwbcy29GXkNrLNDQpjVG8nT7bD3amGqopF",
+    "first_seen": "2026-12-20T00:29:59.796688+00:00"
   }
 }
