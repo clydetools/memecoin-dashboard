@@ -87042,5 +87042,25 @@
   "readers": {
     "mint": "6nNiYSF3S91jVnpuxKbABnCCrqy5oWbrKZhRSWJ3FWXU",
     "first_seen": "2026-12-20T01:50:17.523226+00:00"
+  },
+  "megawhal": {
+    "mint": "1bxbdc2mts77dJthW7Bsn3PmGx7fyUFuEBmNb4f6NZ1",
+    "first_seen": "2026-12-20T01:59:56.619172+00:00"
+  },
+  "trn": {
+    "mint": "E2ADgsTCeQpKXb6c9jmHgGLxK2S8S7wTtACXyBD6UnkM",
+    "first_seen": "2026-12-20T01:59:57.151016+00:00"
+  },
+  "porkyklaus": {
+    "mint": "5Zjn7DVazgKYC1ic92jnnDt1C8qTt4VyJd7QTkB1pump",
+    "first_seen": "2026-12-20T01:59:57.637798+00:00"
+  },
+  "bsctdc": {
+    "mint": "GDDcHBiqavrGdYRKtfJnkNSLm8ACMCUcHo7UudDTMPef",
+    "first_seen": "2026-12-20T01:59:58.131017+00:00"
+  },
+  "tele11": {
+    "mint": "56vrKV8MT34KS9Ge2FGFiS5HFwufTUiihAhFCjhQaaHk",
+    "first_seen": "2026-12-20T01:59:58.602813+00:00"
   }
 }
