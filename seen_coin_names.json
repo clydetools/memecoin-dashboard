@@ -86794,5 +86794,21 @@
   "ren": {
     "mint": "wcdp7afzeSDRMfjx8y9Miy5uuuFRWxt4HsHYwLrpump",
     "first_seen": "2026-12-19T23:50:08.507945+00:00"
+  },
+  "100kmc": {
+    "mint": "6kVVjF4d2bkixuSqbg5JqzRBYXRmD4hyeyhXCuyypump",
+    "first_seen": "2026-12-19T23:59:54.680150+00:00"
+  },
+  "betito": {
+    "mint": "G9sxXargsrLdyWwn9pp4wkERWHLXeKWatLeFtU276YJw",
+    "first_seen": "2026-12-19T23:59:56.258121+00:00"
+  },
+  "pulsar42": {
+    "mint": "FFSYXnP84Pmv4wuP3GKQJdXW1vgNncyQ1Ze2QfLM3G1J",
+    "first_seen": "2026-12-19T23:59:56.673954+00:00"
+  },
+  "boobillions": {
+    "mint": "9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump",
+    "first_seen": "2026-12-20T00:00:01.397568+00:00"
   }
 }
