@@ -86854,5 +86854,29 @@
   "macaro": {
     "mint": "b2TjsTYaD1yBc9rsbgqBsjhXazgQzQ8AH5xFm7jYakY",
     "first_seen": "2026-12-20T00:10:00.236884+00:00"
+  },
+  "puls52": {
+    "mint": "rHieLxgbb2nXTzugXUS6VqCbipCuL9rBPiaJTDDRHtJ",
+    "first_seen": "2026-12-20T00:19:58.440732+00:00"
+  },
+  "leroy": {
+    "mint": "4kwqiykgCEZJP7uN6qfTaagSRQJnCEuv6hCAKqJWpump",
+    "first_seen": "2026-12-20T00:19:59.076588+00:00"
+  },
+  "roguesbum": {
+    "mint": "DmocystDtkGaBkkGubRTpG7MJLd2Rz5goD1LvL6Epump",
+    "first_seen": "2026-12-20T00:19:59.637514+00:00"
+  },
+  "timetime": {
+    "mint": "5pBbp5VBsGt5psKVWtAam1Vtgqde9NQUEJRiNaw1fJXL",
+    "first_seen": "2026-12-20T00:20:00.258006+00:00"
+  },
+  "zimzr": {
+    "mint": "288hdZfdyeiyXrtcje6g1tQmLwNyMSwC7iMeE3zpZ8GH",
+    "first_seen": "2026-12-20T00:20:00.871961+00:00"
+  },
+  "openthropic": {
+    "mint": "ACPWszBeg8sW4F383oceRCCJMjTwgotUhDN9PP2cpump",
+    "first_seen": "2026-12-20T00:20:06.524153+00:00"
   }
 }
