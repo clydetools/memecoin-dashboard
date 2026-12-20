@@ -87122,5 +87122,37 @@
   "luckycoo": {
     "mint": "3CB9MLixquUyXpHyy377k1L7eLHjsS5BcwqjWqJry3k5",
     "first_seen": "2026-12-20T02:40:03.824312+00:00"
+  },
+  "qb": {
+    "mint": "4knFXb6W9L3cWXPSyFEL4jCP6pToiH9ZU86EGiWopump",
+    "first_seen": "2026-12-20T02:49:58.954258+00:00"
+  },
+  "affor": {
+    "mint": "F6yzNGU5w4yAcW2cXaQUPM9GzajLSixxkomyVc57pump",
+    "first_seen": "2026-12-20T02:49:59.351034+00:00"
+  },
+  "glmkshkb": {
+    "mint": "5fUCDPW46wno3pCYFzzgw79bgzYXMBUUC3SbqLZzo3Zf",
+    "first_seen": "2026-12-20T02:50:00.073772+00:00"
+  },
+  "edoge": {
+    "mint": "B6LZC9makdgRNJozAvtntWtF4XibxUgoYG6hrhSACnhG",
+    "first_seen": "2026-12-20T02:50:01.281015+00:00"
+  },
+  "pul32": {
+    "mint": "2L4XDaw6Q5JiQhWGhcoWyQf2ERt34rXjNUe3GSuqWZt4",
+    "first_seen": "2026-12-20T02:50:01.658319+00:00"
+  },
+  "dwn": {
+    "mint": "GUKSSmg9NiL82N4sGzabKX4oP6fLVnXKptUFRDBqS7WR",
+    "first_seen": "2026-12-20T02:50:02.053298+00:00"
+  },
+  "fumbld": {
+    "mint": "C6T87UxE3qLMCLT1z7NmbEASd2rNRELdjaPoWRZ6pump",
+    "first_seen": "2026-12-20T02:50:02.425656+00:00"
+  },
+  "thenether": {
+    "mint": "3yK91awUB1WcS3Sv6iHEWQtMg8HjkCcLz6z38GN9pump",
+    "first_seen": "2026-12-20T02:50:02.811411+00:00"
   }
 }
