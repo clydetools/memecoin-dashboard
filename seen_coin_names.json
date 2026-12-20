@@ -87154,5 +87154,33 @@
   "thenether": {
     "mint": "3yK91awUB1WcS3Sv6iHEWQtMg8HjkCcLz6z38GN9pump",
     "first_seen": "2026-12-20T02:50:02.811411+00:00"
+  },
+  "yrdlgntl": {
+    "mint": "3bvQSQwU9ZBWCYxfmg8VTSFnAj6XBf1jQmBoADVxCBXg",
+    "first_seen": "2026-12-20T02:59:56.723586+00:00"
+  },
+  "spf": {
+    "mint": "DYdQtQ8WZtGh8zs4AvvqouAAYzG4mdiX2d5Nnjkspump",
+    "first_seen": "2026-12-20T02:59:57.123217+00:00"
+  },
+  "says": {
+    "mint": "4x8QA5CXNKXxqLS7jEUFWw2VYyKFjsr31DKn9rxLWg5g",
+    "first_seen": "2026-12-20T02:59:57.599142+00:00"
+  },
+  "fnsx": {
+    "mint": "BFmJXC9P7PsmRd35FxMVk6XRRoYdAzeyLDb73gq5uxDk",
+    "first_seen": "2026-12-20T02:59:58.031493+00:00"
+  },
+  "turbopan": {
+    "mint": "GJWVzguj598VdBbMJmQzGxUasSXerMWusnsW7jyq4p2X",
+    "first_seen": "2026-12-20T02:59:58.852567+00:00"
+  },
+  "puls14": {
+    "mint": "FYqk8iWJSCFEbALKuheYq2nrCxVdPzMWB1TTEXeweRZK",
+    "first_seen": "2026-12-20T02:59:59.669215+00:00"
+  },
+  "ultimate": {
+    "mint": "EqyZ8HEyB4a9behgKtrCKuPHc1VMtNxtkmA9zt2rE9iE",
+    "first_seen": "2026-12-20T03:00:03.998049+00:00"
   }
 }
