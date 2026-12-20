@@ -87502,5 +87502,29 @@
   "santamouse": {
     "mint": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
     "first_seen": "2026-12-20T19:39:31.781816+00:00"
+  },
+  "bloodfeast": {
+    "mint": "FuJEC5ZHSEYA7xwiQFBd7hyARFfo3xKoaHp1VzuLqzSv",
+    "first_seen": "2026-12-20T22:49:41.766927+00:00"
+  },
+  "faceless": {
+    "mint": "GWMCqWc29PwLgdwjKY5q9tS8NSTKYVtHBcxGoNgxpump",
+    "first_seen": "2026-12-20T22:49:42.176087+00:00"
+  },
+  "alzheimer": {
+    "mint": "6sktWgAf473ipGeMRiYPgbAUPdq6DdBuM3MpsPEfpump",
+    "first_seen": "2026-12-20T22:49:42.525288+00:00"
+  },
+  "inklaunch": {
+    "mint": "r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink",
+    "first_seen": "2026-12-20T22:49:47.901482+00:00"
+  },
+  "hatchroom": {
+    "mint": "F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump",
+    "first_seen": "2026-12-20T22:49:47.957735+00:00"
+  },
+  "wanwan": {
+    "mint": "Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump",
+    "first_seen": "2026-12-20T22:49:49.116973+00:00"
   }
 }
