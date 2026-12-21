@@ -87674,5 +87674,25 @@
   "fatbird": {
     "mint": "9ZV4VCLrEgNa36dWPCzDXk978v3xBhBook6WeVm345pu",
     "first_seen": "2026-12-21T01:38:29.367816+00:00"
+  },
+  "dovel": {
+    "mint": "AdTv2iLAcf49EwBRKAdHDAhFYErqDU8pwRvgEzduGAjD",
+    "first_seen": "2026-12-21T07:52:32.676406+00:00"
+  },
+  "timothe": {
+    "mint": "HRARA4vwTxmKXRbf9mTS8STBCyek4exNKhgqGnB769pH",
+    "first_seen": "2026-12-21T07:52:36.893445+00:00"
+  },
+  "robotic": {
+    "mint": "AZf5hVJ3oVkyFvJJ9SXzdzEQEstm7ikuvAzr5SSaUmPf",
+    "first_seen": "2026-12-21T07:52:36.966872+00:00"
+  },
+  "lechat": {
+    "mint": "F3Qo7SkcMzJiyB9HSy9D3JAqHfpNMnpYsdhgQTp4Y39c",
+    "first_seen": "2026-12-21T07:52:37.925391+00:00"
+  },
+  "officenoun": {
+    "mint": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
+    "first_seen": "2026-12-21T07:52:41.741889+00:00"
   }
 }
