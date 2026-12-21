@@ -87694,5 +87694,21 @@
   "officenoun": {
     "mint": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
     "first_seen": "2026-12-21T07:52:41.741889+00:00"
+  },
+  "meerkat": {
+    "mint": "AUBSQFejr5jZmA7yM5kVUJd8nuYaPxDH8btBhaJrGjjV",
+    "first_seen": "2026-12-21T17:33:16.297937+00:00"
+  },
+  "ylstcs": {
+    "mint": "4Tt2nwvKRMAw7WSshfxBjBnZrFyVxBs9Mxsw4NFr7aVq",
+    "first_seen": "2026-12-21T17:33:16.693868+00:00"
+  },
+  "darioamodei": {
+    "mint": "HoUuewWQvuMj5gBbebKLffQU79GEVXPYyh1Z5gsQpump",
+    "first_seen": "2026-12-21T17:33:17.057694+00:00"
+  },
+  "solstice": {
+    "mint": "GtuJfvHjY1qVVRz2ffn276bY7ANw7dv8oMEM42nfpump",
+    "first_seen": "2026-12-21T17:33:21.264033+00:00"
   }
 }
