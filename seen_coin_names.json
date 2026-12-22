@@ -87826,5 +87826,73 @@
   "ryoshi": {
     "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
     "first_seen": "2026-12-22T11:56:55.001266+00:00"
+  },
+  "syneb9": {
+    "mint": "7phNAhNfzdhktYhM1QMCE6FeoPBxXGSysDVYuRU4qsNW",
+    "first_seen": "2026-12-22T18:47:31.753965+00:00"
+  },
+  "matterti": {
+    "mint": "2nHsqPXuY7suA1w5SXp4XYHgBPMB42Gd4mNP3aAPk2zi",
+    "first_seen": "2026-12-22T18:47:32.721704+00:00"
+  },
+  "rato": {
+    "mint": "HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump",
+    "first_seen": "2026-12-22T18:47:33.184149+00:00"
+  },
+  "vbe": {
+    "mint": "7VCfie8gYFfRD1nTkjY5wGdo6koUsz1ZrBTSMLMKpump",
+    "first_seen": "2026-12-22T18:47:33.700027+00:00"
+  },
+  "era": {
+    "mint": "ERAuWHw7HTzuhwtmKxs1WHvUU7ZVddTKoftPrL8c9bf",
+    "first_seen": "2026-12-22T18:47:34.195961+00:00"
+  },
+  "orbu": {
+    "mint": "CR6VLDpEx6SCj2E8xQs7QezwsUnkn3aoSs78ajQbmXj8",
+    "first_seen": "2026-12-22T18:47:34.706912+00:00"
+  },
+  "qavviwor": {
+    "mint": "9qsiix5pcEWE5uRUMk2fQAF4aQQwrhR2j3w2QhJbpump",
+    "first_seen": "2026-12-22T18:47:36.033750+00:00"
+  },
+  "pumpc": {
+    "mint": "DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump",
+    "first_seen": "2026-12-22T18:47:40.850784+00:00"
+  },
+  "anzu": {
+    "mint": "8gG56CisWKfPNRJ2d1baFfBjzXyaTWrg1ZKtigAxMyte",
+    "first_seen": "2026-12-22T18:47:40.919227+00:00"
+  },
+  "rsi": {
+    "mint": "6AehuhdxaPMGRX66U4KpDmnTadQ5z368M5VQXnWSpump",
+    "first_seen": "2026-12-22T18:47:40.977445+00:00"
+  },
+  "sweeny": {
+    "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
+    "first_seen": "2026-12-22T18:47:41.074317+00:00"
+  },
+  "galois": {
+    "mint": "5JNhd8eU6WpJNF27UVvwgUYYroX4Jcno7MGXKyjPpump",
+    "first_seen": "2026-12-22T18:47:42.064567+00:00"
+  },
+  "userzero": {
+    "mint": "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump",
+    "first_seen": "2026-12-22T18:47:42.874399+00:00"
+  },
+  "qavvi": {
+    "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+    "first_seen": "2026-12-22T18:47:43.109100+00:00"
+  },
+  "munara": {
+    "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
+    "first_seen": "2026-12-22T18:47:43.916908+00:00"
+  },
+  "figureai": {
+    "mint": "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd",
+    "first_seen": "2026-12-22T18:47:44.343249+00:00"
+  },
+  "l2e": {
+    "mint": "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E",
+    "first_seen": "2026-12-22T18:47:44.771939+00:00"
   }
 }
