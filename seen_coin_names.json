@@ -87894,5 +87894,61 @@
   "l2e": {
     "mint": "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E",
     "first_seen": "2026-12-22T18:47:44.771939+00:00"
+  },
+  "ironwood": {
+    "mint": "Dp8EG8ERtRTWyfZ8MBhLyzjBkZkJfeCcipdL3FVgtmaR",
+    "first_seen": "2026-12-22T23:36:23.271672+00:00"
+  },
+  "qstate": {
+    "mint": "B1c2Hor2BK7Uyqd1XHPffFczf9pPXh73sU4RPmYtMpiu",
+    "first_seen": "2026-12-22T23:36:23.629167+00:00"
+  },
+  "grokhelix": {
+    "mint": "G9ibhhp9YQHeVDXZ8gRNzaZGh7oJfuFqUB2YBPxBoifY",
+    "first_seen": "2026-12-22T23:36:24.003787+00:00"
+  },
+  "astraia": {
+    "mint": "7noDf7Z532d26xPUDGCGuYLnbiRw74ccRKDeFPwPbnSt",
+    "first_seen": "2026-12-22T23:36:24.381911+00:00"
+  },
+  "guster": {
+    "mint": "E8EZfqrhkrrYFynWuUv8xG7aaZhn1X4q8xbsNe4Ypump",
+    "first_seen": "2026-12-22T23:36:24.847304+00:00"
+  },
+  "reacto39": {
+    "mint": "5svDtyYxA7rm4bfTzd3Rqz4nL1D1kBSJgiK6yH3g1vuL",
+    "first_seen": "2026-12-22T23:36:25.229695+00:00"
+  },
+  "grokbotgift": {
+    "mint": "7YVQ41sGnMZ45o8XdkEgdSERyZ6DmG6v1tG2MeWspAjQ",
+    "first_seen": "2026-12-22T23:36:25.594284+00:00"
+  },
+  "selok": {
+    "mint": "dPhLjTN6eT4Sjw8Hk3iudjS6CrYRibysgkVPcpGYFC5",
+    "first_seen": "2026-12-22T23:36:25.970276+00:00"
+  },
+  "fraude": {
+    "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+    "first_seen": "2026-12-22T23:36:30.168682+00:00"
+  },
+  "kishu": {
+    "mint": "DrfkHJ4rm8u6tUL9VVqRecufWQgXXxXvTMS2NsffhPvo",
+    "first_seen": "2026-12-22T23:36:30.284489+00:00"
+  },
+  "slote": {
+    "mint": "AisiBKAWQPq4L6FgfC1uoHL9r9vQeoSKp4aV1ANuCHvq",
+    "first_seen": "2026-12-22T23:36:30.367186+00:00"
+  },
+  "xmasrave": {
+    "mint": "7o5YjUZ8JVnRatJutvXbXtL61PeyT4kJLRdKhuXjpump",
+    "first_seen": "2026-12-22T23:36:30.691973+00:00"
+  },
+  "yuanmiao": {
+    "mint": "4qfhvTWuuZ3NvYJfByjUC3ggBHB7nczxpgWhjk22pump",
+    "first_seen": "2026-12-22T23:36:30.916445+00:00"
+  },
+  "robo": {
+    "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+    "first_seen": "2026-12-22T23:36:32.381027+00:00"
   }
 }
