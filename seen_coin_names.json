@@ -88042,5 +88042,65 @@
   "dough": {
     "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
     "first_seen": "2026-12-23T10:54:19.816909+00:00"
+  },
+  "zcshmsk": {
+    "mint": "HwPL7qq98CRBfTHuDT5N5WUkjffQXYSMWzfAJzVbtEaw",
+    "first_seen": "2026-12-23T17:43:32.899769+00:00"
+  },
+  "parked": {
+    "mint": "4jnSgCgXGw1gVqiSRzBHD8PFNzAnFWkfmF85fwvbpump",
+    "first_seen": "2026-12-23T17:43:34.414671+00:00"
+  },
+  "veyro": {
+    "mint": "57t2zV2mWDpUNXKqm57ySLzEVsJZ1M6hB2SEMctKpump",
+    "first_seen": "2026-12-23T17:43:34.961799+00:00"
+  },
+  "advice": {
+    "mint": "FBoVW8WejoRWaLFs9hoECmvM5zYVyRFCWFpDpUY9pq1c",
+    "first_seen": "2026-12-23T17:43:35.545113+00:00"
+  },
+  "alc": {
+    "mint": "HN9S8KRn9UC1gDLX7Vx9z2DhzicKb1jCzQoYHUMvpump",
+    "first_seen": "2026-12-23T17:43:36.114014+00:00"
+  },
+  "clavis": {
+    "mint": "Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump",
+    "first_seen": "2026-12-23T17:43:36.689112+00:00"
+  },
+  "froghair": {
+    "mint": "4JBD6WqBFmpSsNWXys9a3MNrNq4FMKiU3zHroBndU5iu",
+    "first_seen": "2026-12-23T17:43:37.269286+00:00"
+  },
+  "5eykt4": {
+    "mint": "EjeNXzozdkVSmNaTNmijR6RhcDe4Bn1VHf5n1k85pump",
+    "first_seen": "2026-12-23T17:43:37.829331+00:00"
+  },
+  "mcuverse": {
+    "mint": "B7UPX3MBdTrqXyjw2SqocjfR44cL5mU8fC5LbrLGpump",
+    "first_seen": "2026-12-23T17:43:38.399492+00:00"
+  },
+  "alnspt": {
+    "mint": "7AgaZwEw2VmQQP9gQGvLkTxH5DePFf4m5zbASCmvtviJ",
+    "first_seen": "2026-12-23T17:43:40.027365+00:00"
+  },
+  "humanso": {
+    "mint": "4zqR6Ko4c8vMghzunMsiNitby7TMRTMzdm2xJWerpump",
+    "first_seen": "2026-12-23T17:43:44.789463+00:00"
+  },
+  "netchy": {
+    "mint": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv",
+    "first_seen": "2026-12-23T17:43:44.966168+00:00"
+  },
+  "parker": {
+    "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4",
+    "first_seen": "2026-12-23T17:43:48.775958+00:00"
+  },
+  "tori": {
+    "mint": "32xwe7CZNfewoeu2ci7Kkpa7uCux5Qgj3poLiJUKpump",
+    "first_seen": "2026-12-23T17:43:49.573228+00:00"
+  },
+  "treeman": {
+    "mint": "E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump",
+    "first_seen": "2026-12-23T17:43:50.373635+00:00"
   }
 }
