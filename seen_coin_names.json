@@ -88102,5 +88102,45 @@
   "treeman": {
     "mint": "E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump",
     "first_seen": "2026-12-23T17:43:50.373635+00:00"
+  },
+  "foxv": {
+    "mint": "4HDHrpapzRcGJSWa4n9Eoo1a9NU4FZwkUpqhSVEb7goL",
+    "first_seen": "2026-12-23T22:16:31.860940+00:00"
+  },
+  "fnnb": {
+    "mint": "97fKnrqh7QfZu6jzuXSeCeupF7mwagYoEKGvuBAismmu",
+    "first_seen": "2026-12-23T22:16:32.388673+00:00"
+  },
+  "brokestein": {
+    "mint": "5ZrCTTuWp2wf7De5N5K859cLeJhM2B854MCBHsFPpump",
+    "first_seen": "2026-12-23T22:16:32.913277+00:00"
+  },
+  "honeypad": {
+    "mint": "EAjHgQz3bxRgAHsLWdqcZ8rdtk2GufWc8NwCLX15pump",
+    "first_seen": "2026-12-23T22:16:33.418887+00:00"
+  },
+  "elephantv": {
+    "mint": "6HmtHPovVYHmEx8Z8eiQhTyrmPchiJpPhnxPnnL5Mupw",
+    "first_seen": "2026-12-23T22:16:33.928238+00:00"
+  },
+  "bestfriends": {
+    "mint": "VCoLyqZHs21KWswtPuJ26Kvbc4RQnFX2kjYdoHQpump",
+    "first_seen": "2026-12-23T22:16:34.884022+00:00"
+  },
+  "bagbard": {
+    "mint": "D6SRoYfPLteKf8d4xPBH4MaS4rz5pZjKjgymnDFRpump",
+    "first_seen": "2026-12-23T22:16:35.827279+00:00"
+  },
+  "neonkoal": {
+    "mint": "2RHjBbqHiRgCGJiY6TLdFQACkSAequ8GZC3MuYtUnRuL",
+    "first_seen": "2026-12-23T22:16:36.352779+00:00"
+  },
+  "play": {
+    "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+    "first_seen": "2026-12-23T22:16:44.340855+00:00"
+  },
+  "openhex": {
+    "mint": "8H1R3eww8ya4k9uMSrLyv9Vgpu2eHkMQuahH3v4a2is6",
+    "first_seen": "2026-12-23T22:16:44.703112+00:00"
   }
 }
