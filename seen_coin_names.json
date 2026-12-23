@@ -87950,5 +87950,69 @@
   "robo": {
     "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
     "first_seen": "2026-12-22T23:36:32.381027+00:00"
+  },
+  "flr": {
+    "mint": "FxfKRTxnhiWaokdAeNFESy7yWpPdmLw1VnBH89sFmBHB",
+    "first_seen": "2026-12-23T03:38:22.643269+00:00"
+  },
+  "oryx": {
+    "mint": "4JB3WDHwRfotg5ReV6nKbTbGETDS1u5XVH8EnZxMLA2M",
+    "first_seen": "2026-12-23T03:38:23.219026+00:00"
+  },
+  "agtc": {
+    "mint": "45TraFKdeo7YPLz3KANhojCyiqubeGZBjv38DKgdE6yf",
+    "first_seen": "2026-12-23T03:38:23.779208+00:00"
+  },
+  "dvnvlk": {
+    "mint": "EK5XRjrhZM1x1EgNoYfCygnu2M6BaRDi1vp2u7GbtBeE",
+    "first_seen": "2026-12-23T03:38:24.338832+00:00"
+  },
+  "gledo": {
+    "mint": "HchaF5kd3EpYhY4xtmbDAaE2XDJcSK7a53JoBfwHDjsT",
+    "first_seen": "2026-12-23T03:38:24.904333+00:00"
+  },
+  "brobuys": {
+    "mint": "2rjcHRRaQMG5Y7aiAiSLjgVXTEevkbV9FZ2LY2acpump",
+    "first_seen": "2026-12-23T03:38:25.487393+00:00"
+  },
+  "zipcat": {
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "first_seen": "2026-12-23T03:38:26.538122+00:00"
+  },
+  "catv": {
+    "mint": "DrFmPpkiwG9gH4PFvRZXFTeCrR5NKCqTUMFMVnSSMewJ",
+    "first_seen": "2026-12-23T03:38:27.659665+00:00"
+  },
+  "tigerv": {
+    "mint": "qcZHNFh56KxTirAQ8FuttQGNYSM5Db1qm8oFZFcWd8X",
+    "first_seen": "2026-12-23T03:38:28.240630+00:00"
+  },
+  "basedfro": {
+    "mint": "BYbbwmA6m4CdLJfY16mHTi4ixEizS1JpMeNgvAtUQEzk",
+    "first_seen": "2026-12-23T03:38:28.902635+00:00"
+  },
+  "zepe": {
+    "mint": "AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump",
+    "first_seen": "2026-12-23T03:38:33.886157+00:00"
+  },
+  "gdog": {
+    "mint": "C22mwbP9J7sdNNEHxjSfpve7GoaSr3rrhyYCctoVTjPH",
+    "first_seen": "2026-12-23T03:38:35.053503+00:00"
+  },
+  "solg": {
+    "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+    "first_seen": "2026-12-23T03:38:36.124656+00:00"
+  },
+  "syrup": {
+    "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+    "first_seen": "2026-12-23T03:38:36.588364+00:00"
+  },
+  "meowi": {
+    "mint": "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
+    "first_seen": "2026-12-23T03:38:36.932334+00:00"
+  },
+  "zshib": {
+    "mint": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
+    "first_seen": "2026-12-23T03:38:39.361948+00:00"
   }
 }
