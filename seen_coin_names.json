@@ -88014,5 +88014,33 @@
   "zshib": {
     "mint": "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv",
     "first_seen": "2026-12-23T03:38:39.361948+00:00"
+  },
+  "mbnktrll": {
+    "mint": "5XJXMxfqEFZyXrQ5BoVxsHuU7HjLu9h3cUYNxDobv5GJ",
+    "first_seen": "2026-12-23T10:54:09.579300+00:00"
+  },
+  "afkcat": {
+    "mint": "EXJuNSiRvJqiskDojbhbHE28w7DwH8hg9qr7vr5cbA7W",
+    "first_seen": "2026-12-23T10:54:10.142708+00:00"
+  },
+  "bworld": {
+    "mint": "HKJqNtNzsuprvJnifWmYDuoTFxLk6czhDHMHh9B5p3U",
+    "first_seen": "2026-12-23T10:54:16.382792+00:00"
+  },
+  "clint": {
+    "mint": "FKgbNE7hphjRgC8AentY4Aq4R8iEkLrgwP11jj16niUv",
+    "first_seen": "2026-12-23T10:54:16.459280+00:00"
+  },
+  "shibmas": {
+    "mint": "4BtnECQhMMqUFJ5Agz26o7jQ6uXFDHoaRbUPgAftK2Lg",
+    "first_seen": "2026-12-23T10:54:16.605590+00:00"
+  },
+  "hackllm": {
+    "mint": "7ASWiE4bns713E2z1AdKhqNFqfZaKw6KNqXdMMbZJk48",
+    "first_seen": "2026-12-23T10:54:17.385854+00:00"
+  },
+  "dough": {
+    "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+    "first_seen": "2026-12-23T10:54:19.816909+00:00"
   }
 }
