@@ -88166,5 +88166,61 @@
   "ladder": {
     "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
     "first_seen": "2026-12-24T02:44:05.485977+00:00"
+  },
+  "admagr": {
+    "mint": "8H9SgmQtJMDWFBTRJVJDquM1CAtEnfqeUpx3ivrNU5s9",
+    "first_seen": "2026-12-24T09:29:11.980811+00:00"
+  },
+  "kittytim": {
+    "mint": "GTvzZA7dzCYwURfjpBQL5nt88EC8PwS5PZJDBQnscJWj",
+    "first_seen": "2026-12-24T09:29:13.161830+00:00"
+  },
+  "meg": {
+    "mint": "FS98VSvjQyuqi1VG9gFVVmmm7SFPy76FNauqdjFR3Gi4",
+    "first_seen": "2026-12-24T09:29:14.448101+00:00"
+  },
+  "cntkrnkh": {
+    "mint": "68A6RcxVHuxL9rCvRobZhkYuf9LVRm6NHMfVKTd9tKDf",
+    "first_seen": "2026-12-24T09:29:15.015444+00:00"
+  },
+  "urbania": {
+    "mint": "4mf7hCjkLs8qnTgeJw2U6AUk892BsuJGD4GBxSPHpump",
+    "first_seen": "2026-12-24T09:29:15.626894+00:00"
+  },
+  "elliot": {
+    "mint": "maPg86ac9poLC9c3ESkJoi2dpB1L6NhuXRLX1Qbpump",
+    "first_seen": "2026-12-24T09:29:17.267853+00:00"
+  },
+  "grimreaper": {
+    "mint": "8ffqUwyg1Z3ZCVUks5woq4ZSsfxGrBFP3eusjmQeT3iD",
+    "first_seen": "2026-12-24T09:29:17.812769+00:00"
+  },
+  "cttknsvn": {
+    "mint": "HYbFTxwRf8UU1aaiSjULgvdQECez968uumfHfYKBZHad",
+    "first_seen": "2026-12-24T09:29:18.895691+00:00"
+  },
+  "duvemas": {
+    "mint": "9LNKG1Rizmftdu75VF9T5fTA4vEynuRxPL7KyFQe5NMw",
+    "first_seen": "2026-12-24T09:29:23.513224+00:00"
+  },
+  "zect": {
+    "mint": "bN1kDDGiAUj459VNBQBtvon5ALnofaXYJmpLK9mDdeq",
+    "first_seen": "2026-12-24T09:29:23.780702+00:00"
+  },
+  "hodlmas": {
+    "mint": "64J35A46uMGcMAFSGrXpTxd6NrBGofPuw9mcSg74fkRz",
+    "first_seen": "2026-12-24T09:29:23.853796+00:00"
+  },
+  "qsolc": {
+    "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+    "first_seen": "2026-12-24T09:29:23.926015+00:00"
+  },
+  "june": {
+    "mint": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
+    "first_seen": "2026-12-24T09:29:26.046830+00:00"
+  },
+  "kolmas": {
+    "mint": "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
+    "first_seen": "2026-12-24T09:29:28.776976+00:00"
   }
 }
