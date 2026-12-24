@@ -88142,5 +88142,29 @@
   "openhex": {
     "mint": "8H1R3eww8ya4k9uMSrLyv9Vgpu2eHkMQuahH3v4a2is6",
     "first_seen": "2026-12-23T22:16:44.703112+00:00"
+  },
+  "marfo": {
+    "mint": "EVnXVzu2ZmB5ky2BWGWoBwzC2xZcYY8zvGA7E5BGr6DJ",
+    "first_seen": "2026-12-24T02:43:55.081888+00:00"
+  },
+  "kangaroo": {
+    "mint": "792TkSCETd4iUwUfpfn8owAHLUr7VVRV4AijqjtwcgJ4",
+    "first_seen": "2026-12-24T02:43:56.022568+00:00"
+  },
+  "qora": {
+    "mint": "4HGzEQT9LxywFurhADWHGwLuND7ASVud4YyBrn61pump",
+    "first_seen": "2026-12-24T02:43:56.535853+00:00"
+  },
+  "lear": {
+    "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+    "first_seen": "2026-12-24T02:44:02.047367+00:00"
+  },
+  "zolc": {
+    "mint": "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump",
+    "first_seen": "2026-12-24T02:44:04.696949+00:00"
+  },
+  "ladder": {
+    "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+    "first_seen": "2026-12-24T02:44:05.485977+00:00"
   }
 }
