@@ -88414,5 +88414,69 @@
   "ja": {
     "mint": "C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump",
     "first_seen": "2026-12-25T04:17:34.749668+00:00"
+  },
+  "web": {
+    "mint": "FSJ3ortXUWT6FqJEECutJwMNXLeeXNjkuq1jKR829E4Y",
+    "first_seen": "2026-12-25T04:20:03.157180+00:00"
+  },
+  "npcyber": {
+    "mint": "7zCYAt8xemXvwjeFgAeLGd7vhQAtm7tL55P7amQUpump",
+    "first_seen": "2026-12-25T04:20:03.787554+00:00"
+  },
+  "lumek": {
+    "mint": "2p2zH8x54zigJqNPdPFG69yHTu1cFCQW51HjmSH8yici",
+    "first_seen": "2026-12-25T04:20:04.402625+00:00"
+  },
+  "hypermoo": {
+    "mint": "sibhcJruGUfsRi3ADJY53jTWpeKuemMxwetPLFDp86k",
+    "first_seen": "2026-12-25T04:20:05.555526+00:00"
+  },
+  "plasmax": {
+    "mint": "4jNScvBVX4tHFK6MJmJKXExQWJj7bVDjVJXjmZjTfSMK",
+    "first_seen": "2026-12-25T04:20:06.847228+00:00"
+  },
+  "cybwol": {
+    "mint": "JAvbCWGPQt1KCJTBM5XzCQ2S2Z3DFms826VzMzEf7LNY",
+    "first_seen": "2026-12-25T04:20:07.459158+00:00"
+  },
+  "spabot": {
+    "mint": "BSjDhJT6B7Jb3XYvki7qgWof1K814ZQDhym5xb5tyWkx",
+    "first_seen": "2026-12-25T04:20:08.063417+00:00"
+  },
+  "spapep": {
+    "mint": "9XFS8BSNhE7JcWZeHjTFht3mbN59VccBLnJjMoyWsJiv",
+    "first_seen": "2026-12-25T04:20:08.665894+00:00"
+  },
+  "flubot": {
+    "mint": "6FMPFFPVG5fxebCi4teNboYfk2D364mywnrd986pQ6gc",
+    "first_seen": "2026-12-25T04:20:09.264522+00:00"
+  },
+  "gigai": {
+    "mint": "8a5VSBiJUh8rrrGCVdzTEhRtnJCHE4KR7SQAhdxcGrKh",
+    "first_seen": "2026-12-25T04:20:09.864235+00:00"
+  },
+  "turpep": {
+    "mint": "AuxUhNaje2brahC5UtwA8XqcB8bkP8Sx5SqE8hUKTfwf",
+    "first_seen": "2026-12-25T04:20:10.463214+00:00"
+  },
+  "zengol": {
+    "mint": "9yci5HfncyLokhkErY52QtjJEYZXxVp1HYJXZQSKjmb8",
+    "first_seen": "2026-12-25T04:20:11.641597+00:00"
+  },
+  "zendog": {
+    "mint": "rJHFkq7Yrcwf1NfrNcyCw1CUv5mwnuCWwYLRNhZ1zXb",
+    "first_seen": "2026-12-25T04:20:12.247001+00:00"
+  },
+  "neofox": {
+    "mint": "Cjw8iWTeRxmjn4TQJfWy7bXcBa8ppscX7a1s66K5bKhn",
+    "first_seen": "2026-12-25T04:20:12.846762+00:00"
+  },
+  "neobul": {
+    "mint": "399TnBWxereNn2RKk88ucDZ7NDLsn5AWiyzuNQG4xXhi",
+    "first_seen": "2026-12-25T04:20:13.441149+00:00"
+  },
+  "santaforce": {
+    "mint": "5g4PSS29mCK9yU1rr1cBVb5tbW2QHyy57be8y6Fipump",
+    "first_seen": "2026-12-25T04:20:19.698942+00:00"
   }
 }
