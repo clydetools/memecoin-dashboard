@@ -88478,5 +88478,45 @@
   "santaforce": {
     "mint": "5g4PSS29mCK9yU1rr1cBVb5tbW2QHyy57be8y6Fipump",
     "first_seen": "2026-12-25T04:20:19.698942+00:00"
+  },
+  "royalsha": {
+    "mint": "3nafnmw4MhSAtRWQ8JCanj1fe3Q6zLAHKKPuqsYCe9Bv",
+    "first_seen": "2026-12-25T08:12:30.067555+00:00"
+  },
+  "coaloo": {
+    "mint": "FsXH8Me8MNiC2GMsoCFgdiVr4xohA4x54j5cXL9MPRwz",
+    "first_seen": "2026-12-25T08:12:30.454383+00:00"
+  },
+  "rudy": {
+    "mint": "HokL6YVwg5fZZF9jBnu4c7jSbmxuZGFV88eVHxaTpump",
+    "first_seen": "2026-12-25T08:12:30.812397+00:00"
+  },
+  "ldyf": {
+    "mint": "58dFWmoPXgmQvggD5ou9NQSmXZwjzVtMtGKXrMZneSmy",
+    "first_seen": "2026-12-25T08:12:32.500834+00:00"
+  },
+  "glmmp": {
+    "mint": "FqbToPmnbkuXFeJ352HFH9BVndmnqeChDYnATSENLrUH",
+    "first_seen": "2026-12-25T08:12:33.174558+00:00"
+  },
+  "jellyt": {
+    "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+    "first_seen": "2026-12-25T08:12:37.299143+00:00"
+  },
+  "entire": {
+    "mint": "Fey7nwFyMbUSTX1SCCrbVdidbQACh5KWkViwM4DdUQu4",
+    "first_seen": "2026-12-25T08:12:37.383431+00:00"
+  },
+  "santagate": {
+    "mint": "4J8XGQxz3mZfFfamMuqZcmEUEVvFMDNjuqLewWGX2Pfq",
+    "first_seen": "2026-12-25T08:12:37.465682+00:00"
+  },
+  "ultron": {
+    "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+    "first_seen": "2026-12-25T08:12:39.117674+00:00"
+  },
+  "wobbles": {
+    "mint": "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump",
+    "first_seen": "2026-12-25T08:12:41.264957+00:00"
   }
 }
