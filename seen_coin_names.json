@@ -88518,5 +88518,41 @@
   "wobbles": {
     "mint": "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump",
     "first_seen": "2026-12-25T08:12:41.264957+00:00"
+  },
+  "zkorb": {
+    "mint": "FrXzKWaYByBxhx4a5jox4Nzhia3GGvJZ2tbZ6CKzTSGf",
+    "first_seen": "2026-12-25T15:47:53.483423+00:00"
+  },
+  "wbzr": {
+    "mint": "9fhhuNwmPKCLJfseWQwhtHc1Q5KCEFXWDHkQS1fQDyBF",
+    "first_seen": "2026-12-25T15:47:55.317374+00:00"
+  },
+  "nbzm": {
+    "mint": "DgWJim58c9KNCdigp5nY7CP6Y5qcjUvp7oHGSQwYe6Rg",
+    "first_seen": "2026-12-25T15:47:56.253140+00:00"
+  },
+  "yikes": {
+    "mint": "4Fj9338acpbYWNqpHKnHsn3Rk2GsoGHNYoKNjz1xMYGv",
+    "first_seen": "2026-12-25T15:47:56.732021+00:00"
+  },
+  "niggamas": {
+    "mint": "Cr3DpaqYbd1gAMTyxvcvr21oNTLjuTFZURMvHqPUdZMD",
+    "first_seen": "2026-12-25T15:47:57.222488+00:00"
+  },
+  "soltracer": {
+    "mint": "Arz9h2zsSD3whaHf3n3LTtKhXkdo8m2gEHitXy6xqiRa",
+    "first_seen": "2026-12-25T15:48:01.728263+00:00"
+  },
+  "dsi": {
+    "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+    "first_seen": "2026-12-25T15:48:03.165177+00:00"
+  },
+  "jellypay": {
+    "mint": "FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump",
+    "first_seen": "2026-12-25T15:48:04.034342+00:00"
+  },
+  "racct": {
+    "mint": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+    "first_seen": "2026-12-25T15:48:06.326188+00:00"
   }
 }
