@@ -88726,5 +88726,69 @@
   "flytrader": {
     "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
     "first_seen": "2026-12-26T06:58:18.884766+00:00"
+  },
+  "ridge": {
+    "mint": "3tLPxpeJbnTnMCcCPj4LELKWcoKgpY2DvaNz2YWYpump",
+    "first_seen": "2026-12-26T14:00:03.321423+00:00"
+  },
+  "snambo": {
+    "mint": "8CDnVfuoevrUjt83cnYHPGrtDTc9g3gzeFSp8tEdBrRL",
+    "first_seen": "2026-12-26T14:00:03.896479+00:00"
+  },
+  "jorbowa": {
+    "mint": "48bZvX5ike2N1J11eL7ZKNUbyeJeKat8ETb3cHUWhXhq",
+    "first_seen": "2026-12-26T14:00:04.429077+00:00"
+  },
+  "cchrkz": {
+    "mint": "ECj7bLX79N9ja6ZsEL8tXXCnLLL5bQkpFpt3YA4tU8q6",
+    "first_seen": "2026-12-26T14:00:04.998321+00:00"
+  },
+  "jdm": {
+    "mint": "GQxwYH5hVNFsestKhWokEFcrr8FLDzKfygbvjYz8pump",
+    "first_seen": "2026-12-26T14:00:05.549499+00:00"
+  },
+  "simpd": {
+    "mint": "7Epevcm81LdGbcYE77gcy9LEzJTbPeYwWNQXLvT3pump",
+    "first_seen": "2026-12-26T14:00:06.094985+00:00"
+  },
+  "zmmttc": {
+    "mint": "GGtsMy3qju73982xLbojfoTHW3hbLLzjPNneWNedm6iD",
+    "first_seen": "2026-12-26T14:00:07.699096+00:00"
+  },
+  "amagaeru": {
+    "mint": "24ASdjZEDubpPFLspyZH9e2143289Eo15Jnny4w5U8PC",
+    "first_seen": "2026-12-26T14:00:09.281609+00:00"
+  },
+  "pixelgho": {
+    "mint": "FotGkdj2cPdhuBvpe2P8U6qkHFaUyT31dohSZ2x4JWwX",
+    "first_seen": "2026-12-26T14:00:12.306735+00:00"
+  },
+  "arrakeen": {
+    "mint": "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump",
+    "first_seen": "2026-12-26T14:00:16.735950+00:00"
+  },
+  "skynetcat": {
+    "mint": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump",
+    "first_seen": "2026-12-26T14:00:16.839548+00:00"
+  },
+  "memoz": {
+    "mint": "FbNDaZowpdp7CkH2UgFd6VWEAWiFCgoR9BceGNrQxVNh",
+    "first_seen": "2026-12-26T14:00:17.026099+00:00"
+  },
+  "memetapp": {
+    "mint": "3f19vpwK1fxQMTFYuyuTaBrcfeNDxtzJeF7yR2zhecpg",
+    "first_seen": "2026-12-26T14:00:17.771518+00:00"
+  },
+  "clara": {
+    "mint": "FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump",
+    "first_seen": "2026-12-26T14:00:18.321927+00:00"
+  },
+  "freenet": {
+    "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+    "first_seen": "2026-12-26T14:00:18.874957+00:00"
+  },
+  "ifrg": {
+    "mint": "DHXA8CBnHD5w5t5UjiaJNZsLBX37ae3trhp6DMTqtxMX",
+    "first_seen": "2026-12-26T14:00:19.275287+00:00"
   }
 }
