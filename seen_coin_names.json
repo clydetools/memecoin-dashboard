@@ -88790,5 +88790,57 @@
   "ifrg": {
     "mint": "DHXA8CBnHD5w5t5UjiaJNZsLBX37ae3trhp6DMTqtxMX",
     "first_seen": "2026-12-26T14:00:19.275287+00:00"
+  },
+  "trunoeast": {
+    "mint": "4Q91yiq7mbatxmaWbq2NXk8QDb2pY7vGgNM8ncL8pump",
+    "first_seen": "2026-12-26T18:44:48.990576+00:00"
+  },
+  "crys": {
+    "mint": "Bz1r8rJBKohZpKUtupWrMkaUvmNyyhpFBWoR5xrLuGNo",
+    "first_seen": "2026-12-26T18:44:49.393688+00:00"
+  },
+  "wildcard": {
+    "mint": "FBPrVFphu2FKJwfVMxqHMWgtmH3ocxGM2R9YGreppump",
+    "first_seen": "2026-12-26T18:44:50.514848+00:00"
+  },
+  "trunoest": {
+    "mint": "BfgPosU5JH8aTN17j5HP1dj9gmeagXXzKpbyXE9urJH9",
+    "first_seen": "2026-12-26T18:44:50.934494+00:00"
+  },
+  "snghrg": {
+    "mint": "FifSmm4aXVTw5N6NoihL5nE5va71kgV3vCxzEsz7RZPy",
+    "first_seen": "2026-12-26T18:44:51.322509+00:00"
+  },
+  "lynx": {
+    "mint": "CXpMgoouMpMxhj35RgzkG2SD5nD8zTXMUyZCD4diKhDc",
+    "first_seen": "2026-12-26T18:44:51.722753+00:00"
+  },
+  "cosmsolar": {
+    "mint": "EfWSQEL5fPQbDCXs7UAS1Tes87FVt68NyrRkSjjoz6Jz",
+    "first_seen": "2026-12-26T18:44:52.131207+00:00"
+  },
+  "indium": {
+    "mint": "2VxefUC7K6r7ok1TRjrtCaQ91EXVUj7EPoJ7WTgWpump",
+    "first_seen": "2026-12-26T18:44:52.889908+00:00"
+  },
+  "fnbtng": {
+    "mint": "BEWAjH4EkYXh6P5nxbu1XY6nN7iEC5D98cBqtELSwYwq",
+    "first_seen": "2026-12-26T18:44:53.291387+00:00"
+  },
+  "blasted": {
+    "mint": "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump",
+    "first_seen": "2026-12-26T18:44:57.535818+00:00"
+  },
+  "utopia": {
+    "mint": "CU5sfRNzPMyi43qzix4d3o4UedmaH5TFWMYXiEmnHTBi",
+    "first_seen": "2026-12-26T18:44:57.677998+00:00"
+  },
+  "sairi": {
+    "mint": "13N2GFp4J8rQivTvcJr3LYgtKF61LUh2b9PA2fwAJ3De",
+    "first_seen": "2026-12-26T18:44:57.794669+00:00"
+  },
+  "squirtle": {
+    "mint": "BtMsZmHeahzUw1ZAgsGPaxyCDozfptqFUngwWMhpump",
+    "first_seen": "2026-12-26T18:44:58.418635+00:00"
   }
 }
