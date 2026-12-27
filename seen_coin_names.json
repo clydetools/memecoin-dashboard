@@ -88882,5 +88882,53 @@
   "1pilly": {
     "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
     "first_seen": "2026-12-26T22:29:37.095235+00:00"
+  },
+  "pd": {
+    "mint": "5fbdWCuq5UXgqyzhiN9EAZy2dytjpJ2wZdG8B1edBc81",
+    "first_seen": "2026-12-27T01:48:50.534356+00:00"
+  },
+  "gocashcom": {
+    "mint": "5BQtUHLFFrCwdqe3F8zqAicPpdSsQf36Mu5KyTsjpump",
+    "first_seen": "2026-12-27T01:48:51.009001+00:00"
+  },
+  "krrv": {
+    "mint": "7RocES7srbLKuzgfxDftku8TA2goPx2M9C3i5o8ijZzN",
+    "first_seen": "2026-12-27T01:48:51.392119+00:00"
+  },
+  "freead": {
+    "mint": "H2mfagBJf2aJo64tPUiwPr2pSa4mqtmRRnTecSDSD8yY",
+    "first_seen": "2026-12-27T01:48:51.812011+00:00"
+  },
+  "onecrumb": {
+    "mint": "EN8r4N8cSki5bh7PSBYPtHWfM5oXYi4wW4rVLKdGpump",
+    "first_seen": "2026-12-27T01:48:52.551924+00:00"
+  },
+  "erosion": {
+    "mint": "J533FxM33bWAezmb84TyRKMNZB3nWkDEhttXsxkEpump",
+    "first_seen": "2026-12-27T01:48:52.960689+00:00"
+  },
+  "littlera": {
+    "mint": "D7QjMG2bTWiNHtfKkSbNQeM3qhfgqoMxdFk7kUGfxvHR",
+    "first_seen": "2026-12-27T01:48:53.352762+00:00"
+  },
+  "ro71": {
+    "mint": "8mkVW87jCKa2sbXcpS36Y3sSDNgW3Smz8kC14dfiEnae",
+    "first_seen": "2026-12-27T01:48:54.633747+00:00"
+  },
+  "3ddamien": {
+    "mint": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump",
+    "first_seen": "2026-12-27T01:48:59.033166+00:00"
+  },
+  "holdr": {
+    "mint": "67cs3HdwgJTic6btGjiyHTNvqteU6uoHs2Wun7ByKeVp",
+    "first_seen": "2026-12-27T01:49:00.210804+00:00"
+  },
+  "torres": {
+    "mint": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump",
+    "first_seen": "2026-12-27T01:49:01.920406+00:00"
+  },
+  "idyl": {
+    "mint": "7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump",
+    "first_seen": "2026-12-27T01:49:02.799591+00:00"
   }
 }
