@@ -88962,5 +88962,53 @@
   "cryptokoin": {
     "mint": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
     "first_seen": "2026-12-27T07:51:44.325904+00:00"
+  },
+  "pimuzr": {
+    "mint": "9ZySRJ5ztZbKq1ASe6oYkiVsAaum4nxqR4W6Xc8AYuLU",
+    "first_seen": "2026-12-27T15:02:23.234520+00:00"
+  },
+  "xbridge": {
+    "mint": "CEHh2vg1Ua1vaebXN5YxnJkfW2oNSJaSTKT6iYKopump",
+    "first_seen": "2026-12-27T15:02:25.639338+00:00"
+  },
+  "btt5": {
+    "mint": "2HPtk598G2NLC7ok6fMsUbgXKYbV9ex6raEQTCrd3bjj",
+    "first_seen": "2026-12-27T15:02:26.243972+00:00"
+  },
+  "gibn": {
+    "mint": "EZf7Wb1piSsbGXAhXpQiiZGrwLvxo8GVTboQdx6yjmk8",
+    "first_seen": "2026-12-27T15:02:26.847827+00:00"
+  },
+  "sniff": {
+    "mint": "C8cbKknh6fFcQhEWc36nK95QUGcmMQ9XPGBMxt6Lnv8T",
+    "first_seen": "2026-12-27T15:02:27.452627+00:00"
+  },
+  "gocashbc": {
+    "mint": "21bGHye9GyinCytN3kw3QYYA3yQNfRSeebouXU6Ypump",
+    "first_seen": "2026-12-27T15:02:28.053948+00:00"
+  },
+  "geeked": {
+    "mint": "EP3wKDQBPnd53HdFftAaa11Ypbu1Tz4s5rdjzqVQpump",
+    "first_seen": "2026-12-27T15:02:28.666018+00:00"
+  },
+  "paxan": {
+    "mint": "HBY3aY4M99P8F99T4KLYfugHjzULymQfft3vZghTHC8K",
+    "first_seen": "2026-12-27T15:02:29.833592+00:00"
+  },
+  "popcz": {
+    "mint": "DfuNckwSLMT82inM9svxeMNMNbJenvBLSf8zGPgyabH",
+    "first_seen": "2026-12-27T15:02:35.400879+00:00"
+  },
+  "erus": {
+    "mint": "4JH6fWFDpx1ZVXkVttihPS2rcBmogor7ioSLeZFQLpFQ",
+    "first_seen": "2026-12-27T15:02:35.465323+00:00"
+  },
+  "paxie": {
+    "mint": "3sz2L42GhKprsmSjKk7SFiLzUnSJSFeiT4Q5M6Cm8AQ6",
+    "first_seen": "2026-12-27T15:02:36.159764+00:00"
+  },
+  "bridgepad": {
+    "mint": "6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump",
+    "first_seen": "2026-12-27T15:02:37.879122+00:00"
   }
 }
