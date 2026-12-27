@@ -89010,5 +89010,65 @@
   "bridgepad": {
     "mint": "6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump",
     "first_seen": "2026-12-27T15:02:37.879122+00:00"
+  },
+  "mibush": {
+    "mint": "2tUd8gfM1rZuHvJAzSgXQgqgVkvxmf7TxrPaiMdBxmb8",
+    "first_seen": "2026-12-27T19:40:16.247831+00:00"
+  },
+  "orlo": {
+    "mint": "5GQawBMLeUntVHAYbAtNVyNspVhWwCcFMfVGf5HTpump",
+    "first_seen": "2026-12-27T19:40:16.812759+00:00"
+  },
+  "ro64": {
+    "mint": "DW7ocWnQPy3KjxjG9ovkTBQg3ASnpfMUroF9RKug9Jdh",
+    "first_seen": "2026-12-27T19:40:17.285885+00:00"
+  },
+  "dizzylyn": {
+    "mint": "EparBryvpcTZDXKkHZPzUu7TdeV4NgPoFPBn8gKi8jVw",
+    "first_seen": "2026-12-27T19:40:17.752338+00:00"
+  },
+  "lasercat": {
+    "mint": "BCvmjo5U8XjrS3htcQtbXQiT3atuRoSkLiiAnDQVAWoX",
+    "first_seen": "2026-12-27T19:40:18.202438+00:00"
+  },
+  "tha": {
+    "mint": "6cGzCosWatnLRdQqqEtn3ryG31HQNVMcxyMcf4XopqnW",
+    "first_seen": "2026-12-27T19:40:18.673872+00:00"
+  },
+  "rckt": {
+    "mint": "E66hy4zq1vKjrFtp13iXwjwnt4hhkmceJdvkY6YLYigS",
+    "first_seen": "2026-12-27T19:40:20.013111+00:00"
+  },
+  "rootbit": {
+    "mint": "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby",
+    "first_seen": "2026-12-27T19:40:24.582985+00:00"
+  },
+  "somebody": {
+    "mint": "8YjHiFxfL2KZU7D1fG81GxYCf18XM14auycjt7mPfoyk",
+    "first_seen": "2026-12-27T19:40:24.887930+00:00"
+  },
+  "dinu": {
+    "mint": "45A4VfYciT3wzobLBGfLNGcPyxD6T72kJFqZiXXZpump",
+    "first_seen": "2026-12-27T19:40:24.970948+00:00"
+  },
+  "bna": {
+    "mint": "3JvAcqSpj7uMiqobKWEuWg3UAYQCCAGYm1zMGmgrcr6s",
+    "first_seen": "2026-12-27T19:40:25.483245+00:00"
+  },
+  "mtrx": {
+    "mint": "57Z7EG1CGHJvnydTGxG8qXbKfMoFFtYdYgazkpgepump",
+    "first_seen": "2026-12-27T19:40:26.599920+00:00"
+  },
+  "perc": {
+    "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+    "first_seen": "2026-12-27T19:40:26.788984+00:00"
+  },
+  "clark": {
+    "mint": "2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpump",
+    "first_seen": "2026-12-27T19:40:27.933926+00:00"
+  },
+  "uasf": {
+    "mint": "BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf",
+    "first_seen": "2026-12-27T19:40:28.611578+00:00"
   }
 }
