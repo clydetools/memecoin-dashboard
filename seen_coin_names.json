@@ -88930,5 +88930,37 @@
   "idyl": {
     "mint": "7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump",
     "first_seen": "2026-12-27T01:49:02.799591+00:00"
+  },
+  "fartcoin2": {
+    "mint": "7q2httRvVuNLTGdZUez99daq4aCZ8AKXvXUfdYDpump",
+    "first_seen": "2026-12-27T07:51:29.512591+00:00"
+  },
+  "inkvidia": {
+    "mint": "8UA7xvHJ8KXAUShVqdSxKTqGFcx7MhD5SNa5biW9pump",
+    "first_seen": "2026-12-27T07:51:30.628192+00:00"
+  },
+  "tblpx": {
+    "mint": "DMWDpGtrbj9LiFubDxMPtdyA2j2rfZeCk8iRWCz9DVrk",
+    "first_seen": "2026-12-27T07:51:31.180051+00:00"
+  },
+  "ecogpt": {
+    "mint": "4bpvnswV335rNRTWsLnD5NHoDbPy8R4VsVHsNF2XvRqX",
+    "first_seen": "2026-12-27T07:51:37.156604+00:00"
+  },
+  "uscuba": {
+    "mint": "ECxtTJCPqoZ6QqMn8LwK4RFdgoPU8mv7RXthe1Qg2ZmZ",
+    "first_seen": "2026-12-27T07:51:37.273181+00:00"
+  },
+  "olano": {
+    "mint": "JAtws8wja2v4hu6Kj5HquZi3pn6tf3KhjTCJo8Kg2n21",
+    "first_seen": "2026-12-27T07:51:37.450486+00:00"
+  },
+  "hedwig": {
+    "mint": "ATDohJFxjv69XZ63gwxdu3jpr2Nw3ARmSppU6b5HxZ5",
+    "first_seen": "2026-12-27T07:51:37.554649+00:00"
+  },
+  "cryptokoin": {
+    "mint": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
+    "first_seen": "2026-12-27T07:51:44.325904+00:00"
   }
 }
