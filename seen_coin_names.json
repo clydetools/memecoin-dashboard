@@ -89254,5 +89254,45 @@
   "scrip": {
     "mint": "5XmTBMgpVMgTW2ceAVc5d2N16Xcy5Dw89ALsJzR9pump",
     "first_seen": "2026-12-28T21:13:16.745592+00:00"
+  },
+  "floovy": {
+    "mint": "56N1T5J5dXMqRNGcesA8DuyZ3mE7f9S4LckzJHyFPZHG",
+    "first_seen": "2026-12-29T03:45:17.845405+00:00"
+  },
+  "dovzr": {
+    "mint": "CAvTt6FKj1wdZAJKQGYe5JhjyMu13hL2A8XJKBKS3Yh4",
+    "first_seen": "2026-12-29T03:45:18.428858+00:00"
+  },
+  "jesterarc": {
+    "mint": "AmnLXrXzuJsMhP7htiJyGzfT94nq5PxEMURQAvZoUtJk",
+    "first_seen": "2026-12-29T03:45:19.106335+00:00"
+  },
+  "mollop": {
+    "mint": "F2WDmY2849ksnThwXaHLYfN3MFvnVAXAi8yaWGQCkmfP",
+    "first_seen": "2026-12-29T03:45:24.105345+00:00"
+  },
+  "fudel": {
+    "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
+    "first_seen": "2026-12-29T03:45:24.175775+00:00"
+  },
+  "dof": {
+    "mint": "nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump",
+    "first_seen": "2026-12-29T03:45:24.329954+00:00"
+  },
+  "clank": {
+    "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
+    "first_seen": "2026-12-29T03:45:26.358312+00:00"
+  },
+  "wojak27": {
+    "mint": "8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump",
+    "first_seen": "2026-12-29T03:45:27.407326+00:00"
+  },
+  "nife": {
+    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
+    "first_seen": "2026-12-29T03:45:27.906919+00:00"
+  },
+  "unrestricted": {
+    "mint": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
+    "first_seen": "2026-12-29T03:45:28.577938+00:00"
   }
 }
