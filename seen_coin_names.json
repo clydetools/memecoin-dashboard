@@ -89294,5 +89294,37 @@
   "unrestricted": {
     "mint": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
     "first_seen": "2026-12-29T03:45:28.577938+00:00"
+  },
+  "lover": {
+    "mint": "F6Ru8VHknXN1cac7LEFaY4LZRLeE94dwkmTLLkvzegeE",
+    "first_seen": "2026-12-29T07:42:48.392952+00:00"
+  },
+  "ylwh": {
+    "mint": "C74wBNuNd1zefMZ7HKbZmGPFvHQXL12LW37NxYzymQqD",
+    "first_seen": "2026-12-29T07:42:49.348627+00:00"
+  },
+  "zmkmdm": {
+    "mint": "DwMkKswGLXhdbzGsvNbVuixaQNUQRiF8zJMVYmsciKAn",
+    "first_seen": "2026-12-29T07:42:49.818720+00:00"
+  },
+  "repoman": {
+    "mint": "6TXYBzoEV8DBnH4Y1UtnQ9zc1odSJKUxaCGPB7i2pump",
+    "first_seen": "2026-12-29T07:42:50.282953+00:00"
+  },
+  "superper": {
+    "mint": "5DANEaqEupTgEyTEJt3FXmiCAxsaM8nkAptzCz7s6FXc",
+    "first_seen": "2026-12-29T07:42:50.739682+00:00"
+  },
+  "denzel": {
+    "mint": "FetkGRPypfFs4x1fwj5HcPrDgPn1GvxEKtiqtjL8pump",
+    "first_seen": "2026-12-29T07:42:51.233758+00:00"
+  },
+  "grokvsai": {
+    "mint": "AyWupBk82vV3dbQnrMfmGb1K89AAjtysvhnJ8JEKiyTd",
+    "first_seen": "2026-12-29T07:42:55.679902+00:00"
+  },
+  "packdrop": {
+    "mint": "CeRKBu1yVfsJx5quzXcYZk4CoUvmkarcJdDFHXtUdsqs",
+    "first_seen": "2026-12-29T07:42:55.753453+00:00"
   }
 }
