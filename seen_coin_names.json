@@ -89510,5 +89510,41 @@
   "7m": {
     "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
     "first_seen": "2026-12-30T08:09:21.720582+00:00"
+  },
+  "mack": {
+    "mint": "8SZAAypf7S7LRLtw9r3QBHRNcFeaAHy5RkWWvF133C95",
+    "first_seen": "2026-12-30T15:26:05.517693+00:00"
+  },
+  "brics": {
+    "mint": "Dp5KU74Jvp1SNuK96UKNk7Cz5tznx7aa1Zjd8zWKpump",
+    "first_seen": "2026-12-30T15:26:05.889235+00:00"
+  },
+  "rusty": {
+    "mint": "J313EZ73eNmgNpX4TXWeE1tw2u1dH6zxdKZiUnYzU34Z",
+    "first_seen": "2026-12-30T15:26:06.601533+00:00"
+  },
+  "noelle": {
+    "mint": "59XGMmSWJwRHSuCkn65WET677eYWF2MQbmvbrh5Hpump",
+    "first_seen": "2026-12-30T15:26:06.969277+00:00"
+  },
+  "shinymon": {
+    "mint": "8cvM2qtrb19U8mrx1fzNi3QkUYcA4J89hAwVTDSQLqFV",
+    "first_seen": "2026-12-30T15:26:07.813856+00:00"
+  },
+  "ponscat": {
+    "mint": "SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU",
+    "first_seen": "2026-12-30T15:26:12.724362+00:00"
+  },
+  "xiaomei": {
+    "mint": "Gb1XE9s5czUJwUWcAWbujDvFKZzY1n2ry4jBefCVAkBn",
+    "first_seen": "2026-12-30T15:26:13.887748+00:00"
+  },
+  "mimbo": {
+    "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+    "first_seen": "2026-12-30T15:26:15.149135+00:00"
+  },
+  "testosterone": {
+    "mint": "AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump",
+    "first_seen": "2026-12-30T15:26:16.459518+00:00"
   }
 }
