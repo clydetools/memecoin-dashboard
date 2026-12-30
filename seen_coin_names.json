@@ -89382,5 +89382,33 @@
   "hogwarts": {
     "mint": "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
     "first_seen": "2026-12-29T19:14:24.250413+00:00"
+  },
+  "va": {
+    "mint": "8Yysg6ieaKhA2hQBPHp6LhuryuPpjveGrdyQQiy2jmNm",
+    "first_seen": "2026-12-30T00:47:38.800022+00:00"
+  },
+  "esp32": {
+    "mint": "7J6Doq7z3ZSEP4uEVzMGKkQ1SJAPCLC3WvVKSKWQpump",
+    "first_seen": "2026-12-30T00:47:48.845400+00:00"
+  },
+  "swerve": {
+    "mint": "9hxUc2xr2JpbkBbVNKg5BFBwwqzcRnhbmBJynhC3oA61",
+    "first_seen": "2026-12-30T00:47:49.505760+00:00"
+  },
+  "murkytur": {
+    "mint": "FpHcKXRh3zUrQrRcRqT9BaFDWp75ZSTByKU93AWRacbs",
+    "first_seen": "2026-12-30T00:47:50.101112+00:00"
+  },
+  "minimoon": {
+    "mint": "6ghmHh5gVW5DVuqUKv34YdfmH7zoPqxT87x3SQE7pump",
+    "first_seen": "2026-12-30T00:47:51.237031+00:00"
+  },
+  "qzec": {
+    "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
+    "first_seen": "2026-12-30T00:47:57.922714+00:00"
+  },
+  "meme2027": {
+    "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
+    "first_seen": "2026-12-30T00:48:00.089748+00:00"
   }
 }
