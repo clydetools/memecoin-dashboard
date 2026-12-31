@@ -89726,5 +89726,41 @@
   "soltube": {
     "mint": "54fi1369ADjygAFZ8isizfSqYGNQxts4mEh6Tm3wpump",
     "first_seen": "2026-12-31T16:59:34.560067+00:00"
+  },
+  "gamblev3": {
+    "mint": "6fLqxecwMtYLwGqqbvaK67cJRAhrqwvULhYr5gW3pump",
+    "first_seen": "2026-12-31T22:33:18.031854+00:00"
+  },
+  "plan82": {
+    "mint": "9yx1onwFPY8aowNbuqWFLJPJY3uuVEw85e8JGB7zRzYt",
+    "first_seen": "2026-12-31T22:33:18.586191+00:00"
+  },
+  "dchsshxr": {
+    "mint": "63fmngSPoX3pn7MupzJG32V7JnEL4cQzzfkaCqGVC9HM",
+    "first_seen": "2026-12-31T22:33:19.116874+00:00"
+  },
+  "10mlive": {
+    "mint": "AHs8AYAyEQG97dFy9ea7YrNiEWm6UEcQ65GZvagppump",
+    "first_seen": "2026-12-31T22:33:19.646565+00:00"
+  },
+  "cntrbm": {
+    "mint": "AV5jiVgcbnuDBHJTpBbffn1zfnyqYvCnEEJA7h9AymMh",
+    "first_seen": "2026-12-31T22:33:20.737856+00:00"
+  },
+  "optimi": {
+    "mint": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
+    "first_seen": "2026-12-31T22:33:25.193722+00:00"
+  },
+  "ultora": {
+    "mint": "DCUbvtRct5Z7qU2kqkVCb7gYuPk8iGKwUk5Qj7azqiPt",
+    "first_seen": "2026-12-31T22:33:25.268422+00:00"
+  },
+  "vchf": {
+    "mint": "AhhdRu5YZdjVkKR3wbnUDaymVQL2ucjMQ63sZ3LFHsch",
+    "first_seen": "2026-12-31T22:33:25.921483+00:00"
+  },
+  "vgbp": {
+    "mint": "5H4voZhzySsVvwVYDAKku8MZGuYBC7cXaBKDPW4YHWW1",
+    "first_seen": "2026-12-31T22:33:27.622877+00:00"
   }
 }
