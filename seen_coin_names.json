@@ -89590,5 +89590,41 @@
   "maxine": {
     "mint": "FPmKgooWbMu2XUSrNPquzsxBTg7T8DeZ5ep5ucWRpump",
     "first_seen": "2026-12-30T21:33:31.550648+00:00"
+  },
+  "boxer": {
+    "mint": "FfDgPMbYUFYsDkS8Ntj6LEmMz4p3WGqgzdTyt57tpump",
+    "first_seen": "2026-12-31T01:55:32.952279+00:00"
+  },
+  "hmm135": {
+    "mint": "HRWhAZ4eoi7wtya53ZHCtdAjdf1MEASfBtRtPns8RbKx",
+    "first_seen": "2026-12-31T01:55:34.180619+00:00"
+  },
+  "mogtuk": {
+    "mint": "9c91QDvXcHAUB1wKzFzFKWnKgBSk4UtxF23oFEjGoQKS",
+    "first_seen": "2026-12-31T01:55:34.793891+00:00"
+  },
+  "bgz": {
+    "mint": "DozsicyZfQvS1VJf3PVunTWyDQVoaoBxtgwsCdt8pump",
+    "first_seen": "2026-12-31T01:55:35.417620+00:00"
+  },
+  "hxsh": {
+    "mint": "7yuamBjKwgEw5BZtf4jEYnng37wi3FCmj8UxFbbXtzf3",
+    "first_seen": "2026-12-31T01:55:36.044896+00:00"
+  },
+  "vlt": {
+    "mint": "GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
+    "first_seen": "2026-12-31T01:55:43.475775+00:00"
+  },
+  "nyraa": {
+    "mint": "96ZXmfUBwCPUVpuZGLw1nmRH5ET9oXWfxEZRXLBQzosg",
+    "first_seen": "2026-12-31T01:55:43.787167+00:00"
+  },
+  "f92652": {
+    "mint": "CkoWu6G8FTUfdjXoZvejCJ5M5GxB1FegieMjEjoSpump",
+    "first_seen": "2026-12-31T01:55:44.266153+00:00"
+  },
+  "ludlow": {
+    "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
+    "first_seen": "2026-12-31T01:55:46.803850+00:00"
   }
 }
