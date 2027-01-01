@@ -89934,5 +89934,41 @@
   "mogwarts": {
     "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
     "first_seen": "2027-01-01T08:22:04.793090+00:00"
+  },
+  "solnail": {
+    "mint": "2XcQgTgDKAoXt6oqaZ5RRdYJdfijZNzGwspX2L7LjTBH",
+    "first_seen": "2027-01-01T11:18:49.606936+00:00"
+  },
+  "hackpot": {
+    "mint": "33bp2tAK4jRkBALTd4FHWHzvD6wJCbw5f2Fu1u6Ypump",
+    "first_seen": "2027-01-01T11:18:50.179088+00:00"
+  },
+  "tinybear": {
+    "mint": "B7MXggpLd5b3jZfgLMn6PjjGZRuBJS5rCz7YVk8DJzLe",
+    "first_seen": "2027-01-01T11:18:50.741593+00:00"
+  },
+  "shiba27": {
+    "mint": "HCh71QjdTiFuDSSDtfB3mfLdxWd2F1jhSEU2EDPSpump",
+    "first_seen": "2027-01-01T11:18:51.329909+00:00"
+  },
+  "uoaf": {
+    "mint": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+    "first_seen": "2027-01-01T11:18:56.288616+00:00"
+  },
+  "mewtex": {
+    "mint": "jZE9pyutP9vtkkg4PJJZaNg6fHfCaNaaVW7nfkkAE11",
+    "first_seen": "2027-01-01T11:18:56.374904+00:00"
+  },
+  "self": {
+    "mint": "Ep8H57teR9MYzzLxRaqGgrponkPE4DjMAebXVEQhkDZE",
+    "first_seen": "2027-01-01T11:18:56.469455+00:00"
+  },
+  "forex": {
+    "mint": "EzY6CwMzUDE68LLcfYcgS9kkkzjQZjvmucJFVyYp6fe8",
+    "first_seen": "2027-01-01T11:18:57.043223+00:00"
+  },
+  "superdream": {
+    "mint": "MHtA5BMtr142LA88di2UgWA6mFDAqERqaygdKy8EEXG",
+    "first_seen": "2027-01-01T11:18:58.595320+00:00"
   }
 }
