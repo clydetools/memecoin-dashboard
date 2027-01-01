@@ -89762,5 +89762,41 @@
   "vgbp": {
     "mint": "5H4voZhzySsVvwVYDAKku8MZGuYBC7cXaBKDPW4YHWW1",
     "first_seen": "2026-12-31T22:33:27.622877+00:00"
+  },
+  "vexth": {
+    "mint": "6jjT6MRpXs3cz8LLQscsJBBNpTUQXE4ji4wdEwUzmXH7",
+    "first_seen": "2027-01-01T03:12:21.708779+00:00"
+  },
+  "skibear": {
+    "mint": "DTw3RKbGyUjaGkGa8TjpjjuwMNK2eCSNdPhWQgWwpump",
+    "first_seen": "2027-01-01T03:12:22.612689+00:00"
+  },
+  "toondo": {
+    "mint": "7pDga6iph2N5s22sHLF2T1ywPkYQuWbjiVFqVmLuyMT",
+    "first_seen": "2027-01-01T03:12:24.436189+00:00"
+  },
+  "lens61": {
+    "mint": "HHdPtJVoWpA53rZrMc2qfpBMNTwtZDrLbPD12KteLi9V",
+    "first_seen": "2027-01-01T03:12:24.934805+00:00"
+  },
+  "degenius": {
+    "mint": "yRbeJXuY979Y5aG2PJNbUUs2Xb79WD8kTiztYhM2f3R",
+    "first_seen": "2027-01-01T03:12:29.329793+00:00"
+  },
+  "jackiechan": {
+    "mint": "k3saeQRSusM4JppUcpLijuyPbGPy2DZHprLcpWLpump",
+    "first_seen": "2027-01-01T03:12:29.412076+00:00"
+  },
+  "xqcapp": {
+    "mint": "5gc4nw39V2CHBMmTjds9vqj6ano7SF8YfjjzMrYRqXaS",
+    "first_seen": "2027-01-01T03:12:29.486825+00:00"
+  },
+  "churro": {
+    "mint": "8eEFmbVdVwUmSr1QcThRwey2mzLAYhFwSvpktFUCpump",
+    "first_seen": "2027-01-01T03:12:29.944817+00:00"
+  },
+  "sf": {
+    "mint": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
+    "first_seen": "2027-01-01T03:12:30.376043+00:00"
   }
 }
