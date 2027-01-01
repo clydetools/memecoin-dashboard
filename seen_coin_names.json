@@ -89970,5 +89970,33 @@
   "superdream": {
     "mint": "MHtA5BMtr142LA88di2UgWA6mFDAqERqaygdKy8EEXG",
     "first_seen": "2027-01-01T11:18:58.595320+00:00"
+  },
+  "turboche": {
+    "mint": "8Y3fmdKB1o1BvUQR7zsCrYi2xLimMZy66KKRZsJzVN6Z",
+    "first_seen": "2027-01-01T18:55:55.385285+00:00"
+  },
+  "badge": {
+    "mint": "AskggDsspADQEzNuao9iBZFMxrB9GBXKF4mxKVVVpump",
+    "first_seen": "2027-01-01T18:55:56.797853+00:00"
+  },
+  "kelpie": {
+    "mint": "5w9JcoDFd3zqJvhRcQGXyz3vT2UcgB2uKHuauCiBDsmQ",
+    "first_seen": "2027-01-01T18:55:57.356387+00:00"
+  },
+  "tekius": {
+    "mint": "4SZ7sbSF5f659zhVd4hHS6hVyKzmAVrArgybYPN79mVg",
+    "first_seen": "2027-01-01T18:55:58.089915+00:00"
+  },
+  "opium": {
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "first_seen": "2027-01-01T18:56:02.605603+00:00"
+  },
+  "sx3": {
+    "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
+    "first_seen": "2027-01-01T18:56:04.491535+00:00"
+  },
+  "diablo": {
+    "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "first_seen": "2027-01-01T18:56:06.821963+00:00"
   }
 }
