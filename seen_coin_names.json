@@ -90038,5 +90038,33 @@
   "5chan": {
     "mint": "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump",
     "first_seen": "2027-01-02T00:27:43.924789+00:00"
+  },
+  "turbosto": {
+    "mint": "2orSp42oVzo9yUm3CPtuRFjAmc6f9FtZVqi5YjqYEYhV",
+    "first_seen": "2027-01-02T06:57:12.649493+00:00"
+  },
+  "srzrx": {
+    "mint": "5SuvFHt5YPr3GFXPc3qRT5xtnL9Gh3wqhVApiDyS7UU",
+    "first_seen": "2027-01-02T06:57:13.368102+00:00"
+  },
+  "acn": {
+    "mint": "92i6Qu8HrKrKRsrQNaKKNsLnkrrB6mt7zgEYo1rjpump",
+    "first_seen": "2027-01-02T06:57:13.759454+00:00"
+  },
+  "spottedhye": {
+    "mint": "ABEywPa2nb4DP3FhmrDG55XsVte3WqDR3uCtBzFd5hrc",
+    "first_seen": "2027-01-02T06:57:14.119252+00:00"
+  },
+  "zorkin": {
+    "mint": "7EEGZ1HCWLb6KtqZ9TXc3u4teJYGp3KtztPpUd8Lfjdi",
+    "first_seen": "2027-01-02T06:57:14.801535+00:00"
+  },
+  "livewar": {
+    "mint": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
+    "first_seen": "2027-01-02T06:57:20.256104+00:00"
+  },
+  "grokboy": {
+    "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+    "first_seen": "2027-01-02T06:57:20.568434+00:00"
   }
 }
