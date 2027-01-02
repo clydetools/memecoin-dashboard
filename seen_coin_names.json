@@ -90066,5 +90066,21 @@
   "grokboy": {
     "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
     "first_seen": "2027-01-02T06:57:20.568434+00:00"
+  },
+  "kangaroov": {
+    "mint": "JCMbvpvUexsjAaYaD5Kf9CYBNNnQSoCmYmg7CE8csiGt",
+    "first_seen": "2027-01-02T08:49:56.811437+00:00"
+  },
+  "neoncapy": {
+    "mint": "EpjhKMPH6WPyras56t9ZR9LEvUfeUtMmjWxmpqxQqhUf",
+    "first_seen": "2027-01-02T08:49:57.387954+00:00"
+  },
+  "sla": {
+    "mint": "SLAMG93vQPmhfDCbT5NpDg6f8E7VNDs9FxBxhvdUwcX",
+    "first_seen": "2027-01-02T08:50:03.233691+00:00"
+  },
+  "cinderwake": {
+    "mint": "4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump",
+    "first_seen": "2027-01-02T08:50:03.841119+00:00"
   }
 }
