@@ -89998,5 +89998,45 @@
   "diablo": {
     "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
     "first_seen": "2027-01-01T18:56:06.821963+00:00"
+  },
+  "tarsierv": {
+    "mint": "2SoG1hXsfF2srJKdkqsdvPKsPpiVzPiHXhebTWURsdzN",
+    "first_seen": "2027-01-02T00:27:31.700914+00:00"
+  },
+  "bashfulc": {
+    "mint": "BoVpagEwPmSi5Kpv8uw2yPCbL4Uz4hmvQWdvxF2MtzQj",
+    "first_seen": "2027-01-02T00:27:32.567709+00:00"
+  },
+  "familyword": {
+    "mint": "G4k2SqDS5sSttRnSsfztgzjjwGk4v93DUfpfqSyEpump",
+    "first_seen": "2027-01-02T00:27:33.391569+00:00"
+  },
+  "crsc": {
+    "mint": "Cz8F54Y1kW6cbZzXJ1MqwgYSSvkDMQLMQBQBQYTepump",
+    "first_seen": "2027-01-02T00:27:34.595815+00:00"
+  },
+  "snowlpd": {
+    "mint": "GvzkJJXaS3X3hZfe4gFRVvmJhS2LeWaVMfsjQ6UWpump",
+    "first_seen": "2027-01-02T00:27:35.452150+00:00"
+  },
+  "jellyfish": {
+    "mint": "65crDNeCPd3445HqPTcBKrPAtUsvYeca51KzWRMHFfoT",
+    "first_seen": "2027-01-02T00:27:35.902100+00:00"
+  },
+  "grok5": {
+    "mint": "EZiCTD5m5BQ3tUcdDgHGtTGeqQoH9yyhicQvrQ8uejPy",
+    "first_seen": "2027-01-02T00:27:41.931006+00:00"
+  },
+  "leanbadge": {
+    "mint": "zhnT89oL6me6b2KJFogjQ47V2s8aksoUq4LtKLnGNaq",
+    "first_seen": "2027-01-02T00:27:43.204019+00:00"
+  },
+  "hemmy": {
+    "mint": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
+    "first_seen": "2027-01-02T00:27:43.664878+00:00"
+  },
+  "5chan": {
+    "mint": "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump",
+    "first_seen": "2027-01-02T00:27:43.924789+00:00"
   }
 }
